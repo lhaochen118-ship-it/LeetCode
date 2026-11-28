@@ -1,0 +1,160 @@
+nhom,thu_tu,ngay,schema,vai_tro,id,title,difficulty,rating,notebook_file,neetcode150,blind75,link
+chinh,1,1,N1,NEO,217,Contains Duplicate,Easy,,DSA/Easy/0217_contains_duplicate.ipynb,1,1,https://leetcode.com/problems/contains-duplicate/
+chinh,2,1,S01,KD,383,Ransom Note,Easy,,DSA/Easy/0383_ransom_note.ipynb,,,https://leetcode.com/problems/ransom-note/
+chinh,3,1,S01,NEO,1,Two Sum,Easy,,DSA/Easy/0001_two_sum.ipynb,1,1,https://leetcode.com/problems/two-sum/
+chinh,4,1,S01,DC,49,Group Anagrams,Medium,,DSA/Medium/0049_group_anagrams.ipynb,1,1,https://leetcode.com/problems/group-anagrams/
+chinh,5,1,S02,KD,303,Range Sum Query - Immutable,Easy,,DSA/Easy/0303_range_sum_query_immutable.ipynb,,,https://leetcode.com/problems/range-sum-query-immutable/
+chinh,6,1,S02,NEO,560,Subarray Sum Equals K,Medium,,DSA/Medium/0560_subarray_sum_equals_k.ipynb,,,https://leetcode.com/problems/subarray-sum-equals-k/
+chinh,7,1,S02,DC,525,Contiguous Array,Medium,,DSA/Medium/0525_contiguous_array.ipynb,,,https://leetcode.com/problems/contiguous-array/
+chinh,8,1,S03,KD,283,Move Zeroes,Easy,,DSA/Easy/0283_move_zeroes.ipynb,,,https://leetcode.com/problems/move-zeroes/
+chinh,9,1,S03,NEO,167,Two Sum II - Input Array Is Sorted,Medium,,DSA/Medium/0167_two_sum_ii_input_array_is_sorted.ipynb,1,0,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+chinh,10,1,S03,DC,11,Container With Most Water,Medium,,DSA/Medium/0011_container_with_most_water.ipynb,1,1,https://leetcode.com/problems/container-with-most-water/
+chinh,11,1,S03,BT,15,3Sum,Medium,,DSA/Medium/0015_3sum.ipynb,1,1,https://leetcode.com/problems/3sum/
+chinh,12,1,S04,NEO,3,Longest Substring Without Repeating Characters,Medium,,DSA/Medium/0003_longest_substring_without_repeating_characters.ipynb,1,1,https://leetcode.com/problems/longest-substring-without-repeating-characters/
+chinh,13,1,S04,DC,1004,Max Consecutive Ones III,Medium,1655,DSA/Medium/1004_max_consecutive_ones_iii.ipynb,,,https://leetcode.com/problems/max-consecutive-ones-iii/
+chinh,14,1,S04,BT,209,Minimum Size Subarray Sum,Medium,,DSA/Medium/0209_minimum_size_subarray_sum.ipynb,,,https://leetcode.com/problems/minimum-size-subarray-sum/
+chinh,15,2,S05,NEO,56,Merge Intervals,Medium,,DSA/Medium/0056_merge_intervals.ipynb,1,1,https://leetcode.com/problems/merge-intervals/
+chinh,16,2,S05,DC,57,Insert Interval,Medium,,DSA/Medium/0057_insert_interval.ipynb,1,1,https://leetcode.com/problems/insert-interval/
+chinh,17,2,S23,NEO,435,Non-overlapping Intervals,Medium,,DSA/Medium/0435_non_overlapping_intervals.ipynb,1,1,https://leetcode.com/problems/non-overlapping-intervals/
+chinh,18,2,S23,DC,452,Minimum Number of Arrows to Burst Balloons,Medium,,DSA/Medium/0452_minimum_number_of_arrows_to_burst_balloons.ipynb,,,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
+chinh,19,2,S06,KD,704,Binary Search,Easy,,DSA/Easy/0704_binary_search.ipynb,1,0,https://leetcode.com/problems/binary-search/
+chinh,20,2,S06,NEO,34,Find First and Last Position of Element in Sorted Array,Medium,,DSA/Medium/0034_find_first_and_last_position_of_element_in_sorted_array.ipynb,,,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+chinh,21,2,S06,DC,153,Find Minimum in Rotated Sorted Array,Medium,,DSA/Medium/0153_find_minimum_in_rotated_sorted_array.ipynb,1,1,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+chinh,22,2,S07,NEO,875,Koko Eating Bananas,Medium,,DSA/Medium/0875_koko_eating_bananas.ipynb,1,0,https://leetcode.com/problems/koko-eating-bananas/
+chinh,23,2,S07,DC,1011,Capacity To Ship Packages Within D Days,Medium,1725,DSA/Medium/1011_capacity_to_ship_packages_within_d_days.ipynb,,,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
+chinh,24,2,S08,NEO,20,Valid Parentheses,Easy,,DSA/Easy/0020_valid_parentheses.ipynb,1,1,https://leetcode.com/problems/valid-parentheses/
+chinh,25,2,S08,DC,735,Asteroid Collision,Medium,,DSA/Medium/0735_asteroid_collision.ipynb,,,https://leetcode.com/problems/asteroid-collision/
+chinh,26,2,S04 + S01,GHEP,76,Minimum Window Substring,Hard,,DSA/Hard/0076_minimum_window_substring.ipynb,1,1,https://leetcode.com/problems/minimum-window-substring/
+chinh,27,3,S09,NEO,739,Daily Temperatures,Medium,,DSA/Medium/0739_daily_temperatures.ipynb,1,0,https://leetcode.com/problems/daily-temperatures/
+chinh,28,3,S09,DC,901,Online Stock Span,Medium,,DSA/Medium/0901_online_stock_span.ipynb,,,https://leetcode.com/problems/online-stock-span/
+chinh,29,3,S09,BT,907,Sum of Subarray Minimums,Medium,,DSA/Medium/0907_sum_of_subarray_minimums.ipynb,,,https://leetcode.com/problems/sum-of-subarray-minimums/
+chinh,30,3,S10,NEO,239,Sliding Window Maximum,Hard,,DSA/Hard/0239_sliding_window_maximum.ipynb,1,0,https://leetcode.com/problems/sliding-window-maximum/
+chinh,31,3,S10,DC,1438,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,1672,DSA/Medium/1438_longest_continuous_subarray_with_absolute_diff_less_than_or_equal_to_limit.ipynb,,,https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/
+chinh,32,3,S11,NEO,206,Reverse Linked List,Easy,,DSA/Easy/0206_reverse_linked_list.ipynb,1,1,https://leetcode.com/problems/reverse-linked-list/
+chinh,33,3,S11,DC,21,Merge Two Sorted Lists,Easy,,DSA/Easy/0021_merge_two_sorted_lists.ipynb,1,1,https://leetcode.com/problems/merge-two-sorted-lists/
+chinh,34,3,S12,KD,1046,Last Stone Weight,Easy,1172,DSA/Easy/1046_last_stone_weight.ipynb,1,0,https://leetcode.com/problems/last-stone-weight/
+chinh,35,3,S12,NEO,215,Kth Largest Element in an Array,Medium,,DSA/Medium/0215_kth_largest_element_in_an_array.ipynb,1,0,https://leetcode.com/problems/kth-largest-element-in-an-array/
+chinh,36,3,S12,DC,973,K Closest Points to Origin,Medium,,DSA/Medium/0973_k_closest_points_to_origin.ipynb,1,0,https://leetcode.com/problems/k-closest-points-to-origin/
+chinh,37,3,S18,NEO,136,Single Number,Easy,,DSA/Easy/0136_single_number.ipynb,1,0,https://leetcode.com/problems/single-number/
+chinh,38,3,S18,DC,268,Missing Number,Easy,,DSA/Easy/0268_missing_number.ipynb,1,1,https://leetcode.com/problems/missing-number/
+chinh,39,3,S03 / S09 / S02,GHEP,42,Trapping Rain Water,Hard,,DSA/Hard/0042_trapping_rain_water.ipynb,1,0,https://leetcode.com/problems/trapping-rain-water/
+chinh,40,4,N3,NEO,509,Fibonacci Number,Easy,,DSA/Easy/0509_fibonacci_number.ipynb,,,https://leetcode.com/problems/fibonacci-number/
+chinh,41,4,S13,KD,104,Maximum Depth of Binary Tree,Easy,,DSA/Easy/0104_maximum_depth_of_binary_tree.ipynb,1,1,https://leetcode.com/problems/maximum-depth-of-binary-tree/
+chinh,42,4,S13,NEO,543,Diameter of Binary Tree,Easy,,DSA/Easy/0543_diameter_of_binary_tree.ipynb,1,0,https://leetcode.com/problems/diameter-of-binary-tree/
+chinh,43,4,S13,DC,110,Balanced Binary Tree,Easy,,DSA/Easy/0110_balanced_binary_tree.ipynb,1,0,https://leetcode.com/problems/balanced-binary-tree/
+chinh,44,4,S13,DCH,1448,Count Good Nodes in Binary Tree,Medium,1360,DSA/Medium/1448_count_good_nodes_in_binary_tree.ipynb,1,0,https://leetcode.com/problems/count-good-nodes-in-binary-tree/
+chinh,45,4,S14,NEO,102,Binary Tree Level Order Traversal,Medium,,DSA/Medium/0102_binary_tree_level_order_traversal.ipynb,1,1,https://leetcode.com/problems/binary-tree-level-order-traversal/
+chinh,46,4,S14,DC,199,Binary Tree Right Side View,Medium,,DSA/Medium/0199_binary_tree_right_side_view.ipynb,1,0,https://leetcode.com/problems/binary-tree-right-side-view/
+chinh,47,4,S15,NEO,98,Validate Binary Search Tree,Medium,,DSA/Medium/0098_validate_binary_search_tree.ipynb,1,1,https://leetcode.com/problems/validate-binary-search-tree/
+chinh,48,4,S15,DC,230,Kth Smallest Element in a BST,Medium,,DSA/Medium/0230_kth_smallest_element_in_a_bst.ipynb,1,1,https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+chinh,49,4,S17,NEO,78,Subsets,Medium,,DSA/Medium/0078_subsets.ipynb,1,0,https://leetcode.com/problems/subsets/
+chinh,50,4,S17,DC,39,Combination Sum,Medium,,DSA/Medium/0039_combination_sum.ipynb,1,1,https://leetcode.com/problems/combination-sum/
+chinh,51,4,S17,BT,46,Permutations,Medium,,DSA/Medium/0046_permutations.ipynb,1,0,https://leetcode.com/problems/permutations/
+chinh,52,4,S17,BT,79,Word Search,Medium,,DSA/Medium/0079_word_search.ipynb,1,1,https://leetcode.com/problems/word-search/
+chinh,53,4,S09,GHEP,84,Largest Rectangle in Histogram,Hard,,DSA/Hard/0084_largest_rectangle_in_histogram.ipynb,1,0,https://leetcode.com/problems/largest-rectangle-in-histogram/
+chinh,54,5,S16,NEO,208,Implement Trie (Prefix Tree),Medium,,DSA/Medium/0208_implement_trie_prefix_tree.ipynb,1,1,https://leetcode.com/problems/implement-trie-prefix-tree/
+chinh,55,5,S16,DC,1268,Search Suggestions System,Medium,1573,DSA/Medium/1268_search_suggestions_system.ipynb,,,https://leetcode.com/problems/search-suggestions-system/
+chinh,56,5,S16,BT,211,Design Add and Search Words Data Structure,Medium,,DSA/Medium/0211_design_add_and_search_words_data_structure.ipynb,1,1,https://leetcode.com/problems/design-add-and-search-words-data-structure/
+chinh,57,5,S19,NEO,200,Number of Islands,Medium,,DSA/Medium/0200_number_of_islands.ipynb,1,1,https://leetcode.com/problems/number-of-islands/
+chinh,58,5,S19,DC,547,Number of Provinces,Medium,,DSA/Medium/0547_number_of_provinces.ipynb,,,https://leetcode.com/problems/number-of-provinces/
+chinh,59,5,S19,BT,994,Rotting Oranges,Medium,,DSA/Medium/0994_rotting_oranges.ipynb,1,0,https://leetcode.com/problems/rotting-oranges/
+chinh,60,5,S20,NEO,207,Course Schedule,Medium,,DSA/Medium/0207_course_schedule.ipynb,1,1,https://leetcode.com/problems/course-schedule/
+chinh,61,5,S20,DC,2115,Find All Possible Recipes from Given Supplies,Medium,1678,DSA/Medium/2115_find_all_possible_recipes_from_given_supplies.ipynb,,,https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/
+chinh,62,5,S21,NEO,684,Redundant Connection,Medium,,DSA/Medium/0684_redundant_connection.ipynb,1,0,https://leetcode.com/problems/redundant-connection/
+chinh,63,5,S21,DC,990,Satisfiability of Equality Equations,Medium,,DSA/Medium/0990_satisfiability_of_equality_equations.ipynb,,,https://leetcode.com/problems/satisfiability-of-equality-equations/
+chinh,64,5,S22,NEO,743,Network Delay Time,Medium,,DSA/Medium/0743_network_delay_time.ipynb,1,0,https://leetcode.com/problems/network-delay-time/
+chinh,65,5,S22,DC,1631,Path With Minimum Effort,Medium,1947,DSA/Medium/1631_path_with_minimum_effort.ipynb,,,https://leetcode.com/problems/path-with-minimum-effort/
+chinh,66,5,S13 (+ tư duy QHĐ),GHEP,124,Binary Tree Maximum Path Sum,Hard,,DSA/Hard/0124_binary_tree_maximum_path_sum.ipynb,1,1,https://leetcode.com/problems/binary-tree-maximum-path-sum/
+chinh,67,6,S24,KD,70,Climbing Stairs,Easy,,DSA/Easy/0070_climbing_stairs.ipynb,1,1,https://leetcode.com/problems/climbing-stairs/
+chinh,68,6,S24,NEO,198,House Robber,Medium,,DSA/Medium/0198_house_robber.ipynb,1,1,https://leetcode.com/problems/house-robber/
+chinh,69,6,S24,DC,740,Delete and Earn,Medium,,DSA/Medium/0740_delete_and_earn.ipynb,,,https://leetcode.com/problems/delete-and-earn/
+chinh,70,6,S24,BT,53,Maximum Subarray,Medium,,DSA/Medium/0053_maximum_subarray.ipynb,1,1,https://leetcode.com/problems/maximum-subarray/
+chinh,71,6,S24,BT,139,Word Break,Medium,,DSA/Medium/0139_word_break.ipynb,1,1,https://leetcode.com/problems/word-break/
+chinh,72,6,S25,NEO,322,Coin Change,Medium,,DSA/Medium/0322_coin_change.ipynb,1,1,https://leetcode.com/problems/coin-change/
+chinh,73,6,S25,DC,279,Perfect Squares,Medium,,DSA/Medium/0279_perfect_squares.ipynb,,,https://leetcode.com/problems/perfect-squares/
+chinh,74,6,S25,BT,416,Partition Equal Subset Sum,Medium,,DSA/Medium/0416_partition_equal_subset_sum.ipynb,1,0,https://leetcode.com/problems/partition-equal-subset-sum/
+chinh,75,6,S25,BT,518,Coin Change II,Medium,,DSA/Medium/0518_coin_change_ii.ipynb,1,0,https://leetcode.com/problems/coin-change-ii/
+chinh,76,6,S25,DCH,377,Combination Sum IV,Medium,,DSA/Medium/0377_combination_sum_iv.ipynb,,,https://leetcode.com/problems/combination-sum-iv/
+chinh,77,6,S26,KD,64,Minimum Path Sum,Medium,,DSA/Medium/0064_minimum_path_sum.ipynb,,,https://leetcode.com/problems/minimum-path-sum/
+chinh,78,6,S26,NEO,1143,Longest Common Subsequence,Medium,,DSA/Medium/1143_longest_common_subsequence.ipynb,1,1,https://leetcode.com/problems/longest-common-subsequence/
+chinh,79,6,S26,DC,72,Edit Distance,Medium,,DSA/Medium/0072_edit_distance.ipynb,1,0,https://leetcode.com/problems/edit-distance/
+chinh,80,6,S27,NEO,300,Longest Increasing Subsequence,Medium,,DSA/Medium/0300_longest_increasing_subsequence.ipynb,1,1,https://leetcode.com/problems/longest-increasing-subsequence/
+chinh,81,6,S27,DC,1048,Longest String Chain,Medium,1599,DSA/Medium/1048_longest_string_chain.ipynb,,,https://leetcode.com/problems/longest-string-chain/
+chinh,82,6,S27,DCH,646,Maximum Length of Pair Chain,Medium,,DSA/Medium/0646_maximum_length_of_pair_chain.ipynb,,,https://leetcode.com/problems/maximum-length-of-pair-chain/
+chinh,83,7,S28,KD,121,Best Time to Buy and Sell Stock,Easy,,DSA/Easy/0121_best_time_to_buy_and_sell_stock.ipynb,1,1,https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+chinh,84,7,S28,NEO,309,Best Time to Buy and Sell Stock with Cooldown,Medium,,DSA/Medium/0309_best_time_to_buy_and_sell_stock_with_cooldown.ipynb,1,0,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/
+chinh,85,7,S28,DC,714,Best Time to Buy and Sell Stock with Transaction Fee,Medium,,DSA/Medium/0714_best_time_to_buy_and_sell_stock_with_transaction_fee.ipynb,,,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/
+chinh,86,7,S28,DCH,122,Best Time to Buy and Sell Stock II,Medium,,DSA/Medium/0122_best_time_to_buy_and_sell_stock_ii.ipynb,,,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+chinh,87,7,S19 + S01,GHEP,127,Word Ladder,Hard,,DSA/Hard/0127_word_ladder.ipynb,1,0,https://leetcode.com/problems/word-ladder/
+chinh,88,7,S16 + S17,GHEP,212,Word Search II,Hard,,DSA/Hard/0212_word_search_ii.ipynb,1,1,https://leetcode.com/problems/word-search-ii/
+chinh,89,7,S19 + S20 / S24,GHEP,329,Longest Increasing Path in a Matrix,Hard,,DSA/Hard/0329_longest_increasing_path_in_a_matrix.ipynb,1,0,https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
+chinh,90,7,S07 + S23 (hoặc S24),GHEP,410,Split Array Largest Sum,Hard,,DSA/Hard/0410_split_array_largest_sum.ipynb,,,https://leetcode.com/problems/split-array-largest-sum/
+chinh,91,7,S05 + S23 + S12,GHEP,630,Course Schedule III,Hard,,DSA/Hard/0630_course_schedule_iii.ipynb,,,https://leetcode.com/problems/course-schedule-iii/
+nhan_dien,,1,S01,NBD,36,Valid Sudoku,Medium,,DSA/Medium/0036_valid_sudoku.ipynb,1,0,https://leetcode.com/problems/valid-sudoku/
+nhan_dien,,1,S02,NBD,974,Subarray Sums Divisible by K,Medium,,DSA/Medium/0974_subarray_sums_divisible_by_k.ipynb,,,https://leetcode.com/problems/subarray-sums-divisible-by-k/
+nhan_dien,,1,S03,NBD,881,Boats to Save People,Medium,,DSA/Medium/0881_boats_to_save_people.ipynb,,,https://leetcode.com/problems/boats-to-save-people/
+nhan_dien,,1,S04,NBD,438,Find All Anagrams in a String,Medium,,DSA/Medium/0438_find_all_anagrams_in_a_string.ipynb,,,https://leetcode.com/problems/find-all-anagrams-in-a-string/
+nhan_dien,,2,S05,NBD,1094,Car Pooling,Medium,1441,DSA/Medium/1094_car_pooling.ipynb,,,https://leetcode.com/problems/car-pooling/
+nhan_dien,,2,S05,NBD,1288,Remove Covered Intervals,Medium,1375,DSA/Medium/1288_remove_covered_intervals.ipynb,,,https://leetcode.com/problems/remove-covered-intervals/
+nhan_dien,,2,S23,NBD,763,Partition Labels,Medium,,DSA/Medium/0763_partition_labels.ipynb,1,0,https://leetcode.com/problems/partition-labels/
+nhan_dien,,2,S06,NBD,74,Search a 2D Matrix,Medium,,DSA/Medium/0074_search_a_2d_matrix.ipynb,1,0,https://leetcode.com/problems/search-a-2d-matrix/
+nhan_dien,,2,S07,NBD,1552,Magnetic Force Between Two Balls,Medium,1919,DSA/Medium/1552_magnetic_force_between_two_balls.ipynb,,,https://leetcode.com/problems/magnetic-force-between-two-balls/
+nhan_dien,,2,S08,NBD,71,Simplify Path,Medium,,DSA/Medium/0071_simplify_path.ipynb,,,https://leetcode.com/problems/simplify-path/
+nhan_dien,,3,S09,NBD,503,Next Greater Element II,Medium,,DSA/Medium/0503_next_greater_element_ii.ipynb,,,https://leetcode.com/problems/next-greater-element-ii/
+nhan_dien,,6,S10,NBD,1696,Jump Game VI,Medium,1954,DSA/Medium/1696_jump_game_vi.ipynb,,,https://leetcode.com/problems/jump-game-vi/
+nhan_dien,,3,S11,NBD,19,Remove Nth Node From End of List,Medium,,DSA/Medium/0019_remove_nth_node_from_end_of_list.ipynb,1,1,https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+nhan_dien,,3,S12,NBD,347,Top K Frequent Elements,Medium,,DSA/Medium/0347_top_k_frequent_elements.ipynb,1,1,https://leetcode.com/problems/top-k-frequent-elements/
+nhan_dien,,3,S18,NBD,338,Counting Bits,Easy,,DSA/Easy/0338_counting_bits.ipynb,1,1,https://leetcode.com/problems/counting-bits/
+nhan_dien,,3,S18,NBD,191,Number of 1 Bits,Easy,,DSA/Easy/0191_number_of_1_bits.ipynb,1,1,https://leetcode.com/problems/number-of-1-bits/
+nhan_dien,,4,S13,NBD,437,Path Sum III,Medium,,DSA/Medium/0437_path_sum_iii.ipynb,,,https://leetcode.com/problems/path-sum-iii/
+nhan_dien,,4,S14,NBD,111,Minimum Depth of Binary Tree,Easy,,DSA/Easy/0111_minimum_depth_of_binary_tree.ipynb,,,https://leetcode.com/problems/minimum-depth-of-binary-tree/
+nhan_dien,,4,S15,NBD,701,Insert into a Binary Search Tree,Medium,,DSA/Medium/0701_insert_into_a_binary_search_tree.ipynb,,,https://leetcode.com/problems/insert-into-a-binary-search-tree/
+nhan_dien,,4,S17,NBD,131,Palindrome Partitioning,Medium,,DSA/Medium/0131_palindrome_partitioning.ipynb,1,0,https://leetcode.com/problems/palindrome-partitioning/
+nhan_dien,,5,S19,NBD,695,Max Area of Island,Medium,,DSA/Medium/0695_max_area_of_island.ipynb,1,0,https://leetcode.com/problems/max-area-of-island/
+nhan_dien,,5,S20,NBD,210,Course Schedule II,Medium,,DSA/Medium/0210_course_schedule_ii.ipynb,1,0,https://leetcode.com/problems/course-schedule-ii/
+nhan_dien,,5,S21,NBD,1319,Number of Operations to Make Network Connected,Medium,1633,DSA/Medium/1319_number_of_operations_to_make_network_connected.ipynb,,,https://leetcode.com/problems/number-of-operations-to-make-network-connected/
+nhan_dien,,5,S22,NBD,1514,Path with Maximum Probability,Medium,1846,DSA/Medium/1514_path_with_maximum_probability.ipynb,,,https://leetcode.com/problems/path-with-maximum-probability/
+nhan_dien,,6,S24,NBD,91,Decode Ways,Medium,,DSA/Medium/0091_decode_ways.ipynb,1,1,https://leetcode.com/problems/decode-ways/
+nhan_dien,,6,S25,NBD,494,Target Sum,Medium,,DSA/Medium/0494_target_sum.ipynb,1,0,https://leetcode.com/problems/target-sum/
+nhan_dien,,6,S26,NBD,516,Longest Palindromic Subsequence,Medium,,DSA/Medium/0516_longest_palindromic_subsequence.ipynb,,,https://leetcode.com/problems/longest-palindromic-subsequence/
+nhan_dien,,6,S26,NBD,97,Interleaving String,Medium,,DSA/Medium/0097_interleaving_string.ipynb,1,0,https://leetcode.com/problems/interleaving-string/
+tuy_chon,,1,S01,TC,128,Longest Consecutive Sequence,Medium,,DSA/Medium/0128_longest_consecutive_sequence.ipynb,1,1,https://leetcode.com/problems/longest-consecutive-sequence/
+tuy_chon,,1,S02,TC,238,Product of Array Except Self,Medium,,DSA/Medium/0238_product_of_array_except_self.ipynb,1,1,https://leetcode.com/problems/product-of-array-except-self/
+tuy_chon,,1,S04,TC,424,Longest Repeating Character Replacement,Medium,,DSA/Medium/0424_longest_repeating_character_replacement.ipynb,1,1,https://leetcode.com/problems/longest-repeating-character-replacement/
+tuy_chon,,2,S23,TC,45,Jump Game II,Medium,,DSA/Medium/0045_jump_game_ii.ipynb,1,0,https://leetcode.com/problems/jump-game-ii/
+tuy_chon,,2,S23,TC,134,Gas Station,Medium,,DSA/Medium/0134_gas_station.ipynb,1,0,https://leetcode.com/problems/gas-station/
+tuy_chon,,2,S06,TC,33,Search in Rotated Sorted Array,Medium,,DSA/Medium/0033_search_in_rotated_sorted_array.ipynb,1,1,https://leetcode.com/problems/search-in-rotated-sorted-array/
+tuy_chon,,2,S07,TC,1482,Minimum Number of Days to Make m Bouquets,Medium,1945,DSA/Medium/1482_minimum_number_of_days_to_make_m_bouquets.ipynb,,,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/
+tuy_chon,,2,S08,TC,150,Evaluate Reverse Polish Notation,Medium,,DSA/Medium/0150_evaluate_reverse_polish_notation.ipynb,1,0,https://leetcode.com/problems/evaluate-reverse-polish-notation/
+tuy_chon,,2,S08,TC,155,Min Stack,Medium,,DSA/Medium/0155_min_stack.ipynb,1,0,https://leetcode.com/problems/min-stack/
+tuy_chon,,3,S11,TC,143,Reorder List,Medium,,DSA/Medium/0143_reorder_list.ipynb,1,1,https://leetcode.com/problems/reorder-list/
+tuy_chon,,3,S11,TC,146,LRU Cache,Medium,,DSA/Medium/0146_lru_cache.ipynb,1,0,https://leetcode.com/problems/lru-cache/
+tuy_chon,,3,S11,TC,142,Linked List Cycle II,Medium,,DSA/Medium/0142_linked_list_cycle_ii.ipynb,,,https://leetcode.com/problems/linked-list-cycle-ii/
+tuy_chon,,3,S12,TC,621,Task Scheduler,Medium,,DSA/Medium/0621_task_scheduler.ipynb,1,0,https://leetcode.com/problems/task-scheduler/
+tuy_chon,,4,S13,TC,236,Lowest Common Ancestor of a Binary Tree,Medium,,DSA/Medium/0236_lowest_common_ancestor_of_a_binary_tree.ipynb,,,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+tuy_chon,,4,S13,TC,105,Construct Binary Tree from Preorder and Inorder Traversal,Medium,,DSA/Medium/0105_construct_binary_tree_from_preorder_and_inorder_traversal.ipynb,1,1,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+tuy_chon,,4,S15,TC,235,Lowest Common Ancestor of a Binary Search Tree,Medium,,DSA/Medium/0235_lowest_common_ancestor_of_a_binary_search_tree.ipynb,1,1,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
+tuy_chon,,4,S17,TC,90,Subsets II,Medium,,DSA/Medium/0090_subsets_ii.ipynb,1,0,https://leetcode.com/problems/subsets-ii/
+tuy_chon,,5,S19,TC,417,Pacific Atlantic Water Flow,Medium,,DSA/Medium/0417_pacific_atlantic_water_flow.ipynb,1,1,https://leetcode.com/problems/pacific-atlantic-water-flow/
+tuy_chon,,5,S20,TC,802,Find Eventual Safe States,Medium,,DSA/Medium/0802_find_eventual_safe_states.ipynb,,,https://leetcode.com/problems/find-eventual-safe-states/
+tuy_chon,,5,S21,TC,721,Accounts Merge,Medium,,DSA/Medium/0721_accounts_merge.ipynb,,,https://leetcode.com/problems/accounts-merge/
+tuy_chon,,5,S21,TC,1584,Min Cost to Connect All Points,Medium,1857,DSA/Medium/1584_min_cost_to_connect_all_points.ipynb,1,0,https://leetcode.com/problems/min-cost-to-connect-all-points/
+tuy_chon,,5,S22,TC,787,Cheapest Flights Within K Stops,Medium,,DSA/Medium/0787_cheapest_flights_within_k_stops.ipynb,1,0,https://leetcode.com/problems/cheapest-flights-within-k-stops/
+tuy_chon,,6,S24,TC,213,House Robber II,Medium,,DSA/Medium/0213_house_robber_ii.ipynb,1,1,https://leetcode.com/problems/house-robber-ii/
+tuy_chon,,6,S24,TC,152,Maximum Product Subarray,Medium,,DSA/Medium/0152_maximum_product_subarray.ipynb,1,1,https://leetcode.com/problems/maximum-product-subarray/
+du_bi_kiem_tra,,7,S17,RESERVE,51,N-Queens,Hard,,DSA/Hard/0051_n_queens.ipynb,1,0,https://leetcode.com/problems/n-queens/
+du_bi_kiem_tra,,7,S08 + S24,RESERVE,32,Longest Valid Parentheses,Hard,,DSA/Hard/0032_longest_valid_parentheses.ipynb,,,https://leetcode.com/problems/longest-valid-parentheses/
+du_bi_kiem_tra,,7,S05 + S27,RESERVE,354,Russian Doll Envelopes,Hard,,DSA/Hard/0354_russian_doll_envelopes.ipynb,,,https://leetcode.com/problems/russian-doll-envelopes/
+du_bi_kiem_tra,,7,S22 / S07 + S19 / S21,RESERVE,778,Swim in Rising Water,Hard,,DSA/Hard/0778_swim_in_rising_water.ipynb,1,0,https://leetcode.com/problems/swim-in-rising-water/
+du_bi_kiem_tra,,7,S28,RESERVE,123,Best Time to Buy and Sell Stock III,Hard,,DSA/Hard/0123_best_time_to_buy_and_sell_stock_iii.ipynb,,,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
+du_bi_kiem_tra,,7,S12,RESERVE,295,Find Median from Data Stream,Hard,,DSA/Hard/0295_find_median_from_data_stream.ipynb,1,1,https://leetcode.com/problems/find-median-from-data-stream/
+du_bi_kiem_tra,,7,S10 + S02,RESERVE,862,Shortest Subarray with Sum at Least K,Hard,,DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb,,,https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/
+du_bi_kiem_tra,,7,S11 + S12,RESERVE,23,Merge k Sorted Lists,Hard,,DSA/Hard/0023_merge_k_sorted_lists.ipynb,1,1,https://leetcode.com/problems/merge-k-sorted-lists/
+du_bi_kiem_tra,,7,S11,RESERVE,25,Reverse Nodes in k-Group,Hard,,DSA/Hard/0025_reverse_nodes_in_k_group.ipynb,1,0,https://leetcode.com/problems/reverse-nodes-in-k-group/
+du_bi_kiem_tra,,7,S26,RESERVE,115,Distinct Subsequences,Hard,,DSA/Hard/0115_distinct_subsequences.ipynb,1,0,https://leetcode.com/problems/distinct-subsequences/
+du_bi_kiem_tra,,7,S26,RESERVE,10,Regular Expression Matching,Hard,,DSA/Hard/0010_regular_expression_matching.ipynb,1,0,https://leetcode.com/problems/regular-expression-matching/
+du_bi_kiem_tra,,7,S04 + S02,RESERVE,2302,Count Subarrays With Score Less Than K,Hard,1808,,,,https://leetcode.com/problems/count-subarrays-with-score-less-than-k/
+du_bi_kiem_tra,,7,S05 + S24 + S06,RESERVE,1235,Maximum Profit in Job Scheduling,Hard,2022,,,,https://leetcode.com/problems/maximum-profit-in-job-scheduling/
+du_bi_kiem_tra,,7,S20 + S24,RESERVE,2050,Parallel Courses III,Hard,2084,,,,https://leetcode.com/problems/parallel-courses-iii/
+du_bi_kiem_tra,,7,S21,RESERVE,1579,Remove Max Number of Edges to Keep Graph Fully Traversable,Hard,2131,,,,https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/
+du_bi_kiem_tra,,7,S26,RESERVE,1092,Shortest Common Supersequence,Hard,1976,,,,https://leetcode.com/problems/shortest-common-supersequence/

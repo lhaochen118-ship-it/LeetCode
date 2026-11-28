@@ -1,0 +1,151 @@
+id,neetcode150,blind75,neetcode_pattern
+1,1,1,Arrays & Hashing
+2,1,0,Linked List
+3,1,1,Sliding Window
+4,1,0,Binary Search
+5,1,1,1-D Dynamic Programming
+7,1,0,Bit Manipulation
+10,1,0,2-D Dynamic Programming
+11,1,1,Two Pointers
+15,1,1,Two Pointers
+17,1,0,Backtracking
+19,1,1,Linked List
+20,1,1,Stack
+21,1,1,Linked List
+22,1,0,Stack
+23,1,1,Linked List
+25,1,0,Linked List
+33,1,1,Binary Search
+36,1,0,Arrays & Hashing
+39,1,1,Backtracking
+40,1,0,Backtracking
+42,1,0,Two Pointers
+43,1,0,Math & Geometry
+45,1,0,Greedy
+46,1,0,Backtracking
+48,1,1,Math & Geometry
+49,1,1,Arrays & Hashing
+50,1,0,Math & Geometry
+51,1,0,Backtracking
+53,1,1,Greedy
+54,1,1,Math & Geometry
+55,1,1,Greedy
+56,1,1,Intervals
+57,1,1,Intervals
+62,1,1,2-D Dynamic Programming
+66,1,0,Math & Geometry
+70,1,1,1-D Dynamic Programming
+72,1,0,2-D Dynamic Programming
+73,1,1,Math & Geometry
+74,1,0,Binary Search
+76,1,1,Sliding Window
+78,1,0,Backtracking
+79,1,1,Backtracking
+84,1,0,Stack
+90,1,0,Backtracking
+91,1,1,1-D Dynamic Programming
+97,1,0,2-D Dynamic Programming
+98,1,1,Trees
+100,1,1,Trees
+102,1,1,Trees
+104,1,1,Trees
+105,1,1,Trees
+110,1,0,Trees
+115,1,0,2-D Dynamic Programming
+121,1,1,Sliding Window
+124,1,1,Trees
+125,1,1,Two Pointers
+127,1,0,Graphs
+128,1,1,Arrays & Hashing
+130,1,0,Graphs
+131,1,0,Backtracking
+133,1,1,Graphs
+134,1,0,Greedy
+136,1,0,Bit Manipulation
+138,1,0,Linked List
+139,1,1,1-D Dynamic Programming
+141,1,1,Linked List
+143,1,1,Linked List
+146,1,0,Linked List
+150,1,0,Stack
+152,1,1,1-D Dynamic Programming
+153,1,1,Binary Search
+155,1,0,Stack
+167,1,0,Two Pointers
+190,1,1,Bit Manipulation
+191,1,1,Bit Manipulation
+198,1,1,1-D Dynamic Programming
+199,1,0,Trees
+200,1,1,Graphs
+202,1,0,Math & Geometry
+206,1,1,Linked List
+207,1,1,Graphs
+208,1,1,Tries
+210,1,0,Graphs
+211,1,1,Tries
+212,1,1,Tries
+213,1,1,1-D Dynamic Programming
+215,1,0,Heap / Priority Queue
+217,1,1,Arrays & Hashing
+226,1,1,Trees
+230,1,1,Trees
+235,1,1,Trees
+238,1,1,Arrays & Hashing
+239,1,0,Sliding Window
+242,1,1,Arrays & Hashing
+252,1,1,Intervals
+253,1,1,Intervals
+261,1,1,Graphs
+268,1,1,Bit Manipulation
+269,1,1,Advanced Graphs
+271,1,1,Arrays & Hashing
+286,1,0,Graphs
+287,1,0,Linked List
+295,1,1,Heap / Priority Queue
+297,1,1,Trees
+300,1,1,1-D Dynamic Programming
+309,1,0,2-D Dynamic Programming
+312,1,0,2-D Dynamic Programming
+322,1,1,1-D Dynamic Programming
+323,1,1,Graphs
+329,1,0,2-D Dynamic Programming
+332,1,0,Advanced Graphs
+338,1,1,Bit Manipulation
+347,1,1,Arrays & Hashing
+355,1,0,Heap / Priority Queue
+371,1,1,Bit Manipulation
+416,1,0,1-D Dynamic Programming
+417,1,1,Graphs
+424,1,1,Sliding Window
+435,1,1,Intervals
+494,1,0,2-D Dynamic Programming
+518,1,0,2-D Dynamic Programming
+543,1,0,Trees
+567,1,0,Sliding Window
+572,1,1,Trees
+621,1,0,Heap / Priority Queue
+647,1,1,1-D Dynamic Programming
+678,1,0,Greedy
+684,1,0,Graphs
+695,1,0,Graphs
+703,1,0,Heap / Priority Queue
+704,1,0,Binary Search
+739,1,0,Stack
+743,1,0,Advanced Graphs
+746,1,0,1-D Dynamic Programming
+763,1,0,Greedy
+778,1,0,Advanced Graphs
+787,1,0,Advanced Graphs
+846,1,0,Greedy
+853,1,0,Stack
+875,1,0,Binary Search
+973,1,0,Heap / Priority Queue
+981,1,0,Binary Search
+994,1,0,Graphs
+1046,1,0,Heap / Priority Queue
+1143,1,1,2-D Dynamic Programming
+1448,1,0,Trees
+1584,1,0,Advanced Graphs
+1851,1,0,Intervals
+1899,1,0,Greedy
+2013,1,0,Math & Geometry
