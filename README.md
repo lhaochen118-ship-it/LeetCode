@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2461 notebook** — DSA/Easy: 833 · DSA/Medium: 1164 · DSA/Hard: 449 · SQL: 13 · Shell: 2
+**Tổng: 2481 notebook** — DSA/Easy: 833 · DSA/Medium: 1184 · DSA/Hard: 449 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1164 bài
+## DSA — Medium — 1184 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2013,6 +2013,26 @@ Shell/                            bài Shell (Bash)
 | 4057 | [Number of Intersecting Interval Pairs II](https://leetcode.com/problems/number-of-intersecting-interval-pairs-ii/) | [4057_number_of_intersecting_interval_pairs_ii.ipynb](DSA/Medium/4057_number_of_intersecting_interval_pairs_ii.ipynb) |
 | 4058 | [Maximum Pulse Value After One Subarray Rotation](https://leetcode.com/problems/maximum-pulse-value-after-one-subarray-rotation/) | [4058_maximum_pulse_value_after_one_subarray_rotation.ipynb](DSA/Medium/4058_maximum_pulse_value_after_one_subarray_rotation.ipynb) |
 | 4062 | [Transform Array Using Pair Operations](https://leetcode.com/problems/transform-array-using-pair-operations/) | [4062_transform_array_using_pair_operations.ipynb](DSA/Medium/4062_transform_array_using_pair_operations.ipynb) |
+| 4063 | [Longest Subarray Divisible by K with At Most One Negation I](https://leetcode.com/problems/longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | [4063_longest_subarray_divisible_by_k_with_at_most_one_negation_i.ipynb](DSA/Medium/4063_longest_subarray_divisible_by_k_with_at_most_one_negation_i.ipynb) |
+| 4066 | [Maximum Equal Adjacent Pairs After at Most One Replacement](https://leetcode.com/problems/maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | [4066_maximum_equal_adjacent_pairs_after_at_most_one_replacement.ipynb](DSA/Medium/4066_maximum_equal_adjacent_pairs_after_at_most_one_replacement.ipynb) |
+| 4067 | [Longest Subarray With Restricted Pair Sums](https://leetcode.com/problems/longest-subarray-with-restricted-pair-sums/) | [4067_longest_subarray_with_restricted_pair_sums.ipynb](DSA/Medium/4067_longest_subarray_with_restricted_pair_sums.ipynb) |
+| 4069 | [Best Time to Buy and Sell Stock with Cooldown II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown-ii/) | [4069_best_time_to_buy_and_sell_stock_with_cooldown_ii.ipynb](DSA/Medium/4069_best_time_to_buy_and_sell_stock_with_cooldown_ii.ipynb) |
+| 4071 | [Minimum Rotations to Dial a Number II](https://leetcode.com/problems/minimum-rotations-to-dial-a-number-ii/) | [4071_minimum_rotations_to_dial_a_number_ii.ipynb](DSA/Medium/4071_minimum_rotations_to_dial_a_number_ii.ipynb) |
+| 4072 | [Maximum Alternating Subarray Sum With One Deletion](https://leetcode.com/problems/maximum-alternating-subarray-sum-with-one-deletion/) | [4072_maximum_alternating_subarray_sum_with_one_deletion.ipynb](DSA/Medium/4072_maximum_alternating_subarray_sum_with_one_deletion.ipynb) |
+| 4075 | [Longest Resilient Subarray I](https://leetcode.com/problems/longest-resilient-subarray-i/) | [4075_longest_resilient_subarray_i.ipynb](DSA/Medium/4075_longest_resilient_subarray_i.ipynb) |
+| 4076 | [Longest Resilient Subarray II](https://leetcode.com/problems/longest-resilient-subarray-ii/) | [4076_longest_resilient_subarray_ii.ipynb](DSA/Medium/4076_longest_resilient_subarray_ii.ipynb) |
+| 4079 | [Prime Subset Selection I](https://leetcode.com/problems/prime-subset-selection-i/) | [4079_prime_subset_selection_i.ipynb](DSA/Medium/4079_prime_subset_selection_i.ipynb) |
+| 4080 | [Design Bus Seat Booking System](https://leetcode.com/problems/design-bus-seat-booking-system/) | [4080_design_bus_seat_booking_system.ipynb](DSA/Medium/4080_design_bus_seat_booking_system.ipynb) |
+| 4084 | [Last Visited Cell in a Directional Grid](https://leetcode.com/problems/last-visited-cell-in-a-directional-grid/) | [4084_last_visited_cell_in_a_directional_grid.ipynb](DSA/Medium/4084_last_visited_cell_in_a_directional_grid.ipynb) |
+| 4085 | [Find Root of a Colored Tree](https://leetcode.com/problems/find-root-of-a-colored-tree/) | [4085_find_root_of_a_colored_tree.ipynb](DSA/Medium/4085_find_root_of_a_colored_tree.ipynb) |
+| 4087 | [Maximum Subarray Sum of Fixed Length After at Most K Swaps](https://leetcode.com/problems/maximum-subarray-sum-of-fixed-length-after-at-most-k-swaps/) | [4087_maximum_subarray_sum_of_fixed_length_after_at_most_k_swaps.ipynb](DSA/Medium/4087_maximum_subarray_sum_of_fixed_length_after_at_most_k_swaps.ipynb) |
+| 4089 | [Count Subarrays With Loose Bounds](https://leetcode.com/problems/count-subarrays-with-loose-bounds/) | [4089_count_subarrays_with_loose_bounds.ipynb](DSA/Medium/4089_count_subarrays_with_loose_bounds.ipynb) |
+| 4090 | [Count Magical Substring Pairs I](https://leetcode.com/problems/count-magical-substring-pairs-i/) | [4090_count_magical_substring_pairs_i.ipynb](DSA/Medium/4090_count_magical_substring_pairs_i.ipynb) |
+| 4093 | [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements/) | [4093_maximize_sum_after_at_most_k_digit_rearrangements.ipynb](DSA/Medium/4093_maximize_sum_after_at_most_k_digit_rearrangements.ipynb) |
+| 4094 | [Count Frequency Staircase Subarrays I](https://leetcode.com/problems/count-frequency-staircase-subarrays-i/) | [4094_count_frequency_staircase_subarrays_i.ipynb](DSA/Medium/4094_count_frequency_staircase_subarrays_i.ipynb) |
+| 4096 | [Simulate Bomb Explosions and Falling Boxes](https://leetcode.com/problems/simulate-bomb-explosions-and-falling-boxes/) | [4096_simulate_bomb_explosions_and_falling_boxes.ipynb](DSA/Medium/4096_simulate_bomb_explosions_and_falling_boxes.ipynb) |
+| 4098 | [Minimize the Maximum Value of GCD-Connected Array](https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/) | [4098_minimize_the_maximum_value_of_gcd_connected_array.ipynb](DSA/Medium/4098_minimize_the_maximum_value_of_gcd_connected_array.ipynb) |
+| 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | [4099_minimum_operations_to_sort_with_locked_indices.ipynb](DSA/Medium/4099_minimum_operations_to_sort_with_locked_indices.ipynb) |
 | 4101 | [Find All Numbers Disappeared in an Array III](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-iii/) | [4101_find_all_numbers_disappeared_in_an_array_iii.ipynb](DSA/Medium/4101_find_all_numbers_disappeared_in_an_array_iii.ipynb) |
 | 4102 | [Count Valid Substrings I](https://leetcode.com/problems/count-valid-substrings-i/) | [4102_count_valid_substrings_i.ipynb](DSA/Medium/4102_count_valid_substrings_i.ipynb) |
 | 4103 | [Remove Elements by Type and Color](https://leetcode.com/problems/remove-elements-by-type-and-color/) | [4103_remove_elements_by_type_and_color.ipynb](DSA/Medium/4103_remove_elements_by_type_and_color.ipynb) |

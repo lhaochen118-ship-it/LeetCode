@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 28/11/2026, sau đợt 82 (Medium)
+- Cập nhật: 28/11/2026, sau đợt Medium ngược 1 (Medium, tính từ cuối danh sách đếm lên)
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1164/1958 — ID Medium tiếp theo: 2336, 2337, 2340, 2342, 2343, 2345, 2348, 2349, 2352, 2353, …
+- Medium: 1184/1958 — ID Medium tiếp theo (từ đầu): 2336, 2337, 2340, 2342, 2343, 2345, 2348, 2349, 2352, 2353, … · (từ cuối đếm lên): 4040, 4039, 4036, 4035, 4034, 4032, 4031, 4026, 4025, 4022, …
 - Hard: 449/920 — làm sau khi hết Medium, theo ID tăng dần; ID Hard tiếp theo: 864, 871, 878, 879, 882, …
-- Tổng DSA: 2446/3711 (65,9%) — số bài DSA còn lại: 1265 (Medium 794, Hard 471)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2461 notebook
+- Tổng DSA: 2466/3711 (66,5%) — số bài DSA còn lại: 1245 (Medium 774, Hard 471)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2481 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -958,3 +958,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs, chữ ký đối chiếu lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 2291 (`maximumProfit(self, present, future, budget)`), 2297 (`minCost(self, nums, costs)`), 2323 (`minimumTime(self, jobs, workers)`), 2330 (`makePalindrome(self, s)`). Bài 2326 tự dựng ListNode + hàm dựng/xuất danh sách. Ví dụ tự dựng (kiểm chứng bằng brute force/assert) — đối chiếu lại đề gốc: 2288 (`"$9999999999"`, d=1 → `"$9899999999.01"`), 2289 (`[5,4,4]` → 2; `[10,1,2,3,1,4]` → 4), 2291 (`[4,3,3]`, `[9,6,6]`, 6 → 6), 2294 (`[1,4,7,10]`, k=2 → 4), 2295, 2297 (`[3,1,2,5]`, `[0,1,100,1]` → 1), 2300, 2304, 2305 (`[6,5,5,4,4]`, k=2 → 13), 2310 ((10,1) → 10; (4,9) → −1), 2311 (`"10"`, k=1 → 1), 2316 (n=6, `[[0,1],[0,2],[3,4]]` → 11), 2317 (`[6,5,3]` → 7), 2320 (n=3..6 → 25, 64, 169, 441), 2323 (`[6,6]`, `[3,2]` → 3; `[10,9,8]`, `[3,3,3]` → 4), 2326, 2327 ((10,1,10) → 512), 2330 (`"aabbcc"` → true; `"abcdxyz"` → false), 2332 (`[10]`, `[8,9,10]`, 3 → 7), 2333 (`[0,0]`, `[3,3]`, 3, 0 → 5). Một agent làm tuần tự cả đợt (có tạm dừng do giới hạn usage rồi làm tiếp). Đã tự kiểm tra lại 20 file: 63–84 cell, 28.009–31.353 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.446 (Easy 833 · Medium 1164 · Hard 449), SQL 13, Shell 2 → README 2.461 = số file; Excel 2.446 "Đã có notebook" ở sheet DSA (2.461 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có trên main): 2336, 2337, 2340, 2342, 2343, 2345, 2348, 2349, 2352, 2353, 2358, 2359, 2364, 2365, 2368, 2369, 2370, 2374, 2375, 2378. Còn 794 bài Medium, 471 bài Hard chưa có trên main.
+
+### Đợt Medium ngược 1 (Medium, tính từ cuối danh sách đếm lên) — 28/11/2026
+
+- Đã xong (Medium): 4099, 4098, 4096, 4094, 4093, 4090, 4089, 4087, 4085, 4084, 4080, 4079, 4076, 4075, 4072, 4071, 4069, 4067, 4066, 4063
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Medium theo hướng ngược (ID giảm dần, từ cuối danh sách đếm lên), song song với phiên làm Medium tăng dần (Đợt 80, 81, 82…). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 4096 (`finalGrid(self, grid)` — doocs không có lời giải/chữ ký, tên method là PHỎNG ĐOÁN), 4087 (`maxSum(self, nums, length, k)` theo doocs), 4069 (`maxProfit(self, prices, cooldown, costs)` — tên method và thứ tự tham số là PHỎNG ĐOÁN). Bài không Premium nhưng doocs chưa có lời giải: 4072 (`maxAlternatingSum(self, nums)` — tên method PHỎNG ĐOÁN, cần đối chiếu skeleton thật). Bài thiết kế 4080 (`BusBooking`: bộ chạy chuỗi lệnh, đối chiếu mô hình phát lại lịch sử). Nhiều đáp án → test bằng hàm kiểm tra hợp lệ: 4079. Ví dụ tự dựng (kiểm chứng bằng brute force/BFS/vét cạn) — đối chiếu lại đề gốc: 4099 (`[2,1,3,6,4,5,7]`, locked `[1,0,1,0,1,1,1]`, k=3 → 6), 4098 ((5,1,9) → 16; (6,3,25) → 32), 4096 (`[[#,-],[-,*]]` → `[[-,-],[-,*]]`), 4094 (`[2,2,1]` → 3; `[1,2,2]` → 4), 4093 (`[19,91,109,5,340]`, k=2 → 1455), 4090 (`"aaaa"` → 10; `"aaba"` → 4), 4089 (`[3,5,2,8,1,4,4,6,5]`, 2, 5 → 10), 4087 (`[5,-3,-2,4,-1,6]`, 3, 2 → 15), 4085 (7 đỉnh `"WRRRBBW"` → 5), 4084 (`[[D,L],[R,U]]` → `[0,1]`), 4079 ((30,50) → `[2,3,5,7,11,13]`), 4076 (`[3,9,15,21,27,4,10]`, 6 → 5), 4075 (`[6,10,14,18,22,3]`, 4 → 5), 4072 (`[3,-2,4,6,-1]` → 12), 4071 (`"85039"` → 15), 4069 (`[3,8,2,9,1,6]`, 1, `[5,1,2,3,4,5]` → 8), 4067 (`[1,1,3,4,2,6]` → 3), 4066 (`[5,5,7,5,7,7,9,7]` → 5), 4063 (`[3,-1,4,1,-5,9]`, 5 → 6). Một agent làm tuần tự cả đợt. Đã tự kiểm tra lại 20 file: 58–71 cell, 28.066–44.092 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy. Đã gộp main trước khi ghi.
+- Số đếm sau đợt: DSA 2.466 (Easy 833 · Medium 1184 · Hard 449), SQL 13, Shell 2 → README 2.481 = số file; Excel 2.466 "Đã có notebook" ở sheet DSA (2.481 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tính từ cuối danh sách đếm lên; tra Excel, chưa có trên main): 4040, 4039, 4036, 4035, 4034, 4032, 4031, 4026, 4025, 4022, 4021, 4019, 4016, 4015, 4014, 4012, 4011, 4008, 4002, 4001. Còn 774 bài Medium, 471 bài Hard chưa có trên main.
