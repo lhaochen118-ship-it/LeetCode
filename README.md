@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2501 notebook** — DSA/Easy: 833 · DSA/Medium: 1204 · DSA/Hard: 449 · SQL: 13 · Shell: 2
+**Tổng: 2521 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 449 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1204 bài
+## DSA — Medium — 1224 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2004,6 +2004,26 @@ Shell/                            bài Shell (Bash)
 | 2330 | [Valid Palindrome IV](https://leetcode.com/problems/valid-palindrome-iv/) | [2330_valid_palindrome_iv.ipynb](DSA/Medium/2330_valid_palindrome_iv.ipynb) |
 | 2332 | [The Latest Time to Catch a Bus](https://leetcode.com/problems/the-latest-time-to-catch-a-bus/) | [2332_the_latest_time_to_catch_a_bus.ipynb](DSA/Medium/2332_the_latest_time_to_catch_a_bus.ipynb) |
 | 2333 | [Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | [2333_minimum_sum_of_squared_difference.ipynb](DSA/Medium/2333_minimum_sum_of_squared_difference.ipynb) |
+| 2336 | [Smallest Number in Infinite Set](https://leetcode.com/problems/smallest-number-in-infinite-set/) | [2336_smallest_number_in_infinite_set.ipynb](DSA/Medium/2336_smallest_number_in_infinite_set.ipynb) |
+| 2337 | [Move Pieces to Obtain a String](https://leetcode.com/problems/move-pieces-to-obtain-a-string/) | [2337_move_pieces_to_obtain_a_string.ipynb](DSA/Medium/2337_move_pieces_to_obtain_a_string.ipynb) |
+| 2340 | [Minimum Adjacent Swaps to Make a Valid Array](https://leetcode.com/problems/minimum-adjacent-swaps-to-make-a-valid-array/) | [2340_minimum_adjacent_swaps_to_make_a_valid_array.ipynb](DSA/Medium/2340_minimum_adjacent_swaps_to_make_a_valid_array.ipynb) |
+| 2342 | [Max Sum of a Pair With Equal Sum of Digits](https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits/) | [2342_max_sum_of_a_pair_with_equal_sum_of_digits.ipynb](DSA/Medium/2342_max_sum_of_a_pair_with_equal_sum_of_digits.ipynb) |
+| 2343 | [Query Kth Smallest Trimmed Number](https://leetcode.com/problems/query-kth-smallest-trimmed-number/) | [2343_query_kth_smallest_trimmed_number.ipynb](DSA/Medium/2343_query_kth_smallest_trimmed_number.ipynb) |
+| 2345 | [Finding the Number of Visible Mountains](https://leetcode.com/problems/finding-the-number-of-visible-mountains/) | [2345_finding_the_number_of_visible_mountains.ipynb](DSA/Medium/2345_finding_the_number_of_visible_mountains.ipynb) |
+| 2348 | [Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays/) | [2348_number_of_zero_filled_subarrays.ipynb](DSA/Medium/2348_number_of_zero_filled_subarrays.ipynb) |
+| 2349 | [Design a Number Container System](https://leetcode.com/problems/design-a-number-container-system/) | [2349_design_a_number_container_system.ipynb](DSA/Medium/2349_design_a_number_container_system.ipynb) |
+| 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | [2352_equal_row_and_column_pairs.ipynb](DSA/Medium/2352_equal_row_and_column_pairs.ipynb) |
+| 2353 | [Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/) | [2353_design_a_food_rating_system.ipynb](DSA/Medium/2353_design_a_food_rating_system.ipynb) |
+| 2358 | [Maximum Number of Groups Entering a Competition](https://leetcode.com/problems/maximum-number-of-groups-entering-a-competition/) | [2358_maximum_number_of_groups_entering_a_competition.ipynb](DSA/Medium/2358_maximum_number_of_groups_entering_a_competition.ipynb) |
+| 2359 | [Find Closest Node to Given Two Nodes](https://leetcode.com/problems/find-closest-node-to-given-two-nodes/) | [2359_find_closest_node_to_given_two_nodes.ipynb](DSA/Medium/2359_find_closest_node_to_given_two_nodes.ipynb) |
+| 2364 | [Count Number of Bad Pairs](https://leetcode.com/problems/count-number-of-bad-pairs/) | [2364_count_number_of_bad_pairs.ipynb](DSA/Medium/2364_count_number_of_bad_pairs.ipynb) |
+| 2365 | [Task Scheduler II](https://leetcode.com/problems/task-scheduler-ii/) | [2365_task_scheduler_ii.ipynb](DSA/Medium/2365_task_scheduler_ii.ipynb) |
+| 2368 | [Reachable Nodes With Restrictions](https://leetcode.com/problems/reachable-nodes-with-restrictions/) | [2368_reachable_nodes_with_restrictions.ipynb](DSA/Medium/2368_reachable_nodes_with_restrictions.ipynb) |
+| 2369 | [Check if There is a Valid Partition For The Array](https://leetcode.com/problems/check-if-there-is-a-valid-partition-for-the-array/) | [2369_check_if_there_is_a_valid_partition_for_the_array.ipynb](DSA/Medium/2369_check_if_there_is_a_valid_partition_for_the_array.ipynb) |
+| 2370 | [Longest Ideal Subsequence](https://leetcode.com/problems/longest-ideal-subsequence/) | [2370_longest_ideal_subsequence.ipynb](DSA/Medium/2370_longest_ideal_subsequence.ipynb) |
+| 2374 | [Node With Highest Edge Score](https://leetcode.com/problems/node-with-highest-edge-score/) | [2374_node_with_highest_edge_score.ipynb](DSA/Medium/2374_node_with_highest_edge_score.ipynb) |
+| 2375 | [Construct Smallest Number From DI String](https://leetcode.com/problems/construct-smallest-number-from-di-string/) | [2375_construct_smallest_number_from_di_string.ipynb](DSA/Medium/2375_construct_smallest_number_from_di_string.ipynb) |
+| 2378 | [Choose Edges to Maximize Score in a Tree](https://leetcode.com/problems/choose-edges-to-maximize-score-in-a-tree/) | [2378_choose_edges_to_maximize_score_in_a_tree.ipynb](DSA/Medium/2378_choose_edges_to_maximize_score_in_a_tree.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
