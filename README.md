@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2561 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 489 · SQL: 13 · Shell: 2
+**Tổng: 2581 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 509 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 489 bài
+## DSA — Hard — 509 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2257,6 +2257,26 @@ Shell/                            bài Shell (Bash)
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 2858 | [Minimum Edge Reversals So Every Node Is Reachable](https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/) | [2858_minimum_edge_reversals_so_every_node_is_reachable.ipynb](DSA/Hard/2858_minimum_edge_reversals_so_every_node_is_reachable.ipynb) |
+| 2862 | [Maximum Element-Sum of a Complete Subset of Indices](https://leetcode.com/problems/maximum-element-sum-of-a-complete-subset-of-indices/) | [2862_maximum_element_sum_of_a_complete_subset_of_indices.ipynb](DSA/Hard/2862_maximum_element_sum_of_a_complete_subset_of_indices.ipynb) |
+| 2867 | [Count Valid Paths in a Tree](https://leetcode.com/problems/count-valid-paths-in-a-tree/) | [2867_count_valid_paths_in_a_tree.ipynb](DSA/Hard/2867_count_valid_paths_in_a_tree.ipynb) |
+| 2868 | [The Wording Game](https://leetcode.com/problems/the-wording-game/) | [2868_the_wording_game.ipynb](DSA/Hard/2868_the_wording_game.ipynb) |
+| 2872 | [Maximum Number of K-Divisible Components](https://leetcode.com/problems/maximum-number-of-k-divisible-components/) | [2872_maximum_number_of_k_divisible_components.ipynb](DSA/Hard/2872_maximum_number_of_k_divisible_components.ipynb) |
+| 2876 | [Count Visited Nodes in a Directed Graph](https://leetcode.com/problems/count-visited-nodes-in-a-directed-graph/) | [2876_count_visited_nodes_in_a_directed_graph.ipynb](DSA/Hard/2876_count_visited_nodes_in_a_directed_graph.ipynb) |
+| 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | [2897_apply_operations_on_array_to_maximize_sum_of_squares.ipynb](DSA/Hard/2897_apply_operations_on_array_to_maximize_sum_of_squares.ipynb) |
+| 2902 | [Count of Sub-Multisets With Bounded Sum](https://leetcode.com/problems/count-of-sub-multisets-with-bounded-sum/) | [2902_count_of_sub_multisets_with_bounded_sum.ipynb](DSA/Hard/2902_count_of_sub_multisets_with_bounded_sum.ipynb) |
+| 2911 | [Minimum Changes to Make K Semi-palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | [2911_minimum_changes_to_make_k_semi_palindromes.ipynb](DSA/Hard/2911_minimum_changes_to_make_k_semi_palindromes.ipynb) |
+| 2912 | [Number of Ways to Reach Destination in the Grid](https://leetcode.com/problems/number-of-ways-to-reach-destination-in-the-grid/) | [2912_number_of_ways_to_reach_destination_in_the_grid.ipynb](DSA/Hard/2912_number_of_ways_to_reach_destination_in_the_grid.ipynb) |
+| 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | [2916_subarrays_distinct_element_sum_of_squares_ii.ipynb](DSA/Hard/2916_subarrays_distinct_element_sum_of_squares_ii.ipynb) |
+| 2920 | [Maximum Points After Collecting Coins From All Nodes](https://leetcode.com/problems/maximum-points-after-collecting-coins-from-all-nodes/) | [2920_maximum_points_after_collecting_coins_from_all_nodes.ipynb](DSA/Hard/2920_maximum_points_after_collecting_coins_from_all_nodes.ipynb) |
+| 2921 | [Maximum Profitable Triplets With Increasing Prices II](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-ii/) | [2921_maximum_profitable_triplets_with_increasing_prices_ii.ipynb](DSA/Hard/2921_maximum_profitable_triplets_with_increasing_prices_ii.ipynb) |
+| 2926 | [Maximum Balanced Subsequence Sum](https://leetcode.com/problems/maximum-balanced-subsequence-sum/) | [2926_maximum_balanced_subsequence_sum.ipynb](DSA/Hard/2926_maximum_balanced_subsequence_sum.ipynb) |
+| 2927 | [Distribute Candies Among Children III](https://leetcode.com/problems/distribute-candies-among-children-iii/) | [2927_distribute_candies_among_children_iii.ipynb](DSA/Hard/2927_distribute_candies_among_children_iii.ipynb) |
+| 2931 | [Maximum Spending After Buying Items](https://leetcode.com/problems/maximum-spending-after-buying-items/) | [2931_maximum_spending_after_buying_items.ipynb](DSA/Hard/2931_maximum_spending_after_buying_items.ipynb) |
+| 2935 | [Maximum Strong Pair XOR II](https://leetcode.com/problems/maximum-strong-pair-xor-ii/) | [2935_maximum_strong_pair_xor_ii.ipynb](DSA/Hard/2935_maximum_strong_pair_xor_ii.ipynb) |
+| 2940 | [Find Building Where Alice and Bob Can Meet](https://leetcode.com/problems/find-building-where-alice-and-bob-can-meet/) | [2940_find_building_where_alice_and_bob_can_meet.ipynb](DSA/Hard/2940_find_building_where_alice_and_bob_can_meet.ipynb) |
+| 2941 | [Maximum GCD-Sum of a Subarray](https://leetcode.com/problems/maximum-gcd-sum-of-a-subarray/) | [2941_maximum_gcd_sum_of_a_subarray.ipynb](DSA/Hard/2941_maximum_gcd_sum_of_a_subarray.ipynb) |
+| 2945 | [Find Maximum Non-decreasing Array Length](https://leetcode.com/problems/find-maximum-non-decreasing-array-length/) | [2945_find_maximum_non_decreasing_array_length.ipynb](DSA/Hard/2945_find_maximum_non_decreasing_array_length.ipynb) |
 | 2949 | [Count Beautiful Substrings II](https://leetcode.com/problems/count-beautiful-substrings-ii/) | [2949_count_beautiful_substrings_ii.ipynb](DSA/Hard/2949_count_beautiful_substrings_ii.ipynb) |
 | 2953 | [Count Complete Substrings](https://leetcode.com/problems/count-complete-substrings/) | [2953_count_complete_substrings.ipynb](DSA/Hard/2953_count_complete_substrings.ipynb) |
 | 2954 | [Count the Number of Infection Sequences](https://leetcode.com/problems/count-the-number-of-infection-sequences/) | [2954_count_the_number_of_infection_sequences.ipynb](DSA/Hard/2954_count_the_number_of_infection_sequences.ipynb) |

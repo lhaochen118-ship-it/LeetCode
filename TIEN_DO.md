@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 29/11/2026, sau Đợt Hard 23
+- Cập nhật: 29/11/2026, sau Đợt Hard 24
 - Easy: 833/833 — đã xong toàn bộ
 - Medium: 1224/1958 — ID Medium tiếp theo (từ đầu): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, … · (từ cuối đếm lên): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, …
-- Hard: 489/920 — ID Hard tiếp theo (từ đầu): 864, 871, 878, 879, 882, 887, 891, 895, 899, 902, … · (từ cuối đếm lên): 2945, 2941, 2940, 2935, 2931, 2927, 2926, 2921, 2920, 2916, …
-- Tổng DSA: 2546/3711 (68,6%) — số bài DSA còn lại: 1165 (Medium 734, Hard 431)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2561 notebook
+- Hard: 509/920 — ID Hard tiếp theo (từ đầu): 864, 871, 878, 879, 882, 887, 891, 895, 899, 902, … · (từ cuối đếm lên): 2851, 2846, 2842, 2836, 2835, 2827, 2819, 2818, 2814, 2813, …
+- Tổng DSA: 2566/3711 (69,1%) — số bài DSA còn lại: 1145 (Medium 734, Hard 411)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2581 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1003,3 +1003,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Hard theo hướng ngược (ID giảm dần), song song với các phiên làm Medium. Bài Premium (đề lấy từ doocs, chữ ký theo lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 3018 (`maximumProcessableQueries(self, nums, queries)`), 3009 (`maxIntersectionCount(self, y)`), 2969 (`minimumCoins(self, prices)`). 2949: doocs chỉ có lời giải TypeScript, chữ ký `beautifulSubstrings(self, s, k)` theo skeleton của bài 2947 — cần đối chiếu skeleton thật. Edge case/phản ví dụ ở mục 12–13 đều tự dựng và kiểm chứng bằng brute force — đối chiếu lại đề gốc; không thấy ví dụ doocs nào có vẻ sai. Một agent làm tuần tự cả đợt (có tạm dừng theo yêu cầu rồi làm tiếp). Đã tự kiểm tra lại 20 file: 60–73 cell, 28.078–38.997 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.546 (Easy 833 · Medium 1224 · Hard 489), SQL 13, Shell 2 → README 2.561 = số file; Excel 2.546 "Đã có notebook" ở sheet DSA (2.561 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 2945, 2941, 2940, 2935, 2931, 2927, 2926, 2921, 2920, 2916, 2912, 2911, 2902, 2897, 2876, 2872, 2868, 2867, 2862, 2858. Còn 431 bài Hard chưa có.
+
+### Đợt Hard 24 (nhóm Hard, tính từ cuối danh sách đếm lên) — 29/11/2026
+
+- Đã xong (Hard): 2945, 2941, 2940, 2935, 2931, 2927, 2926, 2921, 2920, 2916, 2912, 2911, 2902, 2897, 2876, 2872, 2868, 2867, 2862, 2858
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Hard theo hướng ngược (ID giảm dần), song song với các phiên làm Medium. Bài Premium (đề lấy từ doocs, chữ ký theo lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 2941 (`maxGcdSum(self, nums, k)`), 2927 (`distributeCandies(self, n, limit)`), 2921 (`maxProfit(self, prices, profits)`), 2912 (`numberOfWays(self, n, m, k, source, dest)`), 2868 (`canAliceWin(self, a, b)`). Chứng minh chỉ phác thảo bước then chốt, phần còn lại kiểm chứng thực nghiệm (notebook ghi rõ): 2868 (chiến lược "đánh từ nhỏ nhất hợp lệ" đối chiếu minimax đầy đủ trên ~20.000 ván ngẫu nhiên), 2945 (bổ đề trạng thái trội đối chiếu DP O(n³) độc lập). 2940, 2872: mục 13 có thêm một "lỗi giả" (code trông sai nhưng đúng) để giảng, ngoài ≥4 lỗi thật có phản ví dụ chạy được. Edge case/phản ví dụ tự dựng đều kiểm chứng bằng brute force — đối chiếu lại đề gốc; không thấy ví dụ doocs nào có vẻ sai. Một agent làm tuần tự cả đợt. Đã tự kiểm tra lại 20 file: 60–78 cell, 28.002–32.177 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
+- Số đếm sau đợt: DSA 2.566 (Easy 833 · Medium 1224 · Hard 509), SQL 13, Shell 2 → README 2.581 = số file; Excel 2.566 "Đã có notebook" ở sheet DSA (2.581 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 2851, 2846, 2842, 2836, 2835, 2827, 2819, 2818, 2814, 2813, 2809, 2801, 2792, 2791, 2790, 2781, 2763, 2753, 2751, 2742. Còn 411 bài Hard chưa có.
