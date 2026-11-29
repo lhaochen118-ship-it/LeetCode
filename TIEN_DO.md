@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 29/11/2026, sau Đợt Hard 22
+- Cập nhật: 29/11/2026, sau Đợt Hard 23
 - Easy: 833/833 — đã xong toàn bộ
 - Medium: 1224/1958 — ID Medium tiếp theo (từ đầu): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, … · (từ cuối đếm lên): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, …
-- Hard: 469/920 — ID Hard tiếp theo (từ đầu): 864, 871, 878, 879, 882, 887, 891, 895, 899, 902, … · (từ cuối đếm lên): 3027, 3022, 3018, 3017, 3013, 3009, 3008, 3003, 2999, 2983, …
-- Tổng DSA: 2526/3711 (68,1%) — số bài DSA còn lại: 1185 (Medium 734, Hard 451)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2541 notebook
+- Hard: 489/920 — ID Hard tiếp theo (từ đầu): 864, 871, 878, 879, 882, 887, 891, 895, 899, 902, … · (từ cuối đếm lên): 2945, 2941, 2940, 2935, 2931, 2927, 2926, 2921, 2920, 2916, …
+- Tổng DSA: 2546/3711 (68,6%) — số bài DSA còn lại: 1165 (Medium 734, Hard 431)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2561 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -994,3 +994,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Hard theo hướng ngược (ID giảm dần), song song với các phiên làm Medium tăng dần và Medium ngược. Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 3104 (`maxSubstringLength(self, s)` theo doocs), 3088 (`makeAntiPalindrome(self, s)` theo doocs), 3037 (`findPattern(self, stream, pattern)` — doocs không có lời giải, chữ ký PHỎNG ĐOÁN theo bài 3023; lớp `InfiniteStream` trong notebook là bản giả lập, ví dụ của đề chỉ cho đoạn đầu luồng nên giả lập lặp lại đoạn đó). 3049: doocs không có lời giải Python, chữ ký `earliestSecondToMarkIndices(self, nums, changeIndices)` lấy theo bài 3048 — cần đối chiếu skeleton thật. 3117: ví dụ 2 của đề ghi "3 cách chia" nhưng vét cạn đếm được 6 cách (đáp án 17 không đổi) — notebook có ghi chú, đối chiếu lại đề gốc. Edge case tự dựng đều kiểm chứng bằng brute force/BFS (3108 brute trạng thái, 3086 và 3049 BFS mô phỏng luật chơi, 3068 brute BFS, 3031 BFS mọi chuỗi). Một agent làm tuần tự cả đợt. Đã tự kiểm tra lại 20 file: 61–76 cell, 26.155–42.648 ký tự, đủ mục 1–20, chạy sạch trên kernel mới (mỗi notebook 1–6 s), không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.526 (Easy 833 · Medium 1224 · Hard 469), SQL 13, Shell 2 → README 2.541 = số file; Excel 2.526 "Đã có notebook" ở sheet DSA (2.541 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3027, 3022, 3018, 3017, 3013, 3009, 3008, 3003, 2999, 2983, 2977, 2973, 2972, 2969, 2968, 2963, 2959, 2954, 2953, 2949. Còn 451 bài Hard chưa có.
+
+### Đợt Hard 23 (nhóm Hard, tính từ cuối danh sách đếm lên) — 29/11/2026
+
+- Đã xong (Hard): 3027, 3022, 3018, 3017, 3013, 3009, 3008, 3003, 2999, 2983, 2977, 2973, 2972, 2969, 2968, 2963, 2959, 2954, 2953, 2949
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Hard theo hướng ngược (ID giảm dần), song song với các phiên làm Medium. Bài Premium (đề lấy từ doocs, chữ ký theo lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 3018 (`maximumProcessableQueries(self, nums, queries)`), 3009 (`maxIntersectionCount(self, y)`), 2969 (`minimumCoins(self, prices)`). 2949: doocs chỉ có lời giải TypeScript, chữ ký `beautifulSubstrings(self, s, k)` theo skeleton của bài 2947 — cần đối chiếu skeleton thật. Edge case/phản ví dụ ở mục 12–13 đều tự dựng và kiểm chứng bằng brute force — đối chiếu lại đề gốc; không thấy ví dụ doocs nào có vẻ sai. Một agent làm tuần tự cả đợt (có tạm dừng theo yêu cầu rồi làm tiếp). Đã tự kiểm tra lại 20 file: 60–73 cell, 28.078–38.997 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
+- Số đếm sau đợt: DSA 2.546 (Easy 833 · Medium 1224 · Hard 489), SQL 13, Shell 2 → README 2.561 = số file; Excel 2.546 "Đã có notebook" ở sheet DSA (2.561 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 2945, 2941, 2940, 2935, 2931, 2927, 2926, 2921, 2920, 2916, 2912, 2911, 2902, 2897, 2876, 2872, 2868, 2867, 2862, 2858. Còn 431 bài Hard chưa có.

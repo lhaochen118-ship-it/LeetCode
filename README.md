@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2541 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 469 · SQL: 13 · Shell: 2
+**Tổng: 2561 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 489 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 469 bài
+## DSA — Hard — 489 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2257,6 +2257,26 @@ Shell/                            bài Shell (Bash)
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 2949 | [Count Beautiful Substrings II](https://leetcode.com/problems/count-beautiful-substrings-ii/) | [2949_count_beautiful_substrings_ii.ipynb](DSA/Hard/2949_count_beautiful_substrings_ii.ipynb) |
+| 2953 | [Count Complete Substrings](https://leetcode.com/problems/count-complete-substrings/) | [2953_count_complete_substrings.ipynb](DSA/Hard/2953_count_complete_substrings.ipynb) |
+| 2954 | [Count the Number of Infection Sequences](https://leetcode.com/problems/count-the-number-of-infection-sequences/) | [2954_count_the_number_of_infection_sequences.ipynb](DSA/Hard/2954_count_the_number_of_infection_sequences.ipynb) |
+| 2959 | [Number of Possible Sets of Closing Branches](https://leetcode.com/problems/number-of-possible-sets-of-closing-branches/) | [2959_number_of_possible_sets_of_closing_branches.ipynb](DSA/Hard/2959_number_of_possible_sets_of_closing_branches.ipynb) |
+| 2963 | [Count the Number of Good Partitions](https://leetcode.com/problems/count-the-number-of-good-partitions/) | [2963_count_the_number_of_good_partitions.ipynb](DSA/Hard/2963_count_the_number_of_good_partitions.ipynb) |
+| 2968 | [Apply Operations to Maximize Frequency Score](https://leetcode.com/problems/apply-operations-to-maximize-frequency-score/) | [2968_apply_operations_to_maximize_frequency_score.ipynb](DSA/Hard/2968_apply_operations_to_maximize_frequency_score.ipynb) |
+| 2969 | [Minimum Number of Coins for Fruits II](https://leetcode.com/problems/minimum-number-of-coins-for-fruits-ii/) | [2969_minimum_number_of_coins_for_fruits_ii.ipynb](DSA/Hard/2969_minimum_number_of_coins_for_fruits_ii.ipynb) |
+| 2972 | [Count the Number of Incremovable Subarrays II](https://leetcode.com/problems/count-the-number-of-incremovable-subarrays-ii/) | [2972_count_the_number_of_incremovable_subarrays_ii.ipynb](DSA/Hard/2972_count_the_number_of_incremovable_subarrays_ii.ipynb) |
+| 2973 | [Find Number of Coins to Place in Tree Nodes](https://leetcode.com/problems/find-number-of-coins-to-place-in-tree-nodes/) | [2973_find_number_of_coins_to_place_in_tree_nodes.ipynb](DSA/Hard/2973_find_number_of_coins_to_place_in_tree_nodes.ipynb) |
+| 2977 | [Minimum Cost to Convert String II](https://leetcode.com/problems/minimum-cost-to-convert-string-ii/) | [2977_minimum_cost_to_convert_string_ii.ipynb](DSA/Hard/2977_minimum_cost_to_convert_string_ii.ipynb) |
+| 2983 | [Palindrome Rearrangement Queries](https://leetcode.com/problems/palindrome-rearrangement-queries/) | [2983_palindrome_rearrangement_queries.ipynb](DSA/Hard/2983_palindrome_rearrangement_queries.ipynb) |
+| 2999 | [Count the Number of Powerful Integers](https://leetcode.com/problems/count-the-number-of-powerful-integers/) | [2999_count_the_number_of_powerful_integers.ipynb](DSA/Hard/2999_count_the_number_of_powerful_integers.ipynb) |
+| 3003 | [Maximize the Number of Partitions After Operations](https://leetcode.com/problems/maximize-the-number-of-partitions-after-operations/) | [3003_maximize_the_number_of_partitions_after_operations.ipynb](DSA/Hard/3003_maximize_the_number_of_partitions_after_operations.ipynb) |
+| 3008 | [Find Beautiful Indices in the Given Array II](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-ii/) | [3008_find_beautiful_indices_in_the_given_array_ii.ipynb](DSA/Hard/3008_find_beautiful_indices_in_the_given_array_ii.ipynb) |
+| 3009 | [Maximum Number of Intersections on the Chart](https://leetcode.com/problems/maximum-number-of-intersections-on-the-chart/) | [3009_maximum_number_of_intersections_on_the_chart.ipynb](DSA/Hard/3009_maximum_number_of_intersections_on_the_chart.ipynb) |
+| 3013 | [Divide an Array Into Subarrays With Minimum Cost II](https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-ii/) | [3013_divide_an_array_into_subarrays_with_minimum_cost_ii.ipynb](DSA/Hard/3013_divide_an_array_into_subarrays_with_minimum_cost_ii.ipynb) |
+| 3017 | [Count the Number of Houses at a Certain Distance II](https://leetcode.com/problems/count-the-number-of-houses-at-a-certain-distance-ii/) | [3017_count_the_number_of_houses_at_a_certain_distance_ii.ipynb](DSA/Hard/3017_count_the_number_of_houses_at_a_certain_distance_ii.ipynb) |
+| 3018 | [Maximum Number of Removal Queries That Can Be Processed I](https://leetcode.com/problems/maximum-number-of-removal-queries-that-can-be-processed-i/) | [3018_maximum_number_of_removal_queries_that_can_be_processed_i.ipynb](DSA/Hard/3018_maximum_number_of_removal_queries_that_can_be_processed_i.ipynb) |
+| 3022 | [Minimize OR of Remaining Elements Using Operations](https://leetcode.com/problems/minimize-or-of-remaining-elements-using-operations/) | [3022_minimize_or_of_remaining_elements_using_operations.ipynb](DSA/Hard/3022_minimize_or_of_remaining_elements_using_operations.ipynb) |
+| 3027 | [Find the Number of Ways to Place People II](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-ii/) | [3027_find_the_number_of_ways_to_place_people_ii.ipynb](DSA/Hard/3027_find_the_number_of_ways_to_place_people_ii.ipynb) |
 | 3031 | [Minimum Time to Revert Word to Initial State II](https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-ii/) | [3031_minimum_time_to_revert_word_to_initial_state_ii.ipynb](DSA/Hard/3031_minimum_time_to_revert_word_to_initial_state_ii.ipynb) |
 | 3036 | [Number of Subarrays That Match a Pattern II](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii/) | [3036_number_of_subarrays_that_match_a_pattern_ii.ipynb](DSA/Hard/3036_number_of_subarrays_that_match_a_pattern_ii.ipynb) |
 | 3037 | [Find Pattern in Infinite Stream II](https://leetcode.com/problems/find-pattern-in-infinite-stream-ii/) | [3037_find_pattern_in_infinite_stream_ii.ipynb](DSA/Hard/3037_find_pattern_in_infinite_stream_ii.ipynb) |
