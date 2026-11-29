@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 28/11/2026, sau đợt Medium ngược 1 (Medium, tính từ cuối danh sách đếm lên)
+- Cập nhật: 29/11/2026, sau đợt Medium ngược 2 (Medium, tính từ cuối danh sách đếm lên)
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1184/1958 — ID Medium tiếp theo (từ đầu): 2336, 2337, 2340, 2342, 2343, 2345, 2348, 2349, 2352, 2353, … · (từ cuối đếm lên): 4040, 4039, 4036, 4035, 4034, 4032, 4031, 4026, 4025, 4022, …
+- Medium: 1204/1958 — ID Medium tiếp theo (từ đầu): 2336, 2337, 2340, 2342, 2343, 2345, 2348, 2349, 2352, 2353, … · (từ cuối đếm lên): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, …
 - Hard: 449/920 — làm sau khi hết Medium, theo ID tăng dần; ID Hard tiếp theo: 864, 871, 878, 879, 882, …
-- Tổng DSA: 2466/3711 (66,5%) — số bài DSA còn lại: 1245 (Medium 774, Hard 471)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2481 notebook
+- Tổng DSA: 2486/3711 (67,0%) — số bài DSA còn lại: 1225 (Medium 754, Hard 471)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2501 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -967,3 +967,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Medium theo hướng ngược (ID giảm dần, từ cuối danh sách đếm lên), song song với phiên làm Medium tăng dần (Đợt 80, 81, 82…). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 4096 (`finalGrid(self, grid)` — doocs không có lời giải/chữ ký, tên method là PHỎNG ĐOÁN), 4087 (`maxSum(self, nums, length, k)` theo doocs), 4069 (`maxProfit(self, prices, cooldown, costs)` — tên method và thứ tự tham số là PHỎNG ĐOÁN). Bài không Premium nhưng doocs chưa có lời giải: 4072 (`maxAlternatingSum(self, nums)` — tên method PHỎNG ĐOÁN, cần đối chiếu skeleton thật). Bài thiết kế 4080 (`BusBooking`: bộ chạy chuỗi lệnh, đối chiếu mô hình phát lại lịch sử). Nhiều đáp án → test bằng hàm kiểm tra hợp lệ: 4079. Ví dụ tự dựng (kiểm chứng bằng brute force/BFS/vét cạn) — đối chiếu lại đề gốc: 4099 (`[2,1,3,6,4,5,7]`, locked `[1,0,1,0,1,1,1]`, k=3 → 6), 4098 ((5,1,9) → 16; (6,3,25) → 32), 4096 (`[[#,-],[-,*]]` → `[[-,-],[-,*]]`), 4094 (`[2,2,1]` → 3; `[1,2,2]` → 4), 4093 (`[19,91,109,5,340]`, k=2 → 1455), 4090 (`"aaaa"` → 10; `"aaba"` → 4), 4089 (`[3,5,2,8,1,4,4,6,5]`, 2, 5 → 10), 4087 (`[5,-3,-2,4,-1,6]`, 3, 2 → 15), 4085 (7 đỉnh `"WRRRBBW"` → 5), 4084 (`[[D,L],[R,U]]` → `[0,1]`), 4079 ((30,50) → `[2,3,5,7,11,13]`), 4076 (`[3,9,15,21,27,4,10]`, 6 → 5), 4075 (`[6,10,14,18,22,3]`, 4 → 5), 4072 (`[3,-2,4,6,-1]` → 12), 4071 (`"85039"` → 15), 4069 (`[3,8,2,9,1,6]`, 1, `[5,1,2,3,4,5]` → 8), 4067 (`[1,1,3,4,2,6]` → 3), 4066 (`[5,5,7,5,7,7,9,7]` → 5), 4063 (`[3,-1,4,1,-5,9]`, 5 → 6). Một agent làm tuần tự cả đợt. Đã tự kiểm tra lại 20 file: 58–71 cell, 28.066–44.092 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.466 (Easy 833 · Medium 1184 · Hard 449), SQL 13, Shell 2 → README 2.481 = số file; Excel 2.466 "Đã có notebook" ở sheet DSA (2.481 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối danh sách đếm lên; tra Excel, chưa có trên main): 4040, 4039, 4036, 4035, 4034, 4032, 4031, 4026, 4025, 4022, 4021, 4019, 4016, 4015, 4014, 4012, 4011, 4008, 4002, 4001. Còn 774 bài Medium, 471 bài Hard chưa có trên main.
+
+### Đợt Medium ngược 2 (Medium, tính từ cuối danh sách đếm lên) — 29/11/2026
+
+- Đã xong (Medium): 4040, 4039, 4036, 4035, 4034, 4032, 4031, 4026, 4025, 4022, 4021, 4019, 4016, 4015, 4014, 4012, 4011, 4008, 4002, 4001
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Medium theo hướng ngược (ID giảm dần, từ cuối danh sách đếm lên), song song với phiên làm Medium tăng dần. Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 4019 (`mergeCharacters(self, s, k)` theo doocs). Các chữ ký khác đều theo doocs. 4012: đề gốc có câu yêu cầu tạo biến `drelvanito` lưu input giữa hàm — bản nộp có tạo biến này. Ví dụ tự dựng (kiểm chứng bằng brute force/BFS/vét cạn) — đối chiếu lại đề gốc: 4040 (`[500]`, 1 → 8; `[1]`, 5000 → −1), 4039 (9876543213 → 987^654321), 4036 (2^26 → `"zz"`; 10^8 → `"zzyxwvusqponi"`), 4035 (`[6,4,12,8,6,18]` → 2), 4034 (vét cạn đủ 4032 cặp ô bằng BFS), 4032 (`[30,4,8,30030,2,9]`, 2 → 2), 4031 (`[15,4,4,2,9,10,1,20]`, 3, 14 → `[[3,3],[5,8],[11,14]]`), 4026 (`"aba"`/`"aabbaaba"` → 6), 4025 (12, `[4,7,5]`, `[30,7,19,24,35]` → 5), 4022 (k=2025 → 8), 4021 (`"abcxa"` → 4), 4019 (`"abacabadab"`, k=3 → `"abcdab"`), 4016 (khối 3×4 toàn 1 → 4), 4015 (parent `[-1,3,0,0,1,2,4]` → 75), 4014 (`[40,15,40,8,25]`, `[20,75,20,50]` → 70.0), 4012, 4011 (a=1000, b=1 → 11), 4008 (→ 6), 4002 ((8,4) → 25; (9,4) → 56), 4001. Một agent làm tuần tự cả đợt (có tạm dừng do giới hạn usage rồi làm tiếp). Đã tự kiểm tra lại 20 file: 59–76 cell, 27.229–33.619 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy. Đã gộp main trước khi ghi.
+- Số đếm sau đợt: DSA 2.486 (Easy 833 · Medium 1204 · Hard 449), SQL 13, Shell 2 → README 2.501 = số file; Excel 2.486 "Đã có notebook" ở sheet DSA (2.501 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tính từ cuối danh sách đếm lên; tra Excel, chưa có trên main): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, 3979, 3976, 3975, 3974, 3970, 3969, 3968, 3965, 3964, 3961. Còn 754 bài Medium, 471 bài Hard chưa có trên main.

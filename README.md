@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2481 notebook** — DSA/Easy: 833 · DSA/Medium: 1184 · DSA/Hard: 449 · SQL: 13 · Shell: 2
+**Tổng: 2501 notebook** — DSA/Easy: 833 · DSA/Medium: 1204 · DSA/Hard: 449 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1184 bài
+## DSA — Medium — 1204 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2004,6 +2004,26 @@ Shell/                            bài Shell (Bash)
 | 2330 | [Valid Palindrome IV](https://leetcode.com/problems/valid-palindrome-iv/) | [2330_valid_palindrome_iv.ipynb](DSA/Medium/2330_valid_palindrome_iv.ipynb) |
 | 2332 | [The Latest Time to Catch a Bus](https://leetcode.com/problems/the-latest-time-to-catch-a-bus/) | [2332_the_latest_time_to_catch_a_bus.ipynb](DSA/Medium/2332_the_latest_time_to_catch_a_bus.ipynb) |
 | 2333 | [Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | [2333_minimum_sum_of_squared_difference.ipynb](DSA/Medium/2333_minimum_sum_of_squared_difference.ipynb) |
+| 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
+| 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
+| 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
+| 4011 | [Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | [4011_count_subarrays_with_even_odd_ratio_i.ipynb](DSA/Medium/4011_count_subarrays_with_even_odd_ratio_i.ipynb) |
+| 4012 | [Count of Unfinished Tasks After Each Shift](https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/) | [4012_count_of_unfinished_tasks_after_each_shift.ipynb](DSA/Medium/4012_count_of_unfinished_tasks_after_each_shift.ipynb) |
+| 4014 | [Minimum Total Price After Applying Discounts](https://leetcode.com/problems/minimum-total-price-after-applying-discounts/) | [4014_minimum_total_price_after_applying_discounts.ipynb](DSA/Medium/4014_minimum_total_price_after_applying_discounts.ipynb) |
+| 4015 | [Weighted Sum of a Tree](https://leetcode.com/problems/weighted-sum-of-a-tree/) | [4015_weighted_sum_of_a_tree.ipynb](DSA/Medium/4015_weighted_sum_of_a_tree.ipynb) |
+| 4016 | [Maximum Area of Two Non-Overlapping Square Submatrices](https://leetcode.com/problems/maximum-area-of-two-non-overlapping-square-submatrices/) | [4016_maximum_area_of_two_non_overlapping_square_submatrices.ipynb](DSA/Medium/4016_maximum_area_of_two_non_overlapping_square_submatrices.ipynb) |
+| 4019 | [Merge Close Characters II](https://leetcode.com/problems/merge-close-characters-ii/) | [4019_merge_close_characters_ii.ipynb](DSA/Medium/4019_merge_close_characters_ii.ipynb) |
+| 4021 | [Minimum Operations to Make a Rotated Palindrome I](https://leetcode.com/problems/minimum-operations-to-make-a-rotated-palindrome-i/) | [4021_minimum_operations_to_make_a_rotated_palindrome_i.ipynb](DSA/Medium/4021_minimum_operations_to_make_a_rotated_palindrome_i.ipynb) |
+| 4022 | [K-th Digit in Infinite String](https://leetcode.com/problems/k-th-digit-in-infinite-string/) | [4022_k_th_digit_in_infinite_string.ipynb](DSA/Medium/4022_k_th_digit_in_infinite_string.ipynb) |
+| 4025 | [Minimize the Maximum Waiting Time at Synchronized Traffic Lights](https://leetcode.com/problems/minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | [4025_minimize_the_maximum_waiting_time_at_synchronized_traffic_lights.ipynb](DSA/Medium/4025_minimize_the_maximum_waiting_time_at_synchronized_traffic_lights.ipynb) |
+| 4026 | [Maximum Gap Between Stations](https://leetcode.com/problems/maximum-gap-between-stations/) | [4026_maximum_gap_between_stations.ipynb](DSA/Medium/4026_maximum_gap_between_stations.ipynb) |
+| 4031 | [Find All Numbers Disappeared in an Array II](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-ii/) | [4031_find_all_numbers_disappeared_in_an_array_ii.ipynb](DSA/Medium/4031_find_all_numbers_disappeared_in_an_array_ii.ipynb) |
+| 4032 | [Longest Subarray With at Most K Distinct Prime Factors](https://leetcode.com/problems/longest-subarray-with-at-most-k-distinct-prime-factors/) | [4032_longest_subarray_with_at_most_k_distinct_prime_factors.ipynb](DSA/Medium/4032_longest_subarray_with_at_most_k_distinct_prime_factors.ipynb) |
+| 4034 | [Minimum Bishop Moves to Reach Target](https://leetcode.com/problems/minimum-bishop-moves-to-reach-target/) | [4034_minimum_bishop_moves_to_reach_target.ipynb](DSA/Medium/4034_minimum_bishop_moves_to_reach_target.ipynb) |
+| 4035 | [Maximum Valid Split Positions I](https://leetcode.com/problems/maximum-valid-split-positions-i/) | [4035_maximum_valid_split_positions_i.ipynb](DSA/Medium/4035_maximum_valid_split_positions_i.ipynb) |
+| 4036 | [Lexicographically Largest String After Pair Transformations](https://leetcode.com/problems/lexicographically-largest-string-after-pair-transformations/) | [4036_lexicographically_largest_string_after_pair_transformations.ipynb](DSA/Medium/4036_lexicographically_largest_string_after_pair_transformations.ipynb) |
+| 4039 | [Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/) | [4039_sum_of_decoded_numbers.ipynb](DSA/Medium/4039_sum_of_decoded_numbers.ipynb) |
+| 4040 | [Minimum Operations to Form Subset Sum I](https://leetcode.com/problems/minimum-operations-to-form-subset-sum-i/) | [4040_minimum_operations_to_form_subset_sum_i.ipynb](DSA/Medium/4040_minimum_operations_to_form_subset_sum_i.ipynb) |
 | 4044 | [Count Good Cyclic Rotations](https://leetcode.com/problems/count-good-cyclic-rotations/) | [4044_count_good_cyclic_rotations.ipynb](DSA/Medium/4044_count_good_cyclic_rotations.ipynb) |
 | 4045 | [Count Robot Groups](https://leetcode.com/problems/count-robot-groups/) | [4045_count_robot_groups.ipynb](DSA/Medium/4045_count_robot_groups.ipynb) |
 | 4049 | [Count Values With Equally Spaced Occurrences II](https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-ii/) | [4049_count_values_with_equally_spaced_occurrences_ii.ipynb](DSA/Medium/4049_count_values_with_equally_spaced_occurrences_ii.ipynb) |
