@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2521 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 449 · SQL: 13 · Shell: 2
+**Tổng: 2541 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 469 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 449 bài
+## DSA — Hard — 469 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2257,6 +2257,26 @@ Shell/                            bài Shell (Bash)
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 3031 | [Minimum Time to Revert Word to Initial State II](https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-ii/) | [3031_minimum_time_to_revert_word_to_initial_state_ii.ipynb](DSA/Hard/3031_minimum_time_to_revert_word_to_initial_state_ii.ipynb) |
+| 3036 | [Number of Subarrays That Match a Pattern II](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii/) | [3036_number_of_subarrays_that_match_a_pattern_ii.ipynb](DSA/Hard/3036_number_of_subarrays_that_match_a_pattern_ii.ipynb) |
+| 3037 | [Find Pattern in Infinite Stream II](https://leetcode.com/problems/find-pattern-in-infinite-stream-ii/) | [3037_find_pattern_in_infinite_stream_ii.ipynb](DSA/Hard/3037_find_pattern_in_infinite_stream_ii.ipynb) |
+| 3041 | [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | [3041_maximize_consecutive_elements_in_an_array_after_modification.ipynb](DSA/Hard/3041_maximize_consecutive_elements_in_an_array_after_modification.ipynb) |
+| 3045 | [Count Prefix and Suffix Pairs II](https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii/) | [3045_count_prefix_and_suffix_pairs_ii.ipynb](DSA/Hard/3045_count_prefix_and_suffix_pairs_ii.ipynb) |
+| 3049 | [Earliest Second to Mark Indices II](https://leetcode.com/problems/earliest-second-to-mark-indices-ii/) | [3049_earliest_second_to_mark_indices_ii.ipynb](DSA/Hard/3049_earliest_second_to_mark_indices_ii.ipynb) |
+| 3068 | [Find the Maximum Sum of Node Values](https://leetcode.com/problems/find-the-maximum-sum-of-node-values/) | [3068_find_the_maximum_sum_of_node_values.ipynb](DSA/Hard/3068_find_the_maximum_sum_of_node_values.ipynb) |
+| 3072 | [Distribute Elements Into Two Arrays II](https://leetcode.com/problems/distribute-elements-into-two-arrays-ii/) | [3072_distribute_elements_into_two_arrays_ii.ipynb](DSA/Hard/3072_distribute_elements_into_two_arrays_ii.ipynb) |
+| 3077 | [Maximum Strength of K Disjoint Subarrays](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | [3077_maximum_strength_of_k_disjoint_subarrays.ipynb](DSA/Hard/3077_maximum_strength_of_k_disjoint_subarrays.ipynb) |
+| 3082 | [Find the Sum of the Power of All Subsequences](https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences/) | [3082_find_the_sum_of_the_power_of_all_subsequences.ipynb](DSA/Hard/3082_find_the_sum_of_the_power_of_all_subsequences.ipynb) |
+| 3086 | [Minimum Moves to Pick K Ones](https://leetcode.com/problems/minimum-moves-to-pick-k-ones/) | [3086_minimum_moves_to_pick_k_ones.ipynb](DSA/Hard/3086_minimum_moves_to_pick_k_ones.ipynb) |
+| 3088 | [Make String Anti-palindrome](https://leetcode.com/problems/make-string-anti-palindrome/) | [3088_make_string_anti_palindrome.ipynb](DSA/Hard/3088_make_string_anti_palindrome.ipynb) |
+| 3093 | [Longest Common Suffix Queries](https://leetcode.com/problems/longest-common-suffix-queries/) | [3093_longest_common_suffix_queries.ipynb](DSA/Hard/3093_longest_common_suffix_queries.ipynb) |
+| 3098 | [Find the Sum of Subsequence Powers](https://leetcode.com/problems/find-the-sum-of-subsequence-powers/) | [3098_find_the_sum_of_subsequence_powers.ipynb](DSA/Hard/3098_find_the_sum_of_subsequence_powers.ipynb) |
+| 3102 | [Minimize Manhattan Distances](https://leetcode.com/problems/minimize-manhattan-distances/) | [3102_minimize_manhattan_distances.ipynb](DSA/Hard/3102_minimize_manhattan_distances.ipynb) |
+| 3104 | [Find Longest Self-Contained Substring](https://leetcode.com/problems/find-longest-self-contained-substring/) | [3104_find_longest_self_contained_substring.ipynb](DSA/Hard/3104_find_longest_self_contained_substring.ipynb) |
+| 3108 | [Minimum Cost Walk in Weighted Graph](https://leetcode.com/problems/minimum-cost-walk-in-weighted-graph/) | [3108_minimum_cost_walk_in_weighted_graph.ipynb](DSA/Hard/3108_minimum_cost_walk_in_weighted_graph.ipynb) |
+| 3113 | [Find the Number of Subarrays Where Boundary Elements Are Maximum](https://leetcode.com/problems/find-the-number-of-subarrays-where-boundary-elements-are-maximum/) | [3113_find_the_number_of_subarrays_where_boundary_elements_are_maximum.ipynb](DSA/Hard/3113_find_the_number_of_subarrays_where_boundary_elements_are_maximum.ipynb) |
+| 3116 | [Kth Smallest Amount With Single Denomination Combination](https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/) | [3116_kth_smallest_amount_with_single_denomination_combination.ipynb](DSA/Hard/3116_kth_smallest_amount_with_single_denomination_combination.ipynb) |
+| 3117 | [Minimum Sum of Values by Dividing Array](https://leetcode.com/problems/minimum-sum-of-values-by-dividing-array/) | [3117_minimum_sum_of_values_by_dividing_array.ipynb](DSA/Hard/3117_minimum_sum_of_values_by_dividing_array.ipynb) |
 | 3123 | [Find Edges in Shortest Paths](https://leetcode.com/problems/find-edges-in-shortest-paths/) | [3123_find_edges_in_shortest_paths.ipynb](DSA/Hard/3123_find_edges_in_shortest_paths.ipynb) |
 | 3130 | [Find All Possible Stable Binary Arrays II](https://leetcode.com/problems/find-all-possible-stable-binary-arrays-ii/) | [3130_find_all_possible_stable_binary_arrays_ii.ipynb](DSA/Hard/3130_find_all_possible_stable_binary_arrays_ii.ipynb) |
 | 3134 | [Find the Median of the Uniqueness Array](https://leetcode.com/problems/find-the-median-of-the-uniqueness-array/) | [3134_find_the_median_of_the_uniqueness_array.ipynb](DSA/Hard/3134_find_the_median_of_the_uniqueness_array.ipynb) |

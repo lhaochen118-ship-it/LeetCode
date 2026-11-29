@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 29/11/2026, sau đợt 83 (Medium, tính từ đầu danh sách)
+- Cập nhật: 29/11/2026, sau Đợt Hard 22
 - Easy: 833/833 — đã xong toàn bộ
 - Medium: 1224/1958 — ID Medium tiếp theo (từ đầu): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, … · (từ cuối đếm lên): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, …
-- Hard: 449/920 — làm sau khi hết Medium, theo ID tăng dần; ID Hard tiếp theo: 864, 871, 878, 879, 882, …
-- Tổng DSA: 2506/3711 (67,5%) — số bài DSA còn lại: 1205 (Medium 734, Hard 471)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2521 notebook
+- Hard: 469/920 — ID Hard tiếp theo (từ đầu): 864, 871, 878, 879, 882, 887, 891, 895, 899, 902, … · (từ cuối đếm lên): 3027, 3022, 3018, 3017, 3013, 3009, 3008, 3003, 2999, 2983, …
+- Tổng DSA: 2526/3711 (68,1%) — số bài DSA còn lại: 1185 (Medium 734, Hard 451)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2541 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -985,3 +985,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs, chữ ký đối chiếu lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 2340 (`minimumSwaps(self, nums)`), 2345 (`visibleMountains(self, peaks)`), 2378 (`maxScore(self, edges)`). Bài thiết kế 2336, 2349, 2353: bộ chạy chuỗi lệnh kiểu LeetCode, đối chiếu cài đặt brute force trên chuỗi lệnh ngẫu nhiên seed cố định. Ví dụ tự dựng (kiểm chứng bằng brute force/vét cạn/BFS) — đối chiếu lại đề gốc: 2336 (pop×4, addBack 3,1,3,9, pop×4 → 1,2,3,4,1,3,5,6), 2337 (`"R__L_R_L"`→`"_RL___RL"` → true; →`"_RL___LR"` → false), 2340 (`[5,1,3]` → 2; `[3,3,1,1]` → 3; `[2,5,2,1,5,2]` → 4), 2342 (`[51,71,17,42,33,60,24,9]` → 111; `[99,9]` → −1), 2343 (`["0730","1205","0730","9901","4405"]`, `[[1,1],[3,2],[2,4],[5,3]]` → `[0,4,2,3]`), 2345 (`[[3,3],[5,1],[7,3],[3,3],[10,2],[12,4],[9,1]]` → 2; `[[5,5],[5,5],[5,6]]` → 1), 2348 (`[0,5,0,0,0,0,-3,0,7,0,0]` → 15), 2349 (chuỗi change/find → 2, 4, −1, 2, 2, 4), 2352 (`[[1,2,1],[2,1,2],[1,2,1]]` → 5), 2353 (foods a–d, thai×3/viet, ratings 5,5,3,9 → a, b, b, c, a, d), 2358 (12 phần tử → 4; n=1e5 → 446), 2359 (`[4,4,8,-1,9,8,4,4,1,1]`, 5, 6 → 1), 2364 (`[5,6,2,8,4,10,6]` → 12), 2365 (`[7,7,3,7,3,3]`, 2 → 11), 2368 (n=9, restricted `[2,8]` → 4), 2369 (`[2,2,3,4,4,4,4,7,7]` → false; `[5,5,5,6,7,8,8]` → true), 2370 (`"acegi"`, 2 → 5; `"abcabc"`, 1 → 5), 2374 (`[1,2,0,0,2]` → 0, hoà), 2375 (`"DIDDIID"` → `"21543687"`; kiểm đủ 510 pattern bằng brute force), 2378 (`[[-1,-1],[0,4],[3,7],[0,3],[3,-2],[1,6],[1,5],[2,8]]` → 17). Không thấy ví dụ doocs sai. Một agent làm tuần tự cả đợt. Đã tự kiểm tra lại 20 file: 65–79 cell, 25.050–39.639 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.506 (Easy 833 · Medium 1224 · Hard 449), SQL 13, Shell 2 → README 2.521 = số file; Excel 2.506 "Đã có notebook" ở sheet DSA (2.521 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ đầu danh sách; tra Excel, chưa có trên main): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, 2400, 2401, 2405, 2406, 2408, 2410, 2411, 2414, 2415, 2417. Còn 734 bài Medium, 471 bài Hard chưa có trên main.
+
+### Đợt Hard 22 (nhóm Hard, tính từ cuối danh sách đếm lên) — 29/11/2026
+
+- Đã xong (Hard): 3117, 3116, 3113, 3108, 3104, 3102, 3098, 3093, 3088, 3086, 3082, 3077, 3072, 3068, 3049, 3045, 3041, 3037, 3036, 3031
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Hard theo hướng ngược (ID giảm dần), song song với các phiên làm Medium tăng dần và Medium ngược. Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 3104 (`maxSubstringLength(self, s)` theo doocs), 3088 (`makeAntiPalindrome(self, s)` theo doocs), 3037 (`findPattern(self, stream, pattern)` — doocs không có lời giải, chữ ký PHỎNG ĐOÁN theo bài 3023; lớp `InfiniteStream` trong notebook là bản giả lập, ví dụ của đề chỉ cho đoạn đầu luồng nên giả lập lặp lại đoạn đó). 3049: doocs không có lời giải Python, chữ ký `earliestSecondToMarkIndices(self, nums, changeIndices)` lấy theo bài 3048 — cần đối chiếu skeleton thật. 3117: ví dụ 2 của đề ghi "3 cách chia" nhưng vét cạn đếm được 6 cách (đáp án 17 không đổi) — notebook có ghi chú, đối chiếu lại đề gốc. Edge case tự dựng đều kiểm chứng bằng brute force/BFS (3108 brute trạng thái, 3086 và 3049 BFS mô phỏng luật chơi, 3068 brute BFS, 3031 BFS mọi chuỗi). Một agent làm tuần tự cả đợt. Đã tự kiểm tra lại 20 file: 61–76 cell, 26.155–42.648 ký tự, đủ mục 1–20, chạy sạch trên kernel mới (mỗi notebook 1–6 s), không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
+- Số đếm sau đợt: DSA 2.526 (Easy 833 · Medium 1224 · Hard 469), SQL 13, Shell 2 → README 2.541 = số file; Excel 2.526 "Đã có notebook" ở sheet DSA (2.541 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3027, 3022, 3018, 3017, 3013, 3009, 3008, 3003, 2999, 2983, 2977, 2973, 2972, 2969, 2968, 2963, 2959, 2954, 2953, 2949. Còn 451 bài Hard chưa có.
