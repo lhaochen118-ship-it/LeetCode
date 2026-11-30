@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2581 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 509 · SQL: 13 · Shell: 2
+**Tổng: 2601 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 529 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 509 bài
+## DSA — Hard — 529 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2257,6 +2257,26 @@ Shell/                            bài Shell (Bash)
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 2742 | [Painting the Walls](https://leetcode.com/problems/painting-the-walls/) | [2742_painting_the_walls.ipynb](DSA/Hard/2742_painting_the_walls.ipynb) |
+| 2751 | [Robot Collisions](https://leetcode.com/problems/robot-collisions/) | [2751_robot_collisions.ipynb](DSA/Hard/2751_robot_collisions.ipynb) |
+| 2753 | [Count Houses in a Circular Street II](https://leetcode.com/problems/count-houses-in-a-circular-street-ii/) | [2753_count_houses_in_a_circular_street_ii.ipynb](DSA/Hard/2753_count_houses_in_a_circular_street_ii.ipynb) |
+| 2763 | [Sum of Imbalance Numbers of All Subarrays](https://leetcode.com/problems/sum-of-imbalance-numbers-of-all-subarrays/) | [2763_sum_of_imbalance_numbers_of_all_subarrays.ipynb](DSA/Hard/2763_sum_of_imbalance_numbers_of_all_subarrays.ipynb) |
+| 2781 | [Length of the Longest Valid Substring](https://leetcode.com/problems/length-of-the-longest-valid-substring/) | [2781_length_of_the_longest_valid_substring.ipynb](DSA/Hard/2781_length_of_the_longest_valid_substring.ipynb) |
+| 2790 | [Maximum Number of Groups With Increasing Length](https://leetcode.com/problems/maximum-number-of-groups-with-increasing-length/) | [2790_maximum_number_of_groups_with_increasing_length.ipynb](DSA/Hard/2790_maximum_number_of_groups_with_increasing_length.ipynb) |
+| 2791 | [Count Paths That Can Form a Palindrome in a Tree](https://leetcode.com/problems/count-paths-that-can-form-a-palindrome-in-a-tree/) | [2791_count_paths_that_can_form_a_palindrome_in_a_tree.ipynb](DSA/Hard/2791_count_paths_that_can_form_a_palindrome_in_a_tree.ipynb) |
+| 2792 | [Count Nodes That Are Great Enough](https://leetcode.com/problems/count-nodes-that-are-great-enough/) | [2792_count_nodes_that_are_great_enough.ipynb](DSA/Hard/2792_count_nodes_that_are_great_enough.ipynb) |
+| 2801 | [Count Stepping Numbers in Range](https://leetcode.com/problems/count-stepping-numbers-in-range/) | [2801_count_stepping_numbers_in_range.ipynb](DSA/Hard/2801_count_stepping_numbers_in_range.ipynb) |
+| 2809 | [Minimum Time to Make Array Sum At Most x](https://leetcode.com/problems/minimum-time-to-make-array-sum-at-most-x/) | [2809_minimum_time_to_make_array_sum_at_most_x.ipynb](DSA/Hard/2809_minimum_time_to_make_array_sum_at_most_x.ipynb) |
+| 2813 | [Maximum Elegance of a K-Length Subsequence](https://leetcode.com/problems/maximum-elegance-of-a-k-length-subsequence/) | [2813_maximum_elegance_of_a_k_length_subsequence.ipynb](DSA/Hard/2813_maximum_elegance_of_a_k_length_subsequence.ipynb) |
+| 2814 | [Minimum Time Takes to Reach Destination Without Drowning](https://leetcode.com/problems/minimum-time-takes-to-reach-destination-without-drowning/) | [2814_minimum_time_takes_to_reach_destination_without_drowning.ipynb](DSA/Hard/2814_minimum_time_takes_to_reach_destination_without_drowning.ipynb) |
+| 2818 | [Apply Operations to Maximize Score](https://leetcode.com/problems/apply-operations-to-maximize-score/) | [2818_apply_operations_to_maximize_score.ipynb](DSA/Hard/2818_apply_operations_to_maximize_score.ipynb) |
+| 2819 | [Minimum Relative Loss After Buying Chocolates](https://leetcode.com/problems/minimum-relative-loss-after-buying-chocolates/) | [2819_minimum_relative_loss_after_buying_chocolates.ipynb](DSA/Hard/2819_minimum_relative_loss_after_buying_chocolates.ipynb) |
+| 2827 | [Number of Beautiful Integers in the Range](https://leetcode.com/problems/number-of-beautiful-integers-in-the-range/) | [2827_number_of_beautiful_integers_in_the_range.ipynb](DSA/Hard/2827_number_of_beautiful_integers_in_the_range.ipynb) |
+| 2835 | [Minimum Operations to Form Subsequence With Target Sum](https://leetcode.com/problems/minimum-operations-to-form-subsequence-with-target-sum/) | [2835_minimum_operations_to_form_subsequence_with_target_sum.ipynb](DSA/Hard/2835_minimum_operations_to_form_subsequence_with_target_sum.ipynb) |
+| 2836 | [Maximize Value of Function in a Ball Passing Game](https://leetcode.com/problems/maximize-value-of-function-in-a-ball-passing-game/) | [2836_maximize_value_of_function_in_a_ball_passing_game.ipynb](DSA/Hard/2836_maximize_value_of_function_in_a_ball_passing_game.ipynb) |
+| 2842 | [Count K-Subsequences of a String With Maximum Beauty](https://leetcode.com/problems/count-k-subsequences-of-a-string-with-maximum-beauty/) | [2842_count_k_subsequences_of_a_string_with_maximum_beauty.ipynb](DSA/Hard/2842_count_k_subsequences_of_a_string_with_maximum_beauty.ipynb) |
+| 2846 | [Minimum Edge Weight Equilibrium Queries in a Tree](https://leetcode.com/problems/minimum-edge-weight-equilibrium-queries-in-a-tree/) | [2846_minimum_edge_weight_equilibrium_queries_in_a_tree.ipynb](DSA/Hard/2846_minimum_edge_weight_equilibrium_queries_in_a_tree.ipynb) |
+| 2851 | [String Transformation](https://leetcode.com/problems/string-transformation/) | [2851_string_transformation.ipynb](DSA/Hard/2851_string_transformation.ipynb) |
 | 2858 | [Minimum Edge Reversals So Every Node Is Reachable](https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/) | [2858_minimum_edge_reversals_so_every_node_is_reachable.ipynb](DSA/Hard/2858_minimum_edge_reversals_so_every_node_is_reachable.ipynb) |
 | 2862 | [Maximum Element-Sum of a Complete Subset of Indices](https://leetcode.com/problems/maximum-element-sum-of-a-complete-subset-of-indices/) | [2862_maximum_element_sum_of_a_complete_subset_of_indices.ipynb](DSA/Hard/2862_maximum_element_sum_of_a_complete_subset_of_indices.ipynb) |
 | 2867 | [Count Valid Paths in a Tree](https://leetcode.com/problems/count-valid-paths-in-a-tree/) | [2867_count_valid_paths_in_a_tree.ipynb](DSA/Hard/2867_count_valid_paths_in_a_tree.ipynb) |
