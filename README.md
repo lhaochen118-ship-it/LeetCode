@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2671 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 599 · SQL: 13 · Shell: 2
+**Tổng: 2691 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 619 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 599 bài
+## DSA — Hard — 619 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2256,6 +2256,26 @@ Shell/                            bài Shell (Bash)
 | 0854 | [K-Similar Strings](https://leetcode.com/problems/k-similar-strings/) | [0854_k_similar_strings.ipynb](DSA/Hard/0854_k_similar_strings.ipynb) |
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
+| 0864 | [Shortest Path to Get All Keys](https://leetcode.com/problems/shortest-path-to-get-all-keys/) | [0864_shortest_path_to_get_all_keys.ipynb](DSA/Hard/0864_shortest_path_to_get_all_keys.ipynb) |
+| 0871 | [Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | [0871_minimum_number_of_refueling_stops.ipynb](DSA/Hard/0871_minimum_number_of_refueling_stops.ipynb) |
+| 0878 | [Nth Magical Number](https://leetcode.com/problems/nth-magical-number/) | [0878_nth_magical_number.ipynb](DSA/Hard/0878_nth_magical_number.ipynb) |
+| 0879 | [Profitable Schemes](https://leetcode.com/problems/profitable-schemes/) | [0879_profitable_schemes.ipynb](DSA/Hard/0879_profitable_schemes.ipynb) |
+| 0882 | [Reachable Nodes In Subdivided Graph](https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/) | [0882_reachable_nodes_in_subdivided_graph.ipynb](DSA/Hard/0882_reachable_nodes_in_subdivided_graph.ipynb) |
+| 0887 | [Super Egg Drop](https://leetcode.com/problems/super-egg-drop/) | [0887_super_egg_drop.ipynb](DSA/Hard/0887_super_egg_drop.ipynb) |
+| 0891 | [Sum of Subsequence Widths](https://leetcode.com/problems/sum-of-subsequence-widths/) | [0891_sum_of_subsequence_widths.ipynb](DSA/Hard/0891_sum_of_subsequence_widths.ipynb) |
+| 0895 | [Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack/) | [0895_maximum_frequency_stack.ipynb](DSA/Hard/0895_maximum_frequency_stack.ipynb) |
+| 0899 | [Orderly Queue](https://leetcode.com/problems/orderly-queue/) | [0899_orderly_queue.ipynb](DSA/Hard/0899_orderly_queue.ipynb) |
+| 0902 | [Numbers At Most N Given Digit Set](https://leetcode.com/problems/numbers-at-most-n-given-digit-set/) | [0902_numbers_at_most_n_given_digit_set.ipynb](DSA/Hard/0902_numbers_at_most_n_given_digit_set.ipynb) |
+| 0903 | [Valid Permutations for DI Sequence](https://leetcode.com/problems/valid-permutations-for-di-sequence/) | [0903_valid_permutations_for_di_sequence.ipynb](DSA/Hard/0903_valid_permutations_for_di_sequence.ipynb) |
+| 0906 | [Super Palindromes](https://leetcode.com/problems/super-palindromes/) | [0906_super_palindromes.ipynb](DSA/Hard/0906_super_palindromes.ipynb) |
+| 0913 | [Cat and Mouse](https://leetcode.com/problems/cat-and-mouse/) | [0913_cat_and_mouse.ipynb](DSA/Hard/0913_cat_and_mouse.ipynb) |
+| 0920 | [Number of Music Playlists](https://leetcode.com/problems/number-of-music-playlists/) | [0920_number_of_music_playlists.ipynb](DSA/Hard/0920_number_of_music_playlists.ipynb) |
+| 0924 | [Minimize Malware Spread](https://leetcode.com/problems/minimize-malware-spread/) | [0924_minimize_malware_spread.ipynb](DSA/Hard/0924_minimize_malware_spread.ipynb) |
+| 0927 | [Three Equal Parts](https://leetcode.com/problems/three-equal-parts/) | [0927_three_equal_parts.ipynb](DSA/Hard/0927_three_equal_parts.ipynb) |
+| 0928 | [Minimize Malware Spread II](https://leetcode.com/problems/minimize-malware-spread-ii/) | [0928_minimize_malware_spread_ii.ipynb](DSA/Hard/0928_minimize_malware_spread_ii.ipynb) |
+| 0936 | [Stamping The Sequence](https://leetcode.com/problems/stamping-the-sequence/) | [0936_stamping_the_sequence.ipynb](DSA/Hard/0936_stamping_the_sequence.ipynb) |
+| 0940 | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | [0940_distinct_subsequences_ii.ipynb](DSA/Hard/0940_distinct_subsequences_ii.ipynb) |
+| 0943 | [Find the Shortest Superstring](https://leetcode.com/problems/find-the-shortest-superstring/) | [0943_find_the_shortest_superstring.ipynb](DSA/Hard/0943_find_the_shortest_superstring.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
 | 2398 | [Maximum Number of Robots Within Budget](https://leetcode.com/problems/maximum-number-of-robots-within-budget/) | [2398_maximum_number_of_robots_within_budget.ipynb](DSA/Hard/2398_maximum_number_of_robots_within_budget.ipynb) |
 | 2402 | [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii/) | [2402_meeting_rooms_iii.ipynb](DSA/Hard/2402_meeting_rooms_iii.ipynb) |
