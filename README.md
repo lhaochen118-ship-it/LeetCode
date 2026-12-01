@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2621 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 549 · SQL: 13 · Shell: 2
+**Tổng: 2631 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 559 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 549 bài
+## DSA — Hard — 559 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2257,6 +2257,16 @@ Shell/                            bài Shell (Bash)
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 2478 | [Number of Beautiful Partitions](https://leetcode.com/problems/number-of-beautiful-partitions/) | [2478_number_of_beautiful_partitions.ipynb](DSA/Hard/2478_number_of_beautiful_partitions.ipynb) |
+| 2479 | [Maximum XOR of Two Non-Overlapping Subtrees](https://leetcode.com/problems/maximum-xor-of-two-non-overlapping-subtrees/) | [2479_maximum_xor_of_two_non_overlapping_subtrees.ipynb](DSA/Hard/2479_maximum_xor_of_two_non_overlapping_subtrees.ipynb) |
+| 2484 | [Count Palindromic Subsequences](https://leetcode.com/problems/count-palindromic-subsequences/) | [2484_count_palindromic_subsequences.ipynb](DSA/Hard/2484_count_palindromic_subsequences.ipynb) |
+| 2488 | [Count Subarrays With Median K](https://leetcode.com/problems/count-subarrays-with-median-k/) | [2488_count_subarrays_with_median_k.ipynb](DSA/Hard/2488_count_subarrays_with_median_k.ipynb) |
+| 2493 | [Divide Nodes Into the Maximum Number of Groups](https://leetcode.com/problems/divide-nodes-into-the-maximum-number-of-groups/) | [2493_divide_nodes_into_the_maximum_number_of_groups.ipynb](DSA/Hard/2493_divide_nodes_into_the_maximum_number_of_groups.ipynb) |
+| 2499 | [Minimum Total Cost to Make Arrays Unequal](https://leetcode.com/problems/minimum-total-cost-to-make-arrays-unequal/) | [2499_minimum_total_cost_to_make_arrays_unequal.ipynb](DSA/Hard/2499_minimum_total_cost_to_make_arrays_unequal.ipynb) |
+| 2503 | [Maximum Number of Points From Grid Queries](https://leetcode.com/problems/maximum-number-of-points-from-grid-queries/) | [2503_maximum_number_of_points_from_grid_queries.ipynb](DSA/Hard/2503_maximum_number_of_points_from_grid_queries.ipynb) |
+| 2508 | [Add Edges to Make Degrees of All Nodes Even](https://leetcode.com/problems/add-edges-to-make-degrees-of-all-nodes-even/) | [2508_add_edges_to_make_degrees_of_all_nodes_even.ipynb](DSA/Hard/2508_add_edges_to_make_degrees_of_all_nodes_even.ipynb) |
+| 2509 | [Cycle Length Queries in a Tree](https://leetcode.com/problems/cycle-length-queries-in-a-tree/) | [2509_cycle_length_queries_in_a_tree.ipynb](DSA/Hard/2509_cycle_length_queries_in_a_tree.ipynb) |
+| 2514 | [Count Anagrams](https://leetcode.com/problems/count-anagrams/) | [2514_count_anagrams.ipynb](DSA/Hard/2514_count_anagrams.ipynb) |
 | 2603 | [Collect Coins in a Tree](https://leetcode.com/problems/collect-coins-in-a-tree/) | [2603_collect_coins_in_a_tree.ipynb](DSA/Hard/2603_collect_coins_in_a_tree.ipynb) |
 | 2604 | [Minimum Time to Eat All Grains](https://leetcode.com/problems/minimum-time-to-eat-all-grains/) | [2604_minimum_time_to_eat_all_grains.ipynb](DSA/Hard/2604_minimum_time_to_eat_all_grains.ipynb) |
 | 2608 | [Shortest Cycle in a Graph](https://leetcode.com/problems/shortest-cycle-in-a-graph/) | [2608_shortest_cycle_in_a_graph.ipynb](DSA/Hard/2608_shortest_cycle_in_a_graph.ipynb) |

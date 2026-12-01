@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 01/12/2026, sau Đợt Hard 26
+- Cập nhật: 01/12/2026, sau Đợt Hard 27
 - Easy: 833/833 — đã xong toàn bộ
 - Medium: 1224/1958 — ID Medium tiếp theo (từ đầu): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, … · (từ cuối đếm lên): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, …
-- Hard: 549/920 — ID Hard tiếp theo (từ đầu): 864, 871, 878, 879, 882, 887, 891, 895, 899, 902, … · (từ cuối đếm lên): 2589, 2585, 2584, 2581, 2577, 2573, 2569, 2565, 2561, 2552, …
-- Tổng DSA: 2606/3711 (70,2%) — số bài DSA còn lại: 1105 (Medium 734, Hard 371)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2621 notebook
+- Hard: 559/920 — ID Hard tiếp theo (từ đầu): 864, 871, 878, 879, 882, 887, 891, 895, 899, 902, … · (từ cuối đếm lên): 2589, 2585, 2584, 2581, 2577, 2573, 2569, 2565, 2561, 2552, …
+- Tổng DSA: 2616/3711 (70,5%) — số bài DSA còn lại: 1095 (Medium 734, Hard 361)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2631 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1030,3 +1030,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này làm Hard theo hướng ngược (ID giảm dần), song song với các phiên làm Medium. Bài Premium (đề lấy từ doocs, chữ ký theo lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 2714 (`shortestPathWithHops(self, n, edges, s, d, k)`), 2702 (`minOperations(self, nums, x, y)`), 2647 (`colorRed(self, n)`), 2613 (`beautifulPair(self, nums1, nums2)`), 2604 (`minimumTime(self, hens, grains)`). Không có chữ ký phỏng đoán: bài nào doocs cũng có lời giải Python. Nhiều đáp án → test bằng hàm kiểm tra hợp lệ/mô phỏng, có vét cạn xác nhận tồn tại nghiệm: 2732, 2699, 2647 (bài xây dựng: kiểm phủ kín với n ≤ 150 và n = 1000, số ô đạt cận dưới ⌈(n²+3n)/4⌉ với mọi n ≤ 1000). 2699: code nộp dùng Dijkstra hai lượt (khác bản tuần tự của doocs), đã kiểm chứng bằng vét cạn. 2659: trong bản port Fenwick của doocs, k đánh số từ 0 nên nếu k đánh số từ 1 phải cộng (n−k+1); notebook có ghi chú. Bài thiết kế 2642 (`Graph`): bộ chạy chuỗi lệnh kiểu LeetCode, đối chiếu Bellman–Ford trên chuỗi lệnh ngẫu nhiên seed cố định. Ví dụ tự dựng (kiểm chứng bằng brute force/mô phỏng) — đối chiếu lại đề gốc: 2663 (`"abdc"`, `"cdbc"`, `"dcbd"`), 2659 (`[5,1,4,2,3]`), 2612 (n=7, p=0, banned=`[3]`, k=3), 2608 (đồ thị Petersen, K3,3), 2603 (cây 11 đỉnh ở mục 8), cùng các edge case mục 12 của mọi bài; không thấy ví dụ doocs nào có vẻ sai. Một agent làm tuần tự cả đợt. Đã tự kiểm tra lại 20 file: 62–77 cell, 28.246–47.490 ký tự, đủ mục 1–20, chạy sạch trên kernel mới (mỗi notebook 2–15 s), không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.606 (Easy 833 · Medium 1224 · Hard 549), SQL 13, Shell 2 → README 2.621 = số file; Excel 2.606 "Đã có notebook" ở sheet DSA (2.621 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 2589, 2585, 2584, 2581, 2577, 2573, 2569, 2565, 2561, 2552, 2551, 2547, 2543, 2538, 2534, 2532, 2528, 2524, 2519, 2518. Còn 371 bài Hard chưa có.
+
+### Đợt Hard 27 (nhóm Hard, tính từ cuối danh sách đếm lên, 10 bài) — 01/12/2026
+
+- Đã xong (Hard): 2514, 2509, 2508, 2503, 2499, 2493, 2488, 2484, 2479, 2478
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra ngay trước khi bắt đầu từng bài và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Đợt rút gọn 10 bài theo yêu cầu. Lưu ý trùng việc: Đợt Hard 26 được hai phiên làm song song — bản của phiên kia đã lên main trước, bản trùng của phiên này KHÔNG chép vào repo. Để tránh trùng tiếp, đợt này CỐ Ý BỎ QUA khối 20 ID Hard 2589, 2585, 2584, 2581, 2577, 2573, 2569, 2565, 2561, 2552, 2551, 2547, 2543, 2538, 2534, 2532, 2528, 2524, 2519, 2518 (có thể phiên kia đang làm) và lấy 10 ID kế tiếp theo chiều giảm dần — khối này vẫn CHƯA có, phiên sau cần làm. Bài Premium (đề lấy từ doocs, chữ ký theo lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 2479 (`maxXor(self, n, edges, values)`). Cần đối chiếu: 2499 — lập luận "chi phí = tổng chỉ số luôn đạt được" chỉ được kiểm chứng thực nghiệm (đối chiếu hai vét cạn độc lập: Dijkstra trên các hoán vị n ≤ 6 và duyệt tập con + ghép cặp); 2493 — hiểu các nhóm 1..m đều khác rỗng (khớp ví dụ và vét cạn gán nhãn). Edge case tự dựng đều kiểm chứng bằng vét cạn — đối chiếu lại đề gốc; không thấy ví dụ doocs nào có vẻ sai. Một agent làm tuần tự. Đã tự kiểm tra lại 10 file: 57–69 cell, 28.015–30.417 ký tự, đủ mục 1–20, chạy sạch trên kernel mới, không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
+- Số đếm sau đợt: DSA 2.616 (Easy 833 · Medium 1224 · Hard 559), SQL 13, Shell 2 → README 2.631 = số file; Excel 2.616 "Đã có notebook" ở sheet DSA (2.631 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 2589, 2585, 2584, 2581, 2577, 2573, 2569, 2565, 2561, 2552, 2551, 2547, 2543, 2538, 2534, 2532, 2528, 2524, 2519, 2518, rồi tiếp sau 2478. Còn 361 bài Hard chưa có.
