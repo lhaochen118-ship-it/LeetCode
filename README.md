@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2651 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 579 · SQL: 13 · Shell: 2
+**Tổng: 2671 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 599 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 579 bài
+## DSA — Hard — 599 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2257,6 +2257,26 @@ Shell/                            bài Shell (Bash)
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 2398 | [Maximum Number of Robots Within Budget](https://leetcode.com/problems/maximum-number-of-robots-within-budget/) | [2398_maximum_number_of_robots_within_budget.ipynb](DSA/Hard/2398_maximum_number_of_robots_within_budget.ipynb) |
+| 2402 | [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii/) | [2402_meeting_rooms_iii.ipynb](DSA/Hard/2402_meeting_rooms_iii.ipynb) |
+| 2403 | [Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/) | [2403_minimum_time_to_kill_all_monsters.ipynb](DSA/Hard/2403_minimum_time_to_kill_all_monsters.ipynb) |
+| 2407 | [Longest Increasing Subsequence II](https://leetcode.com/problems/longest-increasing-subsequence-ii/) | [2407_longest_increasing_subsequence_ii.ipynb](DSA/Hard/2407_longest_increasing_subsequence_ii.ipynb) |
+| 2412 | [Minimum Money Required Before Transactions](https://leetcode.com/problems/minimum-money-required-before-transactions/) | [2412_minimum_money_required_before_transactions.ipynb](DSA/Hard/2412_minimum_money_required_before_transactions.ipynb) |
+| 2416 | [Sum of Prefix Scores of Strings](https://leetcode.com/problems/sum-of-prefix-scores-of-strings/) | [2416_sum_of_prefix_scores_of_strings.ipynb](DSA/Hard/2416_sum_of_prefix_scores_of_strings.ipynb) |
+| 2421 | [Number of Good Paths](https://leetcode.com/problems/number-of-good-paths/) | [2421_number_of_good_paths.ipynb](DSA/Hard/2421_number_of_good_paths.ipynb) |
+| 2426 | [Number of Pairs Satisfying Inequality](https://leetcode.com/problems/number-of-pairs-satisfying-inequality/) | [2426_number_of_pairs_satisfying_inequality.ipynb](DSA/Hard/2426_number_of_pairs_satisfying_inequality.ipynb) |
+| 2430 | [Maximum Deletions on a String](https://leetcode.com/problems/maximum-deletions-on-a-string/) | [2430_maximum_deletions_on_a_string.ipynb](DSA/Hard/2430_maximum_deletions_on_a_string.ipynb) |
+| 2435 | [Paths in Matrix Whose Sum Is Divisible by K](https://leetcode.com/problems/paths-in-matrix-whose-sum-is-divisible-by-k/) | [2435_paths_in_matrix_whose_sum_is_divisible_by_k.ipynb](DSA/Hard/2435_paths_in_matrix_whose_sum_is_divisible_by_k.ipynb) |
+| 2440 | [Create Components With Same Value](https://leetcode.com/problems/create-components-with-same-value/) | [2440_create_components_with_same_value.ipynb](DSA/Hard/2440_create_components_with_same_value.ipynb) |
+| 2444 | [Count Subarrays With Fixed Bounds](https://leetcode.com/problems/count-subarrays-with-fixed-bounds/) | [2444_count_subarrays_with_fixed_bounds.ipynb](DSA/Hard/2444_count_subarrays_with_fixed_bounds.ipynb) |
+| 2448 | [Minimum Cost to Make Array Equal](https://leetcode.com/problems/minimum-cost-to-make-array-equal/) | [2448_minimum_cost_to_make_array_equal.ipynb](DSA/Hard/2448_minimum_cost_to_make_array_equal.ipynb) |
+| 2449 | [Minimum Number of Operations to Make Arrays Similar](https://leetcode.com/problems/minimum-number-of-operations-to-make-arrays-similar/) | [2449_minimum_number_of_operations_to_make_arrays_similar.ipynb](DSA/Hard/2449_minimum_number_of_operations_to_make_arrays_similar.ipynb) |
+| 2454 | [Next Greater Element IV](https://leetcode.com/problems/next-greater-element-iv/) | [2454_next_greater_element_iv.ipynb](DSA/Hard/2454_next_greater_element_iv.ipynb) |
+| 2458 | [Height of Binary Tree After Subtree Removal Queries](https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/) | [2458_height_of_binary_tree_after_subtree_removal_queries.ipynb](DSA/Hard/2458_height_of_binary_tree_after_subtree_removal_queries.ipynb) |
+| 2459 | [Sort Array by Moving Items to Empty Space](https://leetcode.com/problems/sort-array-by-moving-items-to-empty-space/) | [2459_sort_array_by_moving_items_to_empty_space.ipynb](DSA/Hard/2459_sort_array_by_moving_items_to_empty_space.ipynb) |
+| 2463 | [Minimum Total Distance Traveled](https://leetcode.com/problems/minimum-total-distance-traveled/) | [2463_minimum_total_distance_traveled.ipynb](DSA/Hard/2463_minimum_total_distance_traveled.ipynb) |
+| 2468 | [Split Message Based on Limit](https://leetcode.com/problems/split-message-based-on-limit/) | [2468_split_message_based_on_limit.ipynb](DSA/Hard/2468_split_message_based_on_limit.ipynb) |
+| 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | [2472_maximum_number_of_non_overlapping_palindrome_substrings.ipynb](DSA/Hard/2472_maximum_number_of_non_overlapping_palindrome_substrings.ipynb) |
 | 2478 | [Number of Beautiful Partitions](https://leetcode.com/problems/number-of-beautiful-partitions/) | [2478_number_of_beautiful_partitions.ipynb](DSA/Hard/2478_number_of_beautiful_partitions.ipynb) |
 | 2479 | [Maximum XOR of Two Non-Overlapping Subtrees](https://leetcode.com/problems/maximum-xor-of-two-non-overlapping-subtrees/) | [2479_maximum_xor_of_two_non_overlapping_subtrees.ipynb](DSA/Hard/2479_maximum_xor_of_two_non_overlapping_subtrees.ipynb) |
 | 2484 | [Count Palindromic Subsequences](https://leetcode.com/problems/count-palindromic-subsequences/) | [2484_count_palindromic_subsequences.ipynb](DSA/Hard/2484_count_palindromic_subsequences.ipynb) |
