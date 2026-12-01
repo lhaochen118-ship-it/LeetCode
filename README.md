@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2631 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 559 · SQL: 13 · Shell: 2
+**Tổng: 2651 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 579 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 559 bài
+## DSA — Hard — 579 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2267,6 +2267,26 @@ Shell/                            bài Shell (Bash)
 | 2508 | [Add Edges to Make Degrees of All Nodes Even](https://leetcode.com/problems/add-edges-to-make-degrees-of-all-nodes-even/) | [2508_add_edges_to_make_degrees_of_all_nodes_even.ipynb](DSA/Hard/2508_add_edges_to_make_degrees_of_all_nodes_even.ipynb) |
 | 2509 | [Cycle Length Queries in a Tree](https://leetcode.com/problems/cycle-length-queries-in-a-tree/) | [2509_cycle_length_queries_in_a_tree.ipynb](DSA/Hard/2509_cycle_length_queries_in_a_tree.ipynb) |
 | 2514 | [Count Anagrams](https://leetcode.com/problems/count-anagrams/) | [2514_count_anagrams.ipynb](DSA/Hard/2514_count_anagrams.ipynb) |
+| 2518 | [Number of Great Partitions](https://leetcode.com/problems/number-of-great-partitions/) | [2518_number_of_great_partitions.ipynb](DSA/Hard/2518_number_of_great_partitions.ipynb) |
+| 2519 | [Count the Number of K-Big Indices](https://leetcode.com/problems/count-the-number-of-k-big-indices/) | [2519_count_the_number_of_k_big_indices.ipynb](DSA/Hard/2519_count_the_number_of_k_big_indices.ipynb) |
+| 2524 | [Maximum Frequency Score of a Subarray](https://leetcode.com/problems/maximum-frequency-score-of-a-subarray/) | [2524_maximum_frequency_score_of_a_subarray.ipynb](DSA/Hard/2524_maximum_frequency_score_of_a_subarray.ipynb) |
+| 2528 | [Maximize the Minimum Powered City](https://leetcode.com/problems/maximize-the-minimum-powered-city/) | [2528_maximize_the_minimum_powered_city.ipynb](DSA/Hard/2528_maximize_the_minimum_powered_city.ipynb) |
+| 2532 | [Time to Cross a Bridge](https://leetcode.com/problems/time-to-cross-a-bridge/) | [2532_time_to_cross_a_bridge.ipynb](DSA/Hard/2532_time_to_cross_a_bridge.ipynb) |
+| 2534 | [Time Taken to Cross the Door](https://leetcode.com/problems/time-taken-to-cross-the-door/) | [2534_time_taken_to_cross_the_door.ipynb](DSA/Hard/2534_time_taken_to_cross_the_door.ipynb) |
+| 2538 | [Difference Between Maximum and Minimum Price Sum](https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum/) | [2538_difference_between_maximum_and_minimum_price_sum.ipynb](DSA/Hard/2538_difference_between_maximum_and_minimum_price_sum.ipynb) |
+| 2543 | [Check if Point Is Reachable](https://leetcode.com/problems/check-if-point-is-reachable/) | [2543_check_if_point_is_reachable.ipynb](DSA/Hard/2543_check_if_point_is_reachable.ipynb) |
+| 2547 | [Minimum Cost to Split an Array](https://leetcode.com/problems/minimum-cost-to-split-an-array/) | [2547_minimum_cost_to_split_an_array.ipynb](DSA/Hard/2547_minimum_cost_to_split_an_array.ipynb) |
+| 2551 | [Put Marbles in Bags](https://leetcode.com/problems/put-marbles-in-bags/) | [2551_put_marbles_in_bags.ipynb](DSA/Hard/2551_put_marbles_in_bags.ipynb) |
+| 2552 | [Count Increasing Quadruplets](https://leetcode.com/problems/count-increasing-quadruplets/) | [2552_count_increasing_quadruplets.ipynb](DSA/Hard/2552_count_increasing_quadruplets.ipynb) |
+| 2561 | [Rearranging Fruits](https://leetcode.com/problems/rearranging-fruits/) | [2561_rearranging_fruits.ipynb](DSA/Hard/2561_rearranging_fruits.ipynb) |
+| 2565 | [Subsequence With the Minimum Score](https://leetcode.com/problems/subsequence-with-the-minimum-score/) | [2565_subsequence_with_the_minimum_score.ipynb](DSA/Hard/2565_subsequence_with_the_minimum_score.ipynb) |
+| 2569 | [Handling Sum Queries After Update](https://leetcode.com/problems/handling-sum-queries-after-update/) | [2569_handling_sum_queries_after_update.ipynb](DSA/Hard/2569_handling_sum_queries_after_update.ipynb) |
+| 2573 | [Find the String with LCP](https://leetcode.com/problems/find-the-string-with-lcp/) | [2573_find_the_string_with_lcp.ipynb](DSA/Hard/2573_find_the_string_with_lcp.ipynb) |
+| 2577 | [Minimum Time to Visit a Cell In a Grid](https://leetcode.com/problems/minimum-time-to-visit-a-cell-in-a-grid/) | [2577_minimum_time_to_visit_a_cell_in_a_grid.ipynb](DSA/Hard/2577_minimum_time_to_visit_a_cell_in_a_grid.ipynb) |
+| 2581 | [Count Number of Possible Root Nodes](https://leetcode.com/problems/count-number-of-possible-root-nodes/) | [2581_count_number_of_possible_root_nodes.ipynb](DSA/Hard/2581_count_number_of_possible_root_nodes.ipynb) |
+| 2584 | [Split the Array to Make Coprime Products](https://leetcode.com/problems/split-the-array-to-make-coprime-products/) | [2584_split_the_array_to_make_coprime_products.ipynb](DSA/Hard/2584_split_the_array_to_make_coprime_products.ipynb) |
+| 2585 | [Number of Ways to Earn Points](https://leetcode.com/problems/number-of-ways-to-earn-points/) | [2585_number_of_ways_to_earn_points.ipynb](DSA/Hard/2585_number_of_ways_to_earn_points.ipynb) |
+| 2589 | [Minimum Time to Complete All Tasks](https://leetcode.com/problems/minimum-time-to-complete-all-tasks/) | [2589_minimum_time_to_complete_all_tasks.ipynb](DSA/Hard/2589_minimum_time_to_complete_all_tasks.ipynb) |
 | 2603 | [Collect Coins in a Tree](https://leetcode.com/problems/collect-coins-in-a-tree/) | [2603_collect_coins_in_a_tree.ipynb](DSA/Hard/2603_collect_coins_in_a_tree.ipynb) |
 | 2604 | [Minimum Time to Eat All Grains](https://leetcode.com/problems/minimum-time-to-eat-all-grains/) | [2604_minimum_time_to_eat_all_grains.ipynb](DSA/Hard/2604_minimum_time_to_eat_all_grains.ipynb) |
 | 2608 | [Shortest Cycle in a Graph](https://leetcode.com/problems/shortest-cycle-in-a-graph/) | [2608_shortest_cycle_in_a_graph.ipynb](DSA/Hard/2608_shortest_cycle_in_a_graph.ipynb) |
