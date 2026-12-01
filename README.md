@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2601 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 529 · SQL: 13 · Shell: 2
+**Tổng: 2621 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 549 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 529 bài
+## DSA — Hard — 549 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2257,6 +2257,26 @@ Shell/                            bài Shell (Bash)
 | 0857 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | [0857_minimum_cost_to_hire_k_workers.ipynb](DSA/Hard/0857_minimum_cost_to_hire_k_workers.ipynb) |
 | 0862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | [0862_shortest_subarray_with_sum_at_least_k.ipynb](DSA/Hard/0862_shortest_subarray_with_sum_at_least_k.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 2603 | [Collect Coins in a Tree](https://leetcode.com/problems/collect-coins-in-a-tree/) | [2603_collect_coins_in_a_tree.ipynb](DSA/Hard/2603_collect_coins_in_a_tree.ipynb) |
+| 2604 | [Minimum Time to Eat All Grains](https://leetcode.com/problems/minimum-time-to-eat-all-grains/) | [2604_minimum_time_to_eat_all_grains.ipynb](DSA/Hard/2604_minimum_time_to_eat_all_grains.ipynb) |
+| 2608 | [Shortest Cycle in a Graph](https://leetcode.com/problems/shortest-cycle-in-a-graph/) | [2608_shortest_cycle_in_a_graph.ipynb](DSA/Hard/2608_shortest_cycle_in_a_graph.ipynb) |
+| 2612 | [Minimum Reverse Operations](https://leetcode.com/problems/minimum-reverse-operations/) | [2612_minimum_reverse_operations.ipynb](DSA/Hard/2612_minimum_reverse_operations.ipynb) |
+| 2613 | [Beautiful Pairs](https://leetcode.com/problems/beautiful-pairs/) | [2613_beautiful_pairs.ipynb](DSA/Hard/2613_beautiful_pairs.ipynb) |
+| 2617 | [Minimum Number of Visited Cells in a Grid](https://leetcode.com/problems/minimum-number-of-visited-cells-in-a-grid/) | [2617_minimum_number_of_visited_cells_in_a_grid.ipynb](DSA/Hard/2617_minimum_number_of_visited_cells_in_a_grid.ipynb) |
+| 2642 | [Design Graph With Shortest Path Calculator](https://leetcode.com/problems/design-graph-with-shortest-path-calculator/) | [2642_design_graph_with_shortest_path_calculator.ipynb](DSA/Hard/2642_design_graph_with_shortest_path_calculator.ipynb) |
+| 2646 | [Minimize the Total Price of the Trips](https://leetcode.com/problems/minimize-the-total-price-of-the-trips/) | [2646_minimize_the_total_price_of_the_trips.ipynb](DSA/Hard/2646_minimize_the_total_price_of_the_trips.ipynb) |
+| 2647 | [Color the Triangle Red](https://leetcode.com/problems/color-the-triangle-red/) | [2647_color_the_triangle_red.ipynb](DSA/Hard/2647_color_the_triangle_red.ipynb) |
+| 2659 | [Make Array Empty](https://leetcode.com/problems/make-array-empty/) | [2659_make_array_empty.ipynb](DSA/Hard/2659_make_array_empty.ipynb) |
+| 2663 | [Lexicographically Smallest Beautiful String](https://leetcode.com/problems/lexicographically-smallest-beautiful-string/) | [2663_lexicographically_smallest_beautiful_string.ipynb](DSA/Hard/2663_lexicographically_smallest_beautiful_string.ipynb) |
+| 2681 | [Power of Heroes](https://leetcode.com/problems/power-of-heroes/) | [2681_power_of_heroes.ipynb](DSA/Hard/2681_power_of_heroes.ipynb) |
+| 2699 | [Modify Graph Edge Weights](https://leetcode.com/problems/modify-graph-edge-weights/) | [2699_modify_graph_edge_weights.ipynb](DSA/Hard/2699_modify_graph_edge_weights.ipynb) |
+| 2702 | [Minimum Operations to Make Numbers Non-positive](https://leetcode.com/problems/minimum-operations-to-make-numbers-non-positive/) | [2702_minimum_operations_to_make_numbers_non_positive.ipynb](DSA/Hard/2702_minimum_operations_to_make_numbers_non_positive.ipynb) |
+| 2709 | [Greatest Common Divisor Traversal](https://leetcode.com/problems/greatest-common-divisor-traversal/) | [2709_greatest_common_divisor_traversal.ipynb](DSA/Hard/2709_greatest_common_divisor_traversal.ipynb) |
+| 2713 | [Maximum Strictly Increasing Cells in a Matrix](https://leetcode.com/problems/maximum-strictly-increasing-cells-in-a-matrix/) | [2713_maximum_strictly_increasing_cells_in_a_matrix.ipynb](DSA/Hard/2713_maximum_strictly_increasing_cells_in_a_matrix.ipynb) |
+| 2714 | [Find Shortest Path with K Hops](https://leetcode.com/problems/find-shortest-path-with-k-hops/) | [2714_find_shortest_path_with_k_hops.ipynb](DSA/Hard/2714_find_shortest_path_with_k_hops.ipynb) |
+| 2719 | [Count of Integers](https://leetcode.com/problems/count-of-integers/) | [2719_count_of_integers.ipynb](DSA/Hard/2719_count_of_integers.ipynb) |
+| 2732 | [Find a Good Subset of the Matrix](https://leetcode.com/problems/find-a-good-subset-of-the-matrix/) | [2732_find_a_good_subset_of_the_matrix.ipynb](DSA/Hard/2732_find_a_good_subset_of_the_matrix.ipynb) |
+| 2736 | [Maximum Sum Queries](https://leetcode.com/problems/maximum-sum-queries/) | [2736_maximum_sum_queries.ipynb](DSA/Hard/2736_maximum_sum_queries.ipynb) |
 | 2742 | [Painting the Walls](https://leetcode.com/problems/painting-the-walls/) | [2742_painting_the_walls.ipynb](DSA/Hard/2742_painting_the_walls.ipynb) |
 | 2751 | [Robot Collisions](https://leetcode.com/problems/robot-collisions/) | [2751_robot_collisions.ipynb](DSA/Hard/2751_robot_collisions.ipynb) |
 | 2753 | [Count Houses in a Circular Street II](https://leetcode.com/problems/count-houses-in-a-circular-street-ii/) | [2753_count_houses_in_a_circular_street_ii.ipynb](DSA/Hard/2753_count_houses_in_a_circular_street_ii.ipynb) |
