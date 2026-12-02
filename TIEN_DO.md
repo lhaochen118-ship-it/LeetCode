@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 02/12/2026, sau Đợt 84
+- Cập nhật: 02/12/2026, sau Đợt 86
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1244/1958 — ID Medium tiếp theo (từ đầu): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, …
+- Medium: 1264/1958 — ID Medium tiếp theo (từ đầu): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, …
 - Hard: 772/920 — ID Hard tiếp theo (từ đầu): 1284, 1368, 1373, 1377, 1383, 1388, 1392, 1397, 1402, 1406, … · (từ cuối đếm lên): 2071, 2065, 2060, 2056, 2050, 2045, 2040, 2035, 2030, 2025, …
-- Tổng DSA: 2849/3711 (76,8%) — số bài DSA còn lại: 862 (Medium 714, Hard 148)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2864 notebook
+- Tổng DSA: 2869/3711 (77,3%) — số bài DSA còn lại: 842 (Medium 694, Hard 148)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2884 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1147,3 +1147,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2387 (`matrixMedian(self, grid)`), 2393 (`countSubarrays(self, nums)`), 2417 (`closestFair(self, n)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2387: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2393: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2396: bài mẹo, luôn False; cell 18.6k ký tự; 2408: ví dụ 1,2 từ đề (doocs); 2417: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; bản doocs đệ quy n+1 sâu ~1111 ở n=1e9 nên nộp bản vòng lặp.
 - Số đếm sau đợt: DSA 2.849 (Easy 833 · Medium 1244 · Hard 772), SQL 13, Shell 2 → README 2.864 = số file; Excel 2.849 "Đã có notebook" ở sheet DSA (2.864 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, 2436, 2438, 2439, 2442, 2443, 2445, 2447, 2450, 2452, 2453. Còn 714 bài Medium, 148 bài Hard chưa có.
+
+### Đợt 86 (Medium, 3 agent song song) — 02/12/2026
+
+- Đã xong (Medium): 2456, 2457, 2461, 2462, 2464, 2466, 2467, 2470, 2471, 2473, 2476, 2477, 2482, 2483, 2486, 2487, 2489, 2491, 2492, 2495
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2464 (`validSubarraySplit(self, nums)`), 2473 (`minCost(self, n, roads, appleCost, k)`), 2489 (`fixedRatio(self, s, num1, num2)`), 2495 (`evenProduct(self, nums)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2464: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ lấy từ doocs (đã kiểm bằng brute force). Đối chiếu đề gốc nếu có Premium.; 2473: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ lấy từ doocs (đã kiểm bằng Floyd–Warshall). Đối chiếu đề gốc nếu có Premium.; 2489: Premium: đề viết theo hiểu biết/nguồn doocs. Ví dụ 1 trong doocs ghi chuỗi con s[1..4] có vẻ nhầm (đúng là s[1..3]); đáp án 4 vẫn đúng (đã kiểm bằng brute Fraction). Đối chiếu đề gốc nếu có Premium.; 2495: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ lấy từ doocs (đã kiểm bằng brute nhân thật). Đối chiếu đề gốc nếu có Premium..
+- Số đếm sau đợt: DSA 2.869 (Easy 833 · Medium 1264 · Hard 772), SQL 13, Shell 2 → README 2.884 = số file; Excel 2.869 "Đã có notebook" ở sheet DSA (2.884 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, 2436, 2438, 2439, 2442, 2443, 2445, 2447, 2450, 2452, 2453. Còn 694 bài Medium, 148 bài Hard chưa có.

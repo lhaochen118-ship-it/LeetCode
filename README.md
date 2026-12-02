@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2864 notebook** — DSA/Easy: 833 · DSA/Medium: 1244 · DSA/Hard: 772 · SQL: 13 · Shell: 2
+**Tổng: 2884 notebook** — DSA/Easy: 833 · DSA/Medium: 1264 · DSA/Hard: 772 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1244 bài
+## DSA — Medium — 1264 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2044,6 +2044,26 @@ Shell/                            bài Shell (Bash)
 | 2414 | [Length of the Longest Alphabetical Continuous Substring](https://leetcode.com/problems/length-of-the-longest-alphabetical-continuous-substring/) | [2414_length_of_the_longest_alphabetical_continuous_substring.ipynb](DSA/Medium/2414_length_of_the_longest_alphabetical_continuous_substring.ipynb) |
 | 2415 | [Reverse Odd Levels of Binary Tree](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/) | [2415_reverse_odd_levels_of_binary_tree.ipynb](DSA/Medium/2415_reverse_odd_levels_of_binary_tree.ipynb) |
 | 2417 | [Closest Fair Integer](https://leetcode.com/problems/closest-fair-integer/) | [2417_closest_fair_integer.ipynb](DSA/Medium/2417_closest_fair_integer.ipynb) |
+| 2456 | [Most Popular Video Creator](https://leetcode.com/problems/most-popular-video-creator/) | [2456_most_popular_video_creator.ipynb](DSA/Medium/2456_most_popular_video_creator.ipynb) |
+| 2457 | [Minimum Addition to Make Integer Beautiful](https://leetcode.com/problems/minimum-addition-to-make-integer-beautiful/) | [2457_minimum_addition_to_make_integer_beautiful.ipynb](DSA/Medium/2457_minimum_addition_to_make_integer_beautiful.ipynb) |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/) | [2461_maximum_sum_of_distinct_subarrays_with_length_k.ipynb](DSA/Medium/2461_maximum_sum_of_distinct_subarrays_with_length_k.ipynb) |
+| 2462 | [Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) | [2462_total_cost_to_hire_k_workers.ipynb](DSA/Medium/2462_total_cost_to_hire_k_workers.ipynb) |
+| 2464 | [Minimum Subarrays in a Valid Split](https://leetcode.com/problems/minimum-subarrays-in-a-valid-split/) | [2464_minimum_subarrays_in_a_valid_split.ipynb](DSA/Medium/2464_minimum_subarrays_in_a_valid_split.ipynb) |
+| 2466 | [Count Ways To Build Good Strings](https://leetcode.com/problems/count-ways-to-build-good-strings/) | [2466_count_ways_to_build_good_strings.ipynb](DSA/Medium/2466_count_ways_to_build_good_strings.ipynb) |
+| 2467 | [Most Profitable Path in a Tree](https://leetcode.com/problems/most-profitable-path-in-a-tree/) | [2467_most_profitable_path_in_a_tree.ipynb](DSA/Medium/2467_most_profitable_path_in_a_tree.ipynb) |
+| 2470 | [Number of Subarrays With LCM Equal to K](https://leetcode.com/problems/number-of-subarrays-with-lcm-equal-to-k/) | [2470_number_of_subarrays_with_lcm_equal_to_k.ipynb](DSA/Medium/2470_number_of_subarrays_with_lcm_equal_to_k.ipynb) |
+| 2471 | [Minimum Number of Operations to Sort a Binary Tree by Level](https://leetcode.com/problems/minimum-number-of-operations-to-sort-a-binary-tree-by-level/) | [2471_minimum_number_of_operations_to_sort_a_binary_tree_by_level.ipynb](DSA/Medium/2471_minimum_number_of_operations_to_sort_a_binary_tree_by_level.ipynb) |
+| 2473 | [Minimum Cost to Buy Apples](https://leetcode.com/problems/minimum-cost-to-buy-apples/) | [2473_minimum_cost_to_buy_apples.ipynb](DSA/Medium/2473_minimum_cost_to_buy_apples.ipynb) |
+| 2476 | [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/) | [2476_closest_nodes_queries_in_a_binary_search_tree.ipynb](DSA/Medium/2476_closest_nodes_queries_in_a_binary_search_tree.ipynb) |
+| 2477 | [Minimum Fuel Cost to Report to the Capital](https://leetcode.com/problems/minimum-fuel-cost-to-report-to-the-capital/) | [2477_minimum_fuel_cost_to_report_to_the_capital.ipynb](DSA/Medium/2477_minimum_fuel_cost_to_report_to_the_capital.ipynb) |
+| 2482 | [Difference Between Ones and Zeros in Row and Column](https://leetcode.com/problems/difference-between-ones-and-zeros-in-row-and-column/) | [2482_difference_between_ones_and_zeros_in_row_and_column.ipynb](DSA/Medium/2482_difference_between_ones_and_zeros_in_row_and_column.ipynb) |
+| 2483 | [Minimum Penalty for a Shop](https://leetcode.com/problems/minimum-penalty-for-a-shop/) | [2483_minimum_penalty_for_a_shop.ipynb](DSA/Medium/2483_minimum_penalty_for_a_shop.ipynb) |
+| 2486 | [Append Characters to String to Make Subsequence](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/) | [2486_append_characters_to_string_to_make_subsequence.ipynb](DSA/Medium/2486_append_characters_to_string_to_make_subsequence.ipynb) |
+| 2487 | [Remove Nodes From Linked List](https://leetcode.com/problems/remove-nodes-from-linked-list/) | [2487_remove_nodes_from_linked_list.ipynb](DSA/Medium/2487_remove_nodes_from_linked_list.ipynb) |
+| 2489 | [Number of Substrings With Fixed Ratio](https://leetcode.com/problems/number-of-substrings-with-fixed-ratio/) | [2489_number_of_substrings_with_fixed_ratio.ipynb](DSA/Medium/2489_number_of_substrings_with_fixed_ratio.ipynb) |
+| 2491 | [Divide Players Into Teams of Equal Skill](https://leetcode.com/problems/divide-players-into-teams-of-equal-skill/) | [2491_divide_players_into_teams_of_equal_skill.ipynb](DSA/Medium/2491_divide_players_into_teams_of_equal_skill.ipynb) |
+| 2492 | [Minimum Score of a Path Between Two Cities](https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/) | [2492_minimum_score_of_a_path_between_two_cities.ipynb](DSA/Medium/2492_minimum_score_of_a_path_between_two_cities.ipynb) |
+| 2495 | [Number of Subarrays Having Even Product](https://leetcode.com/problems/number-of-subarrays-having-even-product/) | [2495_number_of_subarrays_having_even_product.ipynb](DSA/Medium/2495_number_of_subarrays_having_even_product.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
