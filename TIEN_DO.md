@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 02/12/2026, sau Đợt 85
+- Cập nhật: 02/12/2026, sau Đợt 87
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1284/1958 — ID Medium tiếp theo (từ đầu): 2497, 2498, 2501, 2502, 2505, 2507, 2510, 2512, 2513, 2516, …
-- Hard: 772/920 — ID Hard tiếp theo (từ đầu): 1284, 1368, 1373, 1377, 1383, 1388, 1392, 1397, 1402, 1406, … · (từ cuối đếm lên): 2071, 2065, 2060, 2056, 2050, 2045, 2040, 2035, 2030, 2025, …
-- Tổng DSA: 2889/3711 (77,8%) — số bài DSA còn lại: 822 (Medium 674, Hard 148)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2904 notebook
+- Medium: 1304/1958 — ID Medium tiếp theo (từ đầu): 2537, 2539, 2541, 2542, 2545, 2546, 2548, 2550, 2554, 2555, …
+- Hard: 832/920 — ID Hard tiếp theo (từ đầu): 1284, 1368, 1373, 1377, 1383, 1388, 1392, 1397, 1402, 1406, … · (từ cuối đếm lên): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, …
+- Tổng DSA: 2969/3711 (80,0%) — số bài DSA còn lại: 742 (Medium 654, Hard 88)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2984 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1192,3 +1192,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 3 agent chạy song song (Đợt Hard 34, 35, 36). Bài Premium — doocs để trống tab Python, chữ ký PHỎNG ĐOÁN, cần đối chiếu: 1956 (`minDayskVariants(self, points, k)`), 1924 (`outerTrees(self, trees)` theo bài gốc 587); ví dụ tự dựng của hai bài kiểm bằng brute force (1924: brute `Fraction`; 1956: liệt kê điểm nguyên) — đối chiếu lại đề gốc. 1938, 1932: doocs không có Python, chữ ký theo skeleton LeetCode. Bài thiết kế 1912 (`MovieRentingSystem`): bộ chạy chuỗi lệnh kiểu LeetCode, 400 phiên ngẫu nhiên đối chiếu brute force. Code nộp khác doocs (bản doocs vẫn chạy đối chiếu): 1970 (DSU ngược thời gian), 1928 (Dijkstra + cắt tỉa Pareto), 1923 (băm mod 2^61−1 + Suffix Automaton đối chiếu), 1916 (n!/∏size; bản đệ quy doocs tràn đệ quy với chuỗi 10^5), 1900, 1896, 1883 (DP số nguyên, không float), 1879 (+ Hungary đối chiếu). Bản lặp thay đệ quy: 1970, 1948, 1938, 1932, 1916, 1896, 1924. Phát hiện: 1900 — các vòng hai cao thủ có thể gặp không luôn liên tục (n=11, cặp (3,4) chỉ ở vòng 2 hoặc 4, xác nhận bằng brute); 1924 — tìm kiếm tam phân cho tâm lệch ~6e-5 > sai số 1e-5 nên không dùng làm lời giải nộp. Không thấy ví dụ doocs nào có vẻ sai. Đã tự kiểm tra lại 20 file: 50–67 cell (1928, 1912, 1900, 1932 ~50–52 cell, dưới mức nhắm ~60 nhưng ≥ 45), 28.006–36.445 ký tự, đủ mục 1–20, chạy sạch trên kernel mới (mỗi notebook ≤ ~10 s), không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi. **Phiên giảm dần tạm dừng sau Đợt Hard 34–36 theo yêu cầu.**
 - Số đếm sau đợt: DSA 2.949 (Easy 833 · Medium 1284 · Hard 832), SQL 13, Shell 2 → README 2.964 = số file; Excel 2.949 "Đã có notebook" ở sheet DSA (2.964 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (tính từ cuối đếm lên, chưa có, chưa giao): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, 1728, 1724, 1723, 1719, 1714, 1713, 1707, 1703, 1697, 1692, rồi 1691, 1687, 1681, …
+
+### Đợt 87 (Medium, 3 agent song song) — 02/12/2026
+
+- Đã xong (Medium): 2497, 2498, 2501, 2502, 2505, 2507, 2510, 2512, 2513, 2516, 2517, 2521, 2522, 2523, 2526, 2527, 2530, 2531, 2533, 2536
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2505 (`subsequenceSumOr(self, nums)`), 2510 (`isThereAPath(self, grid)`), 2533 (`goodBinaryStrings(self, minLength, maxLength, oneGroup, zeroGroup)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2502: ví dụ từ đề (doocs); 2505: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2510: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2526: ví dụ từ đề (doocs); 2527: chứng minh triệt tiêu; ngắn (20k); 2533: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc.
+- Số đếm sau đợt: DSA 2.969 (Easy 833 · Medium 1304 · Hard 832), SQL 13, Shell 2 → README 2.984 = số file; Excel 2.969 "Đã có notebook" ở sheet DSA (2.984 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2537, 2539, 2541, 2542, 2545, 2546, 2548, 2550, 2554, 2555, 2556, 2557, 2559, 2560, 2563, 2564, 2567, 2568, 2571, 2572. Còn 654 bài Medium, 88 bài Hard chưa có.

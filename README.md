@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2964 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 832 · SQL: 13 · Shell: 2
+**Tổng: 2984 notebook** — DSA/Easy: 833 · DSA/Medium: 1304 · DSA/Hard: 832 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1284 bài
+## DSA — Medium — 1304 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2084,6 +2084,26 @@ Shell/                            bài Shell (Bash)
 | 2491 | [Divide Players Into Teams of Equal Skill](https://leetcode.com/problems/divide-players-into-teams-of-equal-skill/) | [2491_divide_players_into_teams_of_equal_skill.ipynb](DSA/Medium/2491_divide_players_into_teams_of_equal_skill.ipynb) |
 | 2492 | [Minimum Score of a Path Between Two Cities](https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/) | [2492_minimum_score_of_a_path_between_two_cities.ipynb](DSA/Medium/2492_minimum_score_of_a_path_between_two_cities.ipynb) |
 | 2495 | [Number of Subarrays Having Even Product](https://leetcode.com/problems/number-of-subarrays-having-even-product/) | [2495_number_of_subarrays_having_even_product.ipynb](DSA/Medium/2495_number_of_subarrays_having_even_product.ipynb) |
+| 2497 | [Maximum Star Sum of a Graph](https://leetcode.com/problems/maximum-star-sum-of-a-graph/) | [2497_maximum_star_sum_of_a_graph.ipynb](DSA/Medium/2497_maximum_star_sum_of_a_graph.ipynb) |
+| 2498 | [Frog Jump II](https://leetcode.com/problems/frog-jump-ii/) | [2498_frog_jump_ii.ipynb](DSA/Medium/2498_frog_jump_ii.ipynb) |
+| 2501 | [Longest Square Streak in an Array](https://leetcode.com/problems/longest-square-streak-in-an-array/) | [2501_longest_square_streak_in_an_array.ipynb](DSA/Medium/2501_longest_square_streak_in_an_array.ipynb) |
+| 2502 | [Design Memory Allocator](https://leetcode.com/problems/design-memory-allocator/) | [2502_design_memory_allocator.ipynb](DSA/Medium/2502_design_memory_allocator.ipynb) |
+| 2505 | [Bitwise OR of All Subsequence Sums](https://leetcode.com/problems/bitwise-or-of-all-subsequence-sums/) | [2505_bitwise_or_of_all_subsequence_sums.ipynb](DSA/Medium/2505_bitwise_or_of_all_subsequence_sums.ipynb) |
+| 2507 | [Smallest Value After Replacing With Sum of Prime Factors](https://leetcode.com/problems/smallest-value-after-replacing-with-sum-of-prime-factors/) | [2507_smallest_value_after_replacing_with_sum_of_prime_factors.ipynb](DSA/Medium/2507_smallest_value_after_replacing_with_sum_of_prime_factors.ipynb) |
+| 2510 | [Check if There is a Path With Equal Number of 0's And 1's](https://leetcode.com/problems/check-if-there-is-a-path-with-equal-number-of-0s-and-1s/) | [2510_check_if_there_is_a_path_with_equal_number_of_0_s_and_1_s.ipynb](DSA/Medium/2510_check_if_there_is_a_path_with_equal_number_of_0_s_and_1_s.ipynb) |
+| 2512 | [Reward Top K Students](https://leetcode.com/problems/reward-top-k-students/) | [2512_reward_top_k_students.ipynb](DSA/Medium/2512_reward_top_k_students.ipynb) |
+| 2513 | [Minimize the Maximum of Two Arrays](https://leetcode.com/problems/minimize-the-maximum-of-two-arrays/) | [2513_minimize_the_maximum_of_two_arrays.ipynb](DSA/Medium/2513_minimize_the_maximum_of_two_arrays.ipynb) |
+| 2516 | [Take K of Each Character From Left and Right](https://leetcode.com/problems/take-k-of-each-character-from-left-and-right/) | [2516_take_k_of_each_character_from_left_and_right.ipynb](DSA/Medium/2516_take_k_of_each_character_from_left_and_right.ipynb) |
+| 2517 | [Maximum Tastiness of Candy Basket](https://leetcode.com/problems/maximum-tastiness-of-candy-basket/) | [2517_maximum_tastiness_of_candy_basket.ipynb](DSA/Medium/2517_maximum_tastiness_of_candy_basket.ipynb) |
+| 2521 | [Distinct Prime Factors of Product of Array](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/) | [2521_distinct_prime_factors_of_product_of_array.ipynb](DSA/Medium/2521_distinct_prime_factors_of_product_of_array.ipynb) |
+| 2522 | [Partition String Into Substrings With Values at Most K](https://leetcode.com/problems/partition-string-into-substrings-with-values-at-most-k/) | [2522_partition_string_into_substrings_with_values_at_most_k.ipynb](DSA/Medium/2522_partition_string_into_substrings_with_values_at_most_k.ipynb) |
+| 2523 | [Closest Prime Numbers in Range](https://leetcode.com/problems/closest-prime-numbers-in-range/) | [2523_closest_prime_numbers_in_range.ipynb](DSA/Medium/2523_closest_prime_numbers_in_range.ipynb) |
+| 2526 | [Find Consecutive Integers from a Data Stream](https://leetcode.com/problems/find-consecutive-integers-from-a-data-stream/) | [2526_find_consecutive_integers_from_a_data_stream.ipynb](DSA/Medium/2526_find_consecutive_integers_from_a_data_stream.ipynb) |
+| 2527 | [Find Xor-Beauty of Array](https://leetcode.com/problems/find-xor-beauty-of-array/) | [2527_find_xor_beauty_of_array.ipynb](DSA/Medium/2527_find_xor_beauty_of_array.ipynb) |
+| 2530 | [Maximal Score After Applying K Operations](https://leetcode.com/problems/maximal-score-after-applying-k-operations/) | [2530_maximal_score_after_applying_k_operations.ipynb](DSA/Medium/2530_maximal_score_after_applying_k_operations.ipynb) |
+| 2531 | [Make Number of Distinct Characters Equal](https://leetcode.com/problems/make-number-of-distinct-characters-equal/) | [2531_make_number_of_distinct_characters_equal.ipynb](DSA/Medium/2531_make_number_of_distinct_characters_equal.ipynb) |
+| 2533 | [Number of Good Binary Strings](https://leetcode.com/problems/number-of-good-binary-strings/) | [2533_number_of_good_binary_strings.ipynb](DSA/Medium/2533_number_of_good_binary_strings.ipynb) |
+| 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | [2536_increment_submatrices_by_one.ipynb](DSA/Medium/2536_increment_submatrices_by_one.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
