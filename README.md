@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2728 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 656 · SQL: 13 · Shell: 2
+**Tổng: 2748 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 676 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 656 bài
+## DSA — Hard — 676 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2314,6 +2314,26 @@ Shell/                            bài Shell (Bash)
 | 2302 | [Count Subarrays With Score Less Than K](https://leetcode.com/problems/count-subarrays-with-score-less-than-k/) | [2302_count_subarrays_with_score_less_than_k.ipynb](DSA/Hard/2302_count_subarrays_with_score_less_than_k.ipynb) |
 | 2306 | [Naming a Company](https://leetcode.com/problems/naming-a-company/) | [2306_naming_a_company.ipynb](DSA/Hard/2306_naming_a_company.ipynb) |
 | 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | [2307_check_for_contradictions_in_equations.ipynb](DSA/Hard/2307_check_for_contradictions_in_equations.ipynb) |
+| 2312 | [Selling Pieces of Wood](https://leetcode.com/problems/selling-pieces-of-wood/) | [2312_selling_pieces_of_wood.ipynb](DSA/Hard/2312_selling_pieces_of_wood.ipynb) |
+| 2313 | [Minimum Flips in Binary Tree to Get Result](https://leetcode.com/problems/minimum-flips-in-binary-tree-to-get-result/) | [2313_minimum_flips_in_binary_tree_to_get_result.ipynb](DSA/Hard/2313_minimum_flips_in_binary_tree_to_get_result.ipynb) |
+| 2318 | [Number of Distinct Roll Sequences](https://leetcode.com/problems/number-of-distinct-roll-sequences/) | [2318_number_of_distinct_roll_sequences.ipynb](DSA/Hard/2318_number_of_distinct_roll_sequences.ipynb) |
+| 2321 | [Maximum Score Of Spliced Array](https://leetcode.com/problems/maximum-score-of-spliced-array/) | [2321_maximum_score_of_spliced_array.ipynb](DSA/Hard/2321_maximum_score_of_spliced_array.ipynb) |
+| 2322 | [Minimum Score After Removals on a Tree](https://leetcode.com/problems/minimum-score-after-removals-on-a-tree/) | [2322_minimum_score_after_removals_on_a_tree.ipynb](DSA/Hard/2322_minimum_score_after_removals_on_a_tree.ipynb) |
+| 2328 | [Number of Increasing Paths in a Grid](https://leetcode.com/problems/number-of-increasing-paths-in-a-grid/) | [2328_number_of_increasing_paths_in_a_grid.ipynb](DSA/Hard/2328_number_of_increasing_paths_in_a_grid.ipynb) |
+| 2334 | [Subarray With Elements Greater Than Varying Threshold](https://leetcode.com/problems/subarray-with-elements-greater-than-varying-threshold/) | [2334_subarray_with_elements_greater_than_varying_threshold.ipynb](DSA/Hard/2334_subarray_with_elements_greater_than_varying_threshold.ipynb) |
+| 2338 | [Count the Number of Ideal Arrays](https://leetcode.com/problems/count-the-number-of-ideal-arrays/) | [2338_count_the_number_of_ideal_arrays.ipynb](DSA/Hard/2338_count_the_number_of_ideal_arrays.ipynb) |
+| 2344 | [Minimum Deletions to Make Array Divisible](https://leetcode.com/problems/minimum-deletions-to-make-array-divisible/) | [2344_minimum_deletions_to_make_array_divisible.ipynb](DSA/Hard/2344_minimum_deletions_to_make_array_divisible.ipynb) |
+| 2350 | [Shortest Impossible Sequence of Rolls](https://leetcode.com/problems/shortest-impossible-sequence-of-rolls/) | [2350_shortest_impossible_sequence_of_rolls.ipynb](DSA/Hard/2350_shortest_impossible_sequence_of_rolls.ipynb) |
+| 2354 | [Number of Excellent Pairs](https://leetcode.com/problems/number-of-excellent-pairs/) | [2354_number_of_excellent_pairs.ipynb](DSA/Hard/2354_number_of_excellent_pairs.ipynb) |
+| 2355 | [Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/) | [2355_maximum_number_of_books_you_can_take.ipynb](DSA/Hard/2355_maximum_number_of_books_you_can_take.ipynb) |
+| 2360 | [Longest Cycle in a Graph](https://leetcode.com/problems/longest-cycle-in-a-graph/) | [2360_longest_cycle_in_a_graph.ipynb](DSA/Hard/2360_longest_cycle_in_a_graph.ipynb) |
+| 2361 | [Minimum Costs Using the Train Line](https://leetcode.com/problems/minimum-costs-using-the-train-line/) | [2361_minimum_costs_using_the_train_line.ipynb](DSA/Hard/2361_minimum_costs_using_the_train_line.ipynb) |
+| 2366 | [Minimum Replacements to Sort the Array](https://leetcode.com/problems/minimum-replacements-to-sort-the-array/) | [2366_minimum_replacements_to_sort_the_array.ipynb](DSA/Hard/2366_minimum_replacements_to_sort_the_array.ipynb) |
+| 2371 | [Minimize Maximum Value in a Grid](https://leetcode.com/problems/minimize-maximum-value-in-a-grid/) | [2371_minimize_maximum_value_in_a_grid.ipynb](DSA/Hard/2371_minimize_maximum_value_in_a_grid.ipynb) |
+| 2376 | [Count Special Integers](https://leetcode.com/problems/count-special-integers/) | [2376_count_special_integers.ipynb](DSA/Hard/2376_count_special_integers.ipynb) |
+| 2382 | [Maximum Segment Sum After Removals](https://leetcode.com/problems/maximum-segment-sum-after-removals/) | [2382_maximum_segment_sum_after_removals.ipynb](DSA/Hard/2382_maximum_segment_sum_after_removals.ipynb) |
+| 2386 | [Find the K-Sum of an Array](https://leetcode.com/problems/find-the-k-sum-of-an-array/) | [2386_find_the_k_sum_of_an_array.ipynb](DSA/Hard/2386_find_the_k_sum_of_an_array.ipynb) |
+| 2392 | [Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions/) | [2392_build_a_matrix_with_conditions.ipynb](DSA/Hard/2392_build_a_matrix_with_conditions.ipynb) |
 | 2398 | [Maximum Number of Robots Within Budget](https://leetcode.com/problems/maximum-number-of-robots-within-budget/) | [2398_maximum_number_of_robots_within_budget.ipynb](DSA/Hard/2398_maximum_number_of_robots_within_budget.ipynb) |
 | 2402 | [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii/) | [2402_meeting_rooms_iii.ipynb](DSA/Hard/2402_meeting_rooms_iii.ipynb) |
 | 2403 | [Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/) | [2403_minimum_time_to_kill_all_monsters.ipynb](DSA/Hard/2403_minimum_time_to_kill_all_monsters.ipynb) |
