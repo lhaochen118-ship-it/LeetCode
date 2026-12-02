@@ -1111,3 +1111,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Đợt bị dừng theo yêu cầu khi mới xong 19/20 bài; bài 1284 chưa làm (làm ở đợt sau). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 1199, 1216, 1231, 1246, 1259, 1274 (chữ ký theo batch/doocs; 1274 là bài tương tác, nếu notebook dùng lớp giả lập thì đó là BẢN GIẢ LẬP). Ví dụ/edge case tự dựng được kiểm chứng bằng brute force trong notebook — đối chiếu lại đề gốc. Đã tự kiểm tra lại 19 file bằng check_nb (≥45 cell, ≥18.000 ký tự, đủ mục 1–20, không lỗi/stderr). Chạy song song với đợt Hard tăng 5 (hai agent).
 - Số đếm sau đợt: DSA 2.772 (Easy 833 · Medium 1224 · Hard 715), SQL 13, Shell 2 → README 2.787 = số file; Excel 2.772 "Đã có notebook" ở sheet DSA (2.787 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1284, 1289, 1293, 1298, 1301, 1307, 1312, 1316, 1320, 1326, 1330, 1335, 1340, 1345, 1349, 1354, 1359, 1363, 1368, 1373. Còn 205 bài Hard chưa có.
+
+### Đợt Hard tăng 5 (nhóm Hard, tính từ đầu danh sách, ID tăng dần; 2 agent chạy song song) — 02/12/2026
+
+- Đã xong (Hard): 1289, 1293, 1298, 1301, 1307, 1312, 1316, 1320, 1326, 1330, 1335, 1340, 1345, 1349, 1354, 1359, 1363
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Đợt bị dừng theo yêu cầu khi mới xong 17/20 bài; chưa làm 1368, 1373, 1377 (làm ở đợt sau). Không có bài Premium. Ví dụ/edge case tự dựng được kiểm chứng bằng brute force trong notebook — đối chiếu lại đề gốc. Đã tự kiểm tra lại 17 file bằng check_nb (≥45 cell, ≥18.000 ký tự, đủ mục 1–20, không lỗi/stderr). Chạy song song với đợt Hard tăng 4 (hai agent).
+- Số đếm sau đợt: DSA 2.789 (Easy 833 · Medium 1224 · Hard 732), SQL 13, Shell 2 → README 2.804 = số file; Excel 2.789 "Đã có notebook" ở sheet DSA (2.804 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1284, 1368, 1373, 1377, 1383, 1388, 1392, 1397, 1402, 1406, 1411, 1416, 1420, 1425, 1434, 1439, 1444, 1449, 1453, 1458. Còn 188 bài Hard chưa có.

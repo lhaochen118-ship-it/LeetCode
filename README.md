@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2787 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 715 · SQL: 13 · Shell: 2
+**Tổng: 2804 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 732 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 715 bài
+## DSA — Hard — 732 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2336,6 +2336,23 @@ Shell/                            bài Shell (Bash)
 | 1269 | [Number of Ways to Stay in the Same Place After Some Steps](https://leetcode.com/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/) | [1269_number_of_ways_to_stay_in_the_same_place_after_some_steps.ipynb](DSA/Hard/1269_number_of_ways_to_stay_in_the_same_place_after_some_steps.ipynb) |
 | 1274 | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | [1274_number_of_ships_in_a_rectangle.ipynb](DSA/Hard/1274_number_of_ships_in_a_rectangle.ipynb) |
 | 1278 | [Palindrome Partitioning III](https://leetcode.com/problems/palindrome-partitioning-iii/) | [1278_palindrome_partitioning_iii.ipynb](DSA/Hard/1278_palindrome_partitioning_iii.ipynb) |
+| 1289 | [Minimum Falling Path Sum II](https://leetcode.com/problems/minimum-falling-path-sum-ii/) | [1289_minimum_falling_path_sum_ii.ipynb](DSA/Hard/1289_minimum_falling_path_sum_ii.ipynb) |
+| 1293 | [Shortest Path in a Grid with Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/) | [1293_shortest_path_in_a_grid_with_obstacles_elimination.ipynb](DSA/Hard/1293_shortest_path_in_a_grid_with_obstacles_elimination.ipynb) |
+| 1298 | [Maximum Candies You Can Get from Boxes](https://leetcode.com/problems/maximum-candies-you-can-get-from-boxes/) | [1298_maximum_candies_you_can_get_from_boxes.ipynb](DSA/Hard/1298_maximum_candies_you_can_get_from_boxes.ipynb) |
+| 1301 | [Number of Paths with Max Score](https://leetcode.com/problems/number-of-paths-with-max-score/) | [1301_number_of_paths_with_max_score.ipynb](DSA/Hard/1301_number_of_paths_with_max_score.ipynb) |
+| 1307 | [Verbal Arithmetic Puzzle](https://leetcode.com/problems/verbal-arithmetic-puzzle/) | [1307_verbal_arithmetic_puzzle.ipynb](DSA/Hard/1307_verbal_arithmetic_puzzle.ipynb) |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/) | [1312_minimum_insertion_steps_to_make_a_string_palindrome.ipynb](DSA/Hard/1312_minimum_insertion_steps_to_make_a_string_palindrome.ipynb) |
+| 1316 | [Distinct Echo Substrings](https://leetcode.com/problems/distinct-echo-substrings/) | [1316_distinct_echo_substrings.ipynb](DSA/Hard/1316_distinct_echo_substrings.ipynb) |
+| 1320 | [Minimum Distance to Type a Word Using Two Fingers](https://leetcode.com/problems/minimum-distance-to-type-a-word-using-two-fingers/) | [1320_minimum_distance_to_type_a_word_using_two_fingers.ipynb](DSA/Hard/1320_minimum_distance_to_type_a_word_using_two_fingers.ipynb) |
+| 1326 | [Minimum Number of Taps to Open to Water a Garden](https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/) | [1326_minimum_number_of_taps_to_open_to_water_a_garden.ipynb](DSA/Hard/1326_minimum_number_of_taps_to_open_to_water_a_garden.ipynb) |
+| 1330 | [Reverse Subarray To Maximize Array Value](https://leetcode.com/problems/reverse-subarray-to-maximize-array-value/) | [1330_reverse_subarray_to_maximize_array_value.ipynb](DSA/Hard/1330_reverse_subarray_to_maximize_array_value.ipynb) |
+| 1335 | [Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | [1335_minimum_difficulty_of_a_job_schedule.ipynb](DSA/Hard/1335_minimum_difficulty_of_a_job_schedule.ipynb) |
+| 1340 | [Jump Game V](https://leetcode.com/problems/jump-game-v/) | [1340_jump_game_v.ipynb](DSA/Hard/1340_jump_game_v.ipynb) |
+| 1345 | [Jump Game IV](https://leetcode.com/problems/jump-game-iv/) | [1345_jump_game_iv.ipynb](DSA/Hard/1345_jump_game_iv.ipynb) |
+| 1349 | [Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) | [1349_maximum_students_taking_exam.ipynb](DSA/Hard/1349_maximum_students_taking_exam.ipynb) |
+| 1354 | [Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums/) | [1354_construct_target_array_with_multiple_sums.ipynb](DSA/Hard/1354_construct_target_array_with_multiple_sums.ipynb) |
+| 1359 | [Count All Valid Pickup and Delivery Options](https://leetcode.com/problems/count-all-valid-pickup-and-delivery-options/) | [1359_count_all_valid_pickup_and_delivery_options.ipynb](DSA/Hard/1359_count_all_valid_pickup_and_delivery_options.ipynb) |
+| 1363 | [Largest Multiple of Three](https://leetcode.com/problems/largest-multiple-of-three/) | [1363_largest_multiple_of_three.ipynb](DSA/Hard/1363_largest_multiple_of_three.ipynb) |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | [2251_number_of_flowers_in_full_bloom.ipynb](DSA/Hard/2251_number_of_flowers_in_full_bloom.ipynb) |
 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | [2254_design_video_sharing_platform.ipynb](DSA/Hard/2254_design_video_sharing_platform.ipynb) |
 | 2258 | [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) | [2258_escape_the_spreading_fire.ipynb](DSA/Hard/2258_escape_the_spreading_fire.ipynb) |
