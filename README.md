@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3024 notebook** — DSA/Easy: 833 · DSA/Medium: 1344 · DSA/Hard: 832 · SQL: 13 · Shell: 2
+**Tổng: 3034 notebook** — DSA/Easy: 833 · DSA/Medium: 1344 · DSA/Hard: 842 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2204,7 +2204,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 832 bài
+## DSA — Hard — 842 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2456,6 +2456,7 @@ Shell/                            bài Shell (Bash)
 | 1269 | [Number of Ways to Stay in the Same Place After Some Steps](https://leetcode.com/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/) | [1269_number_of_ways_to_stay_in_the_same_place_after_some_steps.ipynb](DSA/Hard/1269_number_of_ways_to_stay_in_the_same_place_after_some_steps.ipynb) |
 | 1274 | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | [1274_number_of_ships_in_a_rectangle.ipynb](DSA/Hard/1274_number_of_ships_in_a_rectangle.ipynb) |
 | 1278 | [Palindrome Partitioning III](https://leetcode.com/problems/palindrome-partitioning-iii/) | [1278_palindrome_partitioning_iii.ipynb](DSA/Hard/1278_palindrome_partitioning_iii.ipynb) |
+| 1284 | [Minimum Number of Flips to Convert Binary Matrix to Zero Matrix](https://leetcode.com/problems/minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/) | [1284_minimum_number_of_flips_to_convert_binary_matrix_to_zero_matrix.ipynb](DSA/Hard/1284_minimum_number_of_flips_to_convert_binary_matrix_to_zero_matrix.ipynb) |
 | 1289 | [Minimum Falling Path Sum II](https://leetcode.com/problems/minimum-falling-path-sum-ii/) | [1289_minimum_falling_path_sum_ii.ipynb](DSA/Hard/1289_minimum_falling_path_sum_ii.ipynb) |
 | 1293 | [Shortest Path in a Grid with Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/) | [1293_shortest_path_in_a_grid_with_obstacles_elimination.ipynb](DSA/Hard/1293_shortest_path_in_a_grid_with_obstacles_elimination.ipynb) |
 | 1298 | [Maximum Candies You Can Get from Boxes](https://leetcode.com/problems/maximum-candies-you-can-get-from-boxes/) | [1298_maximum_candies_you_can_get_from_boxes.ipynb](DSA/Hard/1298_maximum_candies_you_can_get_from_boxes.ipynb) |
@@ -2473,6 +2474,15 @@ Shell/                            bài Shell (Bash)
 | 1354 | [Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums/) | [1354_construct_target_array_with_multiple_sums.ipynb](DSA/Hard/1354_construct_target_array_with_multiple_sums.ipynb) |
 | 1359 | [Count All Valid Pickup and Delivery Options](https://leetcode.com/problems/count-all-valid-pickup-and-delivery-options/) | [1359_count_all_valid_pickup_and_delivery_options.ipynb](DSA/Hard/1359_count_all_valid_pickup_and_delivery_options.ipynb) |
 | 1363 | [Largest Multiple of Three](https://leetcode.com/problems/largest-multiple-of-three/) | [1363_largest_multiple_of_three.ipynb](DSA/Hard/1363_largest_multiple_of_three.ipynb) |
+| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | [1368_minimum_cost_to_make_at_least_one_valid_path_in_a_grid.ipynb](DSA/Hard/1368_minimum_cost_to_make_at_least_one_valid_path_in_a_grid.ipynb) |
+| 1373 | [Maximum Sum BST in Binary Tree](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/) | [1373_maximum_sum_bst_in_binary_tree.ipynb](DSA/Hard/1373_maximum_sum_bst_in_binary_tree.ipynb) |
+| 1377 | [Frog Position After T Seconds](https://leetcode.com/problems/frog-position-after-t-seconds/) | [1377_frog_position_after_t_seconds.ipynb](DSA/Hard/1377_frog_position_after_t_seconds.ipynb) |
+| 1383 | [Maximum Performance of a Team](https://leetcode.com/problems/maximum-performance-of-a-team/) | [1383_maximum_performance_of_a_team.ipynb](DSA/Hard/1383_maximum_performance_of_a_team.ipynb) |
+| 1388 | [Pizza With 3n Slices](https://leetcode.com/problems/pizza-with-3n-slices/) | [1388_pizza_with_3n_slices.ipynb](DSA/Hard/1388_pizza_with_3n_slices.ipynb) |
+| 1392 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | [1392_longest_happy_prefix.ipynb](DSA/Hard/1392_longest_happy_prefix.ipynb) |
+| 1397 | [Find All Good Strings](https://leetcode.com/problems/find-all-good-strings/) | [1397_find_all_good_strings.ipynb](DSA/Hard/1397_find_all_good_strings.ipynb) |
+| 1402 | [Reducing Dishes](https://leetcode.com/problems/reducing-dishes/) | [1402_reducing_dishes.ipynb](DSA/Hard/1402_reducing_dishes.ipynb) |
+| 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | [1406_stone_game_iii.ipynb](DSA/Hard/1406_stone_game_iii.ipynb) |
 | 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | [1782_count_pairs_of_nodes.ipynb](DSA/Hard/1782_count_pairs_of_nodes.ipynb) |
 | 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | [1787_make_the_xor_of_all_segments_equal_to_zero.ipynb](DSA/Hard/1787_make_the_xor_of_all_segments_equal_to_zero.ipynb) |
 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | [1788_maximize_the_beauty_of_the_garden.ipynb](DSA/Hard/1788_maximize_the_beauty_of_the_garden.ipynb) |
