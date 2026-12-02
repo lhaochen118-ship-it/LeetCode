@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2944 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 812 · SQL: 13 · Shell: 2
+**Tổng: 2964 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 832 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2144,7 +2144,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 812 bài
+## DSA — Hard — 832 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2433,6 +2433,26 @@ Shell/                            bài Shell (Bash)
 | 1862 | [Sum of Floored Pairs](https://leetcode.com/problems/sum-of-floored-pairs/) | [1862_sum_of_floored_pairs.ipynb](DSA/Hard/1862_sum_of_floored_pairs.ipynb) |
 | 1866 | [Number of Ways to Rearrange Sticks With K Sticks Visible](https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | [1866_number_of_ways_to_rearrange_sticks_with_k_sticks_visible.ipynb](DSA/Hard/1866_number_of_ways_to_rearrange_sticks_with_k_sticks_visible.ipynb) |
 | 1872 | [Stone Game VIII](https://leetcode.com/problems/stone-game-viii/) | [1872_stone_game_viii.ipynb](DSA/Hard/1872_stone_game_viii.ipynb) |
+| 1879 | [Minimum XOR Sum of Two Arrays](https://leetcode.com/problems/minimum-xor-sum-of-two-arrays/) | [1879_minimum_xor_sum_of_two_arrays.ipynb](DSA/Hard/1879_minimum_xor_sum_of_two_arrays.ipynb) |
+| 1883 | [Minimum Skips to Arrive at Meeting On Time](https://leetcode.com/problems/minimum-skips-to-arrive-at-meeting-on-time/) | [1883_minimum_skips_to_arrive_at_meeting_on_time.ipynb](DSA/Hard/1883_minimum_skips_to_arrive_at_meeting_on_time.ipynb) |
+| 1889 | [Minimum Space Wasted From Packaging](https://leetcode.com/problems/minimum-space-wasted-from-packaging/) | [1889_minimum_space_wasted_from_packaging.ipynb](DSA/Hard/1889_minimum_space_wasted_from_packaging.ipynb) |
+| 1896 | [Minimum Cost to Change the Final Value of Expression](https://leetcode.com/problems/minimum-cost-to-change-the-final-value-of-expression/) | [1896_minimum_cost_to_change_the_final_value_of_expression.ipynb](DSA/Hard/1896_minimum_cost_to_change_the_final_value_of_expression.ipynb) |
+| 1900 | [The Earliest and Latest Rounds Where Players Compete](https://leetcode.com/problems/the-earliest-and-latest-rounds-where-players-compete/) | [1900_the_earliest_and_latest_rounds_where_players_compete.ipynb](DSA/Hard/1900_the_earliest_and_latest_rounds_where_players_compete.ipynb) |
+| 1912 | [Design Movie Rental System](https://leetcode.com/problems/design-movie-rental-system/) | [1912_design_movie_rental_system.ipynb](DSA/Hard/1912_design_movie_rental_system.ipynb) |
+| 1916 | [Count Ways to Build Rooms in an Ant Colony](https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony/) | [1916_count_ways_to_build_rooms_in_an_ant_colony.ipynb](DSA/Hard/1916_count_ways_to_build_rooms_in_an_ant_colony.ipynb) |
+| 1923 | [Longest Common Subpath](https://leetcode.com/problems/longest-common-subpath/) | [1923_longest_common_subpath.ipynb](DSA/Hard/1923_longest_common_subpath.ipynb) |
+| 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | [1924_erect_the_fence_ii.ipynb](DSA/Hard/1924_erect_the_fence_ii.ipynb) |
+| 1928 | [Minimum Cost to Reach Destination in Time](https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time/) | [1928_minimum_cost_to_reach_destination_in_time.ipynb](DSA/Hard/1928_minimum_cost_to_reach_destination_in_time.ipynb) |
+| 1931 | [Painting a Grid With Three Different Colors](https://leetcode.com/problems/painting-a-grid-with-three-different-colors/) | [1931_painting_a_grid_with_three_different_colors.ipynb](DSA/Hard/1931_painting_a_grid_with_three_different_colors.ipynb) |
+| 1932 | [Merge BSTs to Create Single BST](https://leetcode.com/problems/merge-bsts-to-create-single-bst/) | [1932_merge_bsts_to_create_single_bst.ipynb](DSA/Hard/1932_merge_bsts_to_create_single_bst.ipynb) |
+| 1938 | [Maximum Genetic Difference Query](https://leetcode.com/problems/maximum-genetic-difference-query/) | [1938_maximum_genetic_difference_query.ipynb](DSA/Hard/1938_maximum_genetic_difference_query.ipynb) |
+| 1944 | [Number of Visible People in a Queue](https://leetcode.com/problems/number-of-visible-people-in-a-queue/) | [1944_number_of_visible_people_in_a_queue.ipynb](DSA/Hard/1944_number_of_visible_people_in_a_queue.ipynb) |
+| 1948 | [Delete Duplicate Folders in System](https://leetcode.com/problems/delete-duplicate-folders-in-system/) | [1948_delete_duplicate_folders_in_system.ipynb](DSA/Hard/1948_delete_duplicate_folders_in_system.ipynb) |
+| 1955 | [Count Number of Special Subsequences](https://leetcode.com/problems/count-number-of-special-subsequences/) | [1955_count_number_of_special_subsequences.ipynb](DSA/Hard/1955_count_number_of_special_subsequences.ipynb) |
+| 1956 | [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) | [1956_minimum_time_for_k_virus_variants_to_spread.ipynb](DSA/Hard/1956_minimum_time_for_k_virus_variants_to_spread.ipynb) |
+| 1960 | [Maximum Product of the Length of Two Palindromic Substrings](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-substrings/) | [1960_maximum_product_of_the_length_of_two_palindromic_substrings.ipynb](DSA/Hard/1960_maximum_product_of_the_length_of_two_palindromic_substrings.ipynb) |
+| 1964 | [Find the Longest Valid Obstacle Course at Each Position](https://leetcode.com/problems/find-the-longest-valid-obstacle-course-at-each-position/) | [1964_find_the_longest_valid_obstacle_course_at_each_position.ipynb](DSA/Hard/1964_find_the_longest_valid_obstacle_course_at_each_position.ipynb) |
+| 1970 | [Last Day Where You Can Still Cross](https://leetcode.com/problems/last-day-where-you-can-still-cross/) | [1970_last_day_where_you_can_still_cross.ipynb](DSA/Hard/1970_last_day_where_you_can_still_cross.ipynb) |
 | 1977 | [Number of Ways to Separate Numbers](https://leetcode.com/problems/number-of-ways-to-separate-numbers/) | [1977_number_of_ways_to_separate_numbers.ipynb](DSA/Hard/1977_number_of_ways_to_separate_numbers.ipynb) |
 | 1982 | [Find Array Given Subset Sums](https://leetcode.com/problems/find-array-given-subset-sums/) | [1982_find_array_given_subset_sums.ipynb](DSA/Hard/1982_find_array_given_subset_sums.ipynb) |
 | 1987 | [Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/) | [1987_number_of_unique_good_subsequences.ipynb](DSA/Hard/1987_number_of_unique_good_subsequences.ipynb) |
