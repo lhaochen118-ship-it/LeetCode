@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2904 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 772 · SQL: 13 · Shell: 2
+**Tổng: 2924 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 792 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2144,7 +2144,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 772 bài
+## DSA — Hard — 792 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2413,6 +2413,26 @@ Shell/                            bài Shell (Bash)
 | 1354 | [Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums/) | [1354_construct_target_array_with_multiple_sums.ipynb](DSA/Hard/1354_construct_target_array_with_multiple_sums.ipynb) |
 | 1359 | [Count All Valid Pickup and Delivery Options](https://leetcode.com/problems/count-all-valid-pickup-and-delivery-options/) | [1359_count_all_valid_pickup_and_delivery_options.ipynb](DSA/Hard/1359_count_all_valid_pickup_and_delivery_options.ipynb) |
 | 1363 | [Largest Multiple of Three](https://leetcode.com/problems/largest-multiple-of-three/) | [1363_largest_multiple_of_three.ipynb](DSA/Hard/1363_largest_multiple_of_three.ipynb) |
+| 1977 | [Number of Ways to Separate Numbers](https://leetcode.com/problems/number-of-ways-to-separate-numbers/) | [1977_number_of_ways_to_separate_numbers.ipynb](DSA/Hard/1977_number_of_ways_to_separate_numbers.ipynb) |
+| 1982 | [Find Array Given Subset Sums](https://leetcode.com/problems/find-array-given-subset-sums/) | [1982_find_array_given_subset_sums.ipynb](DSA/Hard/1982_find_array_given_subset_sums.ipynb) |
+| 1987 | [Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/) | [1987_number_of_unique_good_subsequences.ipynb](DSA/Hard/1987_number_of_unique_good_subsequences.ipynb) |
+| 1994 | [The Number of Good Subsets](https://leetcode.com/problems/the-number-of-good-subsets/) | [1994_the_number_of_good_subsets.ipynb](DSA/Hard/1994_the_number_of_good_subsets.ipynb) |
+| 1998 | [GCD Sort of an Array](https://leetcode.com/problems/gcd-sort-of-an-array/) | [1998_gcd_sort_of_an_array.ipynb](DSA/Hard/1998_gcd_sort_of_an_array.ipynb) |
+| 2003 | [Smallest Missing Genetic Value in Each Subtree](https://leetcode.com/problems/smallest-missing-genetic-value-in-each-subtree/) | [2003_smallest_missing_genetic_value_in_each_subtree.ipynb](DSA/Hard/2003_smallest_missing_genetic_value_in_each_subtree.ipynb) |
+| 2005 | [Subtree Removal Game with Fibonacci Tree](https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree/) | [2005_subtree_removal_game_with_fibonacci_tree.ipynb](DSA/Hard/2005_subtree_removal_game_with_fibonacci_tree.ipynb) |
+| 2009 | [Minimum Number of Operations to Make Array Continuous](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous/) | [2009_minimum_number_of_operations_to_make_array_continuous.ipynb](DSA/Hard/2009_minimum_number_of_operations_to_make_array_continuous.ipynb) |
+| 2014 | [Longest Subsequence Repeated k Times](https://leetcode.com/problems/longest-subsequence-repeated-k-times/) | [2014_longest_subsequence_repeated_k_times.ipynb](DSA/Hard/2014_longest_subsequence_repeated_k_times.ipynb) |
+| 2019 | [The Score of Students Solving Math Expression](https://leetcode.com/problems/the-score-of-students-solving-math-expression/) | [2019_the_score_of_students_solving_math_expression.ipynb](DSA/Hard/2019_the_score_of_students_solving_math_expression.ipynb) |
+| 2025 | [Maximum Number of Ways to Partition an Array](https://leetcode.com/problems/maximum-number-of-ways-to-partition-an-array/) | [2025_maximum_number_of_ways_to_partition_an_array.ipynb](DSA/Hard/2025_maximum_number_of_ways_to_partition_an_array.ipynb) |
+| 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](https://leetcode.com/problems/smallest-k-length-subsequence-with-occurrences-of-a-letter/) | [2030_smallest_k_length_subsequence_with_occurrences_of_a_letter.ipynb](DSA/Hard/2030_smallest_k_length_subsequence_with_occurrences_of_a_letter.ipynb) |
+| 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | [2035_partition_array_into_two_arrays_to_minimize_sum_difference.ipynb](DSA/Hard/2035_partition_array_into_two_arrays_to_minimize_sum_difference.ipynb) |
+| 2040 | [Kth Smallest Product of Two Sorted Arrays](https://leetcode.com/problems/kth-smallest-product-of-two-sorted-arrays/) | [2040_kth_smallest_product_of_two_sorted_arrays.ipynb](DSA/Hard/2040_kth_smallest_product_of_two_sorted_arrays.ipynb) |
+| 2045 | [Second Minimum Time to Reach Destination](https://leetcode.com/problems/second-minimum-time-to-reach-destination/) | [2045_second_minimum_time_to_reach_destination.ipynb](DSA/Hard/2045_second_minimum_time_to_reach_destination.ipynb) |
+| 2050 | [Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii/) | [2050_parallel_courses_iii.ipynb](DSA/Hard/2050_parallel_courses_iii.ipynb) |
+| 2056 | [Number of Valid Move Combinations On Chessboard](https://leetcode.com/problems/number-of-valid-move-combinations-on-chessboard/) | [2056_number_of_valid_move_combinations_on_chessboard.ipynb](DSA/Hard/2056_number_of_valid_move_combinations_on_chessboard.ipynb) |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [2060_check_if_an_original_string_exists_given_two_encoded_strings.ipynb](DSA/Hard/2060_check_if_an_original_string_exists_given_two_encoded_strings.ipynb) |
+| 2065 | [Maximum Path Quality of a Graph](https://leetcode.com/problems/maximum-path-quality-of-a-graph/) | [2065_maximum_path_quality_of_a_graph.ipynb](DSA/Hard/2065_maximum_path_quality_of_a_graph.ipynb) |
+| 2071 | [Maximum Number of Tasks You Can Assign](https://leetcode.com/problems/maximum-number-of-tasks-you-can-assign/) | [2071_maximum_number_of_tasks_you_can_assign.ipynb](DSA/Hard/2071_maximum_number_of_tasks_you_can_assign.ipynb) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | [2076_process_restricted_friend_requests.ipynb](DSA/Hard/2076_process_restricted_friend_requests.ipynb) |
 | 2081 | [Sum of k-Mirror Numbers](https://leetcode.com/problems/sum-of-k-mirror-numbers/) | [2081_sum_of_k_mirror_numbers.ipynb](DSA/Hard/2081_sum_of_k_mirror_numbers.ipynb) |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [2088_count_fertile_pyramids_in_a_land.ipynb](DSA/Hard/2088_count_fertile_pyramids_in_a_land.ipynb) |
