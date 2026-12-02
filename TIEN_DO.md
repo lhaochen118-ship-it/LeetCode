@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 02/12/2026, sau Đợt 86
+- Cập nhật: 02/12/2026, sau Đợt 85
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1264/1958 — ID Medium tiếp theo (từ đầu): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, …
+- Medium: 1284/1958 — ID Medium tiếp theo (từ đầu): 2497, 2498, 2501, 2502, 2505, 2507, 2510, 2512, 2513, 2516, …
 - Hard: 772/920 — ID Hard tiếp theo (từ đầu): 1284, 1368, 1373, 1377, 1383, 1388, 1392, 1397, 1402, 1406, … · (từ cuối đếm lên): 2071, 2065, 2060, 2056, 2050, 2045, 2040, 2035, 2030, 2025, …
-- Tổng DSA: 2869/3711 (77,3%) — số bài DSA còn lại: 842 (Medium 694, Hard 148)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2884 notebook
+- Tổng DSA: 2889/3711 (77,8%) — số bài DSA còn lại: 822 (Medium 674, Hard 148)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2904 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1156,3 +1156,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2464 (`validSubarraySplit(self, nums)`), 2473 (`minCost(self, n, roads, appleCost, k)`), 2489 (`fixedRatio(self, s, num1, num2)`), 2495 (`evenProduct(self, nums)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2464: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ lấy từ doocs (đã kiểm bằng brute force). Đối chiếu đề gốc nếu có Premium.; 2473: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ lấy từ doocs (đã kiểm bằng Floyd–Warshall). Đối chiếu đề gốc nếu có Premium.; 2489: Premium: đề viết theo hiểu biết/nguồn doocs. Ví dụ 1 trong doocs ghi chuỗi con s[1..4] có vẻ nhầm (đúng là s[1..3]); đáp án 4 vẫn đúng (đã kiểm bằng brute Fraction). Đối chiếu đề gốc nếu có Premium.; 2495: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ lấy từ doocs (đã kiểm bằng brute nhân thật). Đối chiếu đề gốc nếu có Premium..
 - Số đếm sau đợt: DSA 2.869 (Easy 833 · Medium 1264 · Hard 772), SQL 13, Shell 2 → README 2.884 = số file; Excel 2.869 "Đã có notebook" ở sheet DSA (2.884 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, 2436, 2438, 2439, 2442, 2443, 2445, 2447, 2450, 2452, 2453. Còn 694 bài Medium, 148 bài Hard chưa có.
+
+### Đợt 85 (Medium, 3 agent song song) — 02/12/2026
+
+- Đã xong (Medium): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, 2436, 2438, 2439, 2442, 2443, 2445, 2447, 2450, 2452, 2453
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2422 (`minimumOperations(self, nums: List[int]) -> int`), 2431 (`maxTastiness(self, price: List[int], tastiness: List[int], maxAmount: int, maxCoupons: int) -> int`), 2436 (`minimumSplits(self, nums: List[int]) -> int`), 2445 (`numberOfNodes(self, n: int, queries: List[int]) -> int`), 2450 (`countDistinctStrings(self, s: str, k: int) -> int`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2422: Premium: đề viết lại theo doocs/hiểu biết, ví dụ lấy từ doocs (đã kiểm bằng BFS); ràng buộc 1<=n<=1e5, 1<=nums[i]<=1e6 theo doocs/trí nhớ - đối chiếu đề gốc; 2429: dùng int.bit_count() (Python>=3.10); 2431: Premium: đề viết theo doocs/hiểu biết; ví dụ từ doocs đã kiểm bằng brute; ràng buộc theo doocs (n<=100, giá/ngon/maxAmount<=1000, maxCoupons<=5) - đối chiếu đề gốc; 2433: pairwise cần Python>=3.10 (chỉ dùng trong demo); 2436: Premium: đề viết lại theo doocs/hiểu biết; ví dụ từ doocs đã kiểm bằng DP; ràng buộc 1<=n<=2000, 2<=nums[i]<=1e9 theo doocs - đối chiếu đề gốc; 2438: ràng buộc 'starti<=endi' trong đề doocs là lỗi gõ, hiểu là l<=r; 2442: doocs gắn nhãn Medium (rating thấp); lưu thư mục Medium; 2443: doocs gắn Medium; lưu thư mục Medium; 2445: Premium: đề viết theo doocs (không có hình cây); ví dụ doocs đã kiểm bằng brute - đối chiếu đề gốc; 2447: doocs gắn nhãn Medium; lưu thư mục Medium; 2450: Premium: đề viết theo doocs; ví dụ doocs đã kiểm bằng BFS; ràng buộc theo doocs - đối chiếu đề gốc; 2452: bit_count cần Python>=3.10 (cách bit-song-song); doocs gắn Medium.
+- Số đếm sau đợt: DSA 2.889 (Easy 833 · Medium 1284 · Hard 772), SQL 13, Shell 2 → README 2.904 = số file; Excel 2.889 "Đã có notebook" ở sheet DSA (2.904 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2497, 2498, 2501, 2502, 2505, 2507, 2510, 2512, 2513, 2516, 2517, 2521, 2522, 2523, 2526, 2527, 2530, 2531, 2533, 2536. Còn 674 bài Medium, 148 bài Hard chưa có.

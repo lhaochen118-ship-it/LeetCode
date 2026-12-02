@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2884 notebook** — DSA/Easy: 833 · DSA/Medium: 1264 · DSA/Hard: 772 · SQL: 13 · Shell: 2
+**Tổng: 2904 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 772 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1264 bài
+## DSA — Medium — 1284 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2044,6 +2044,26 @@ Shell/                            bài Shell (Bash)
 | 2414 | [Length of the Longest Alphabetical Continuous Substring](https://leetcode.com/problems/length-of-the-longest-alphabetical-continuous-substring/) | [2414_length_of_the_longest_alphabetical_continuous_substring.ipynb](DSA/Medium/2414_length_of_the_longest_alphabetical_continuous_substring.ipynb) |
 | 2415 | [Reverse Odd Levels of Binary Tree](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/) | [2415_reverse_odd_levels_of_binary_tree.ipynb](DSA/Medium/2415_reverse_odd_levels_of_binary_tree.ipynb) |
 | 2417 | [Closest Fair Integer](https://leetcode.com/problems/closest-fair-integer/) | [2417_closest_fair_integer.ipynb](DSA/Medium/2417_closest_fair_integer.ipynb) |
+| 2419 | [Longest Subarray With Maximum Bitwise AND](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/) | [2419_longest_subarray_with_maximum_bitwise_and.ipynb](DSA/Medium/2419_longest_subarray_with_maximum_bitwise_and.ipynb) |
+| 2420 | [Find All Good Indices](https://leetcode.com/problems/find-all-good-indices/) | [2420_find_all_good_indices.ipynb](DSA/Medium/2420_find_all_good_indices.ipynb) |
+| 2422 | [Merge Operations to Turn Array Into a Palindrome](https://leetcode.com/problems/merge-operations-to-turn-array-into-a-palindrome/) | [2422_merge_operations_to_turn_array_into_a_palindrome.ipynb](DSA/Medium/2422_merge_operations_to_turn_array_into_a_palindrome.ipynb) |
+| 2424 | [Longest Uploaded Prefix](https://leetcode.com/problems/longest-uploaded-prefix/) | [2424_longest_uploaded_prefix.ipynb](DSA/Medium/2424_longest_uploaded_prefix.ipynb) |
+| 2425 | [Bitwise XOR of All Pairings](https://leetcode.com/problems/bitwise-xor-of-all-pairings/) | [2425_bitwise_xor_of_all_pairings.ipynb](DSA/Medium/2425_bitwise_xor_of_all_pairings.ipynb) |
+| 2428 | [Maximum Sum of an Hourglass](https://leetcode.com/problems/maximum-sum-of-an-hourglass/) | [2428_maximum_sum_of_an_hourglass.ipynb](DSA/Medium/2428_maximum_sum_of_an_hourglass.ipynb) |
+| 2429 | [Minimize XOR](https://leetcode.com/problems/minimize-xor/) | [2429_minimize_xor.ipynb](DSA/Medium/2429_minimize_xor.ipynb) |
+| 2431 | [Maximize Total Tastiness of Purchased Fruits](https://leetcode.com/problems/maximize-total-tastiness-of-purchased-fruits/) | [2431_maximize_total_tastiness_of_purchased_fruits.ipynb](DSA/Medium/2431_maximize_total_tastiness_of_purchased_fruits.ipynb) |
+| 2433 | [Find The Original Array of Prefix Xor](https://leetcode.com/problems/find-the-original-array-of-prefix-xor/) | [2433_find_the_original_array_of_prefix_xor.ipynb](DSA/Medium/2433_find_the_original_array_of_prefix_xor.ipynb) |
+| 2434 | [Using a Robot to Print the Lexicographically Smallest String](https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string/) | [2434_using_a_robot_to_print_the_lexicographically_smallest_string.ipynb](DSA/Medium/2434_using_a_robot_to_print_the_lexicographically_smallest_string.ipynb) |
+| 2436 | [Minimum Split Into Subarrays With GCD Greater Than One](https://leetcode.com/problems/minimum-split-into-subarrays-with-gcd-greater-than-one/) | [2436_minimum_split_into_subarrays_with_gcd_greater_than_one.ipynb](DSA/Medium/2436_minimum_split_into_subarrays_with_gcd_greater_than_one.ipynb) |
+| 2438 | [Range Product Queries of Powers](https://leetcode.com/problems/range-product-queries-of-powers/) | [2438_range_product_queries_of_powers.ipynb](DSA/Medium/2438_range_product_queries_of_powers.ipynb) |
+| 2439 | [Minimize Maximum of Array](https://leetcode.com/problems/minimize-maximum-of-array/) | [2439_minimize_maximum_of_array.ipynb](DSA/Medium/2439_minimize_maximum_of_array.ipynb) |
+| 2442 | [Count Number of Distinct Integers After Reverse Operations](https://leetcode.com/problems/count-number-of-distinct-integers-after-reverse-operations/) | [2442_count_number_of_distinct_integers_after_reverse_operations.ipynb](DSA/Medium/2442_count_number_of_distinct_integers_after_reverse_operations.ipynb) |
+| 2443 | [Sum of Number and Its Reverse](https://leetcode.com/problems/sum-of-number-and-its-reverse/) | [2443_sum_of_number_and_its_reverse.ipynb](DSA/Medium/2443_sum_of_number_and_its_reverse.ipynb) |
+| 2445 | [Number of Nodes With Value One](https://leetcode.com/problems/number-of-nodes-with-value-one/) | [2445_number_of_nodes_with_value_one.ipynb](DSA/Medium/2445_number_of_nodes_with_value_one.ipynb) |
+| 2447 | [Number of Subarrays With GCD Equal to K](https://leetcode.com/problems/number-of-subarrays-with-gcd-equal-to-k/) | [2447_number_of_subarrays_with_gcd_equal_to_k.ipynb](DSA/Medium/2447_number_of_subarrays_with_gcd_equal_to_k.ipynb) |
+| 2450 | [Number of Distinct Binary Strings After Applying Operations](https://leetcode.com/problems/number-of-distinct-binary-strings-after-applying-operations/) | [2450_number_of_distinct_binary_strings_after_applying_operations.ipynb](DSA/Medium/2450_number_of_distinct_binary_strings_after_applying_operations.ipynb) |
+| 2452 | [Words Within Two Edits of Dictionary](https://leetcode.com/problems/words-within-two-edits-of-dictionary/) | [2452_words_within_two_edits_of_dictionary.ipynb](DSA/Medium/2452_words_within_two_edits_of_dictionary.ipynb) |
+| 2453 | [Destroy Sequential Targets](https://leetcode.com/problems/destroy-sequential-targets/) | [2453_destroy_sequential_targets.ipynb](DSA/Medium/2453_destroy_sequential_targets.ipynb) |
 | 2456 | [Most Popular Video Creator](https://leetcode.com/problems/most-popular-video-creator/) | [2456_most_popular_video_creator.ipynb](DSA/Medium/2456_most_popular_video_creator.ipynb) |
 | 2457 | [Minimum Addition to Make Integer Beautiful](https://leetcode.com/problems/minimum-addition-to-make-integer-beautiful/) | [2457_minimum_addition_to_make_integer_beautiful.ipynb](DSA/Medium/2457_minimum_addition_to_make_integer_beautiful.ipynb) |
 | 2461 | [Maximum Sum of Distinct Subarrays With Length K](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/) | [2461_maximum_sum_of_distinct_subarrays_with_length_k.ipynb](DSA/Medium/2461_maximum_sum_of_distinct_subarrays_with_length_k.ipynb) |
