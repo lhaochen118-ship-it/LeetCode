@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2768 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 696 · SQL: 13 · Shell: 2
+**Tổng: 2787 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 715 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 696 bài
+## DSA — Hard — 715 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2317,6 +2317,25 @@ Shell/                            bài Shell (Bash)
 | 1183 | [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | [1183_maximum_number_of_ones.ipynb](DSA/Hard/1183_maximum_number_of_ones.ipynb) |
 | 1187 | [Make Array Strictly Increasing](https://leetcode.com/problems/make-array-strictly-increasing/) | [1187_make_array_strictly_increasing.ipynb](DSA/Hard/1187_make_array_strictly_increasing.ipynb) |
 | 1192 | [Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | [1192_critical_connections_in_a_network.ipynb](DSA/Hard/1192_critical_connections_in_a_network.ipynb) |
+| 1199 | [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) | [1199_minimum_time_to_build_blocks.ipynb](DSA/Hard/1199_minimum_time_to_build_blocks.ipynb) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [1203_sort_items_by_groups_respecting_dependencies.ipynb](DSA/Hard/1203_sort_items_by_groups_respecting_dependencies.ipynb) |
+| 1206 | [Design Skiplist](https://leetcode.com/problems/design-skiplist/) | [1206_design_skiplist.ipynb](DSA/Hard/1206_design_skiplist.ipynb) |
+| 1210 | [Minimum Moves to Reach Target with Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/) | [1210_minimum_moves_to_reach_target_with_rotations.ipynb](DSA/Hard/1210_minimum_moves_to_reach_target_with_rotations.ipynb) |
+| 1216 | [Valid Palindrome III](https://leetcode.com/problems/valid-palindrome-iii/) | [1216_valid_palindrome_iii.ipynb](DSA/Hard/1216_valid_palindrome_iii.ipynb) |
+| 1220 | [Count Vowels Permutation](https://leetcode.com/problems/count-vowels-permutation/) | [1220_count_vowels_permutation.ipynb](DSA/Hard/1220_count_vowels_permutation.ipynb) |
+| 1223 | [Dice Roll Simulation](https://leetcode.com/problems/dice-roll-simulation/) | [1223_dice_roll_simulation.ipynb](DSA/Hard/1223_dice_roll_simulation.ipynb) |
+| 1224 | [Maximum Equal Frequency](https://leetcode.com/problems/maximum-equal-frequency/) | [1224_maximum_equal_frequency.ipynb](DSA/Hard/1224_maximum_equal_frequency.ipynb) |
+| 1231 | [Divide Chocolate](https://leetcode.com/problems/divide-chocolate/) | [1231_divide_chocolate.ipynb](DSA/Hard/1231_divide_chocolate.ipynb) |
+| 1235 | [Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/) | [1235_maximum_profit_in_job_scheduling.ipynb](DSA/Hard/1235_maximum_profit_in_job_scheduling.ipynb) |
+| 1240 | [Tiling a Rectangle with the Fewest Squares](https://leetcode.com/problems/tiling-a-rectangle-with-the-fewest-squares/) | [1240_tiling_a_rectangle_with_the_fewest_squares.ipynb](DSA/Hard/1240_tiling_a_rectangle_with_the_fewest_squares.ipynb) |
+| 1246 | [Palindrome Removal](https://leetcode.com/problems/palindrome-removal/) | [1246_palindrome_removal.ipynb](DSA/Hard/1246_palindrome_removal.ipynb) |
+| 1250 | [Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/) | [1250_check_if_it_is_a_good_array.ipynb](DSA/Hard/1250_check_if_it_is_a_good_array.ipynb) |
+| 1255 | [Maximum Score Words Formed by Letters](https://leetcode.com/problems/maximum-score-words-formed-by-letters/) | [1255_maximum_score_words_formed_by_letters.ipynb](DSA/Hard/1255_maximum_score_words_formed_by_letters.ipynb) |
+| 1259 | [Handshakes That Don't Cross](https://leetcode.com/problems/handshakes-that-dont-cross/) | [1259_handshakes_that_don_t_cross.ipynb](DSA/Hard/1259_handshakes_that_don_t_cross.ipynb) |
+| 1263 | [Minimum Moves to Move a Box to Their Target Location](https://leetcode.com/problems/minimum-moves-to-move-a-box-to-their-target-location/) | [1263_minimum_moves_to_move_a_box_to_their_target_location.ipynb](DSA/Hard/1263_minimum_moves_to_move_a_box_to_their_target_location.ipynb) |
+| 1269 | [Number of Ways to Stay in the Same Place After Some Steps](https://leetcode.com/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/) | [1269_number_of_ways_to_stay_in_the_same_place_after_some_steps.ipynb](DSA/Hard/1269_number_of_ways_to_stay_in_the_same_place_after_some_steps.ipynb) |
+| 1274 | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | [1274_number_of_ships_in_a_rectangle.ipynb](DSA/Hard/1274_number_of_ships_in_a_rectangle.ipynb) |
+| 1278 | [Palindrome Partitioning III](https://leetcode.com/problems/palindrome-partitioning-iii/) | [1278_palindrome_partitioning_iii.ipynb](DSA/Hard/1278_palindrome_partitioning_iii.ipynb) |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | [2251_number_of_flowers_in_full_bloom.ipynb](DSA/Hard/2251_number_of_flowers_in_full_bloom.ipynb) |
 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | [2254_design_video_sharing_platform.ipynb](DSA/Hard/2254_design_video_sharing_platform.ipynb) |
 | 2258 | [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) | [2258_escape_the_spreading_fire.ipynb](DSA/Hard/2258_escape_the_spreading_fire.ipynb) |
