@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2748 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 676 · SQL: 13 · Shell: 2
+**Tổng: 2768 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 696 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 676 bài
+## DSA — Hard — 696 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2296,7 +2296,27 @@ Shell/                            bài Shell (Bash)
 | 1032 | [Stream of Characters](https://leetcode.com/problems/stream-of-characters/) | [1032_stream_of_characters.ipynb](DSA/Hard/1032_stream_of_characters.ipynb) |
 | 1036 | [Escape a Large Maze](https://leetcode.com/problems/escape-a-large-maze/) | [1036_escape_a_large_maze.ipynb](DSA/Hard/1036_escape_a_large_maze.ipynb) |
 | 1044 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | [1044_longest_duplicate_substring.ipynb](DSA/Hard/1044_longest_duplicate_substring.ipynb) |
+| 1063 | [Number of Valid Subarrays](https://leetcode.com/problems/number-of-valid-subarrays/) | [1063_number_of_valid_subarrays.ipynb](DSA/Hard/1063_number_of_valid_subarrays.ipynb) |
+| 1067 | [Digit Count in Range](https://leetcode.com/problems/digit-count-in-range/) | [1067_digit_count_in_range.ipynb](DSA/Hard/1067_digit_count_in_range.ipynb) |
+| 1074 | [Number of Submatrices That Sum to Target](https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/) | [1074_number_of_submatrices_that_sum_to_target.ipynb](DSA/Hard/1074_number_of_submatrices_that_sum_to_target.ipynb) |
+| 1088 | [Confusing Number II](https://leetcode.com/problems/confusing-number-ii/) | [1088_confusing_number_ii.ipynb](DSA/Hard/1088_confusing_number_ii.ipynb) |
+| 1092 | [Shortest Common Supersequence](https://leetcode.com/problems/shortest-common-supersequence/) | [1092_shortest_common_supersequence.ipynb](DSA/Hard/1092_shortest_common_supersequence.ipynb) |
+| 1095 | [Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/) | [1095_find_in_mountain_array.ipynb](DSA/Hard/1095_find_in_mountain_array.ipynb) |
+| 1096 | [Brace Expansion II](https://leetcode.com/problems/brace-expansion-ii/) | [1096_brace_expansion_ii.ipynb](DSA/Hard/1096_brace_expansion_ii.ipynb) |
+| 1106 | [Parsing A Boolean Expression](https://leetcode.com/problems/parsing-a-boolean-expression/) | [1106_parsing_a_boolean_expression.ipynb](DSA/Hard/1106_parsing_a_boolean_expression.ipynb) |
+| 1121 | [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) | [1121_divide_array_into_increasing_sequences.ipynb](DSA/Hard/1121_divide_array_into_increasing_sequences.ipynb) |
+| 1125 | [Smallest Sufficient Team](https://leetcode.com/problems/smallest-sufficient-team/) | [1125_smallest_sufficient_team.ipynb](DSA/Hard/1125_smallest_sufficient_team.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 1147 | [Longest Chunked Palindrome Decomposition](https://leetcode.com/problems/longest-chunked-palindrome-decomposition/) | [1147_longest_chunked_palindrome_decomposition.ipynb](DSA/Hard/1147_longest_chunked_palindrome_decomposition.ipynb) |
+| 1153 | [String Transforms Into Another String](https://leetcode.com/problems/string-transforms-into-another-string/) | [1153_string_transforms_into_another_string.ipynb](DSA/Hard/1153_string_transforms_into_another_string.ipynb) |
+| 1157 | [Online Majority Element In Subarray](https://leetcode.com/problems/online-majority-element-in-subarray/) | [1157_online_majority_element_in_subarray.ipynb](DSA/Hard/1157_online_majority_element_in_subarray.ipynb) |
+| 1163 | [Last Substring in Lexicographical Order](https://leetcode.com/problems/last-substring-in-lexicographical-order/) | [1163_last_substring_in_lexicographical_order.ipynb](DSA/Hard/1163_last_substring_in_lexicographical_order.ipynb) |
+| 1168 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | [1168_optimize_water_distribution_in_a_village.ipynb](DSA/Hard/1168_optimize_water_distribution_in_a_village.ipynb) |
+| 1172 | [Dinner Plate Stacks](https://leetcode.com/problems/dinner-plate-stacks/) | [1172_dinner_plate_stacks.ipynb](DSA/Hard/1172_dinner_plate_stacks.ipynb) |
+| 1178 | [Number of Valid Words for Each Puzzle](https://leetcode.com/problems/number-of-valid-words-for-each-puzzle/) | [1178_number_of_valid_words_for_each_puzzle.ipynb](DSA/Hard/1178_number_of_valid_words_for_each_puzzle.ipynb) |
+| 1183 | [Maximum Number of Ones](https://leetcode.com/problems/maximum-number-of-ones/) | [1183_maximum_number_of_ones.ipynb](DSA/Hard/1183_maximum_number_of_ones.ipynb) |
+| 1187 | [Make Array Strictly Increasing](https://leetcode.com/problems/make-array-strictly-increasing/) | [1187_make_array_strictly_increasing.ipynb](DSA/Hard/1187_make_array_strictly_increasing.ipynb) |
+| 1192 | [Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | [1192_critical_connections_in_a_network.ipynb](DSA/Hard/1192_critical_connections_in_a_network.ipynb) |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | [2251_number_of_flowers_in_full_bloom.ipynb](DSA/Hard/2251_number_of_flowers_in_full_bloom.ipynb) |
 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | [2254_design_video_sharing_platform.ipynb](DSA/Hard/2254_design_video_sharing_platform.ipynb) |
 | 2258 | [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) | [2258_escape_the_spreading_fire.ipynb](DSA/Hard/2258_escape_the_spreading_fire.ipynb) |
