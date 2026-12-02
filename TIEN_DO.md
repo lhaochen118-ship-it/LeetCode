@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 01/12/2026, sau Đợt Hard tăng 1
+- Cập nhật: 02/12/2026, sau Đợt Hard 30
 - Easy: 833/833 — đã xong toàn bộ
 - Medium: 1224/1958 — ID Medium tiếp theo (từ đầu): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, … · (từ cuối đếm lên): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, …
-- Hard: 619/920 — ID Hard tiếp theo (từ đầu): 952, 956, 960, 964, 968, 972, 975, 980, 982, 987, … · (từ cuối đếm lên): 2392, 2386, 2382, 2376, 2371, 2366, 2361, 2360, 2355, 2354, …
-- Tổng DSA: 2676/3711 (72,1%) — số bài DSA còn lại: 1035 (Medium 734, Hard 301)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2691 notebook
+- Hard: 636/920 — ID Hard tiếp theo (từ đầu): 952, 956, 960, 964, 968, 972, 975, 980, 982, 987, … · (từ cuối đếm lên): 2392, 2386, 2382, 2376, 2371, 2366, 2361, 2360, 2355, 2354, …
+- Tổng DSA: 2693/3711 (72,6%) — số bài DSA còn lại: 1018 (Medium 734, Hard 284)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2708 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1066,3 +1066,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Từ đợt này phiên này làm Hard theo ID TĂNG DẦN (từ 864), nhường hướng giảm dần cho phiên Hard khác (tránh trùng bài). Trước khi tạo mỗi file đã kiểm tra ID chưa có trên origin/main, mọi nhánh origin/*, thư mục repo và thư mục kết quả tạm. Không có bài Premium; chữ ký theo lời giải Python của doocs. Bài thiết kế 895 (`FreqStack`): bộ chạy chuỗi lệnh kiểu LeetCode, đối chiếu cài đặt brute force. Nhiều đáp án → test bằng hàm kiểm tra hợp lệ: 927, 936, 943 (chứa mọi từ + độ dài bằng vét cạn). Ví dụ tự dựng (kiểm chứng bằng brute force) — đối chiếu lại đề gốc: 878 ((5,2,4) → 10; (3,6,4) → 8), 887 (k ≥ 8, n = 10^4 → 14), 891 (`[5,5,5]` → 0; `[1,2,3,4]` → 23), 899 (`"dcba"`, 2 → `"abcd"`; `"bab"`, 1 → `"abb"`), 903 (`"II"` → 1; `"DI"` → 2; `"IDID"` → 16), 906 (toàn miền `["1","999999999999999999"]` → 70), 920 ((3,6,2) → 6), 936 (`"ab"`/`"ba"` → `[]`), 943 (`["abcd","cdef","efab","bcde"]` → độ dài 8; `["xyz","yzx","zxy"]` → độ dài 5); không thấy ví dụ doocs nào có vẻ sai. Một agent làm tuần tự cả đợt (có tạm dừng do giới hạn usage rồi làm tiếp). Đã tự kiểm tra lại 20 file: 60–74 cell, 27.891–35.532 ký tự, đủ mục 1–20, chạy sạch trên kernel mới (mỗi notebook < 11 s), không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.676 (Easy 833 · Medium 1224 · Hard 619), SQL 13, Shell 2 → README 2.691 = số file; Excel 2.676 "Đã có notebook" ở sheet DSA (2.691 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (tính từ đầu, ID tăng dần, tra Excel, chưa có): 952, 956, 960, 964, 968, 972, 975, 980, 982, 987, 992, 995, 996, 1000, 1001, 1012, 1028, 1032, 1036, 1044. Còn 301 bài Hard chưa có.
+
+### Đợt Hard 30 (nhóm Hard, tính từ cuối danh sách đếm lên; khối 2307–2251, dừng lúc 9h sáng) — 02/12/2026
+
+- Đã xong (Hard): 2307, 2306, 2302, 2301, 2296, 2290, 2286, 2281, 2277, 2276, 2272, 2267, 2263, 2262, 2258, 2254, 2251 (17 bài)
+- Lỗi: không có
+- Bỏ qua / chưa làm: 2247, 2246, 2242 (đã giao trong đợt nhưng chưa làm do agent chạm giới hạn usage và đến giờ dừng 9h sáng theo yêu cầu) — làm ở đợt sau
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Phiên này chừa khối 2392–2312 cho phiên kia (phiên kia hiện làm Hard tăng dần, "Đợt Hard tăng 1"). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2307 (`checkContradictions(self, equations, values)` theo lời giải doocs), 2263 (`convertArray(self, nums)` theo lời giải doocs), 2277 (`closestNode(self, n, edges, query)` — doocs không có mã, chữ ký PHỎNG ĐOÁN theo LeetCode, cần đối chiếu), 2254 (lớp `VideoSharingPlatform` với upload/remove/watch/like/dislike/getLikesAndDislikes/getViews — doocs không có mã, chữ ký PHỎNG ĐOÁN, cần đối chiếu). Edge case tự dựng đều kiểm chứng bằng vét cạn — đối chiếu lại đề gốc. Đã tự kiểm tra lại 17 file: 56–65 cell, 28.878–42.835 ký tự, đủ mục 1–20, chạy sạch, không lỗi/stderr, cell TODO không bị gọi. Đã gộp main trước khi ghi.
+- Số đếm sau đợt: DSA 2.693 (Easy 833 · Medium 1224 · Hard 636), SQL 13, Shell 2 → README 2.708 = số file; Excel 2.693 "Đã có notebook" ở sheet DSA (2.708 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (tính từ cuối đếm lên, chưa có): khối 2392–2312 (chừa cho phiên kia nếu còn làm giảm dần), rồi 2247, 2246, 2242, …

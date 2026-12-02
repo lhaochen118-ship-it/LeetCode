@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2691 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 619 · SQL: 13 · Shell: 2
+**Tổng: 2708 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 636 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 619 bài
+## DSA — Hard — 636 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2277,6 +2277,23 @@ Shell/                            bài Shell (Bash)
 | 0940 | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | [0940_distinct_subsequences_ii.ipynb](DSA/Hard/0940_distinct_subsequences_ii.ipynb) |
 | 0943 | [Find the Shortest Superstring](https://leetcode.com/problems/find-the-shortest-superstring/) | [0943_find_the_shortest_superstring.ipynb](DSA/Hard/0943_find_the_shortest_superstring.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
+| 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | [2251_number_of_flowers_in_full_bloom.ipynb](DSA/Hard/2251_number_of_flowers_in_full_bloom.ipynb) |
+| 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | [2254_design_video_sharing_platform.ipynb](DSA/Hard/2254_design_video_sharing_platform.ipynb) |
+| 2258 | [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) | [2258_escape_the_spreading_fire.ipynb](DSA/Hard/2258_escape_the_spreading_fire.ipynb) |
+| 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | [2262_total_appeal_of_a_string.ipynb](DSA/Hard/2262_total_appeal_of_a_string.ipynb) |
+| 2263 | [Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | [2263_make_array_non_decreasing_or_non_increasing.ipynb](DSA/Hard/2263_make_array_non_decreasing_or_non_increasing.ipynb) |
+| 2267 | [Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | [2267_check_if_there_is_a_valid_parentheses_string_path.ipynb](DSA/Hard/2267_check_if_there_is_a_valid_parentheses_string_path.ipynb) |
+| 2272 | [Substring With Largest Variance](https://leetcode.com/problems/substring-with-largest-variance/) | [2272_substring_with_largest_variance.ipynb](DSA/Hard/2272_substring_with_largest_variance.ipynb) |
+| 2276 | [Count Integers in Intervals](https://leetcode.com/problems/count-integers-in-intervals/) | [2276_count_integers_in_intervals.ipynb](DSA/Hard/2276_count_integers_in_intervals.ipynb) |
+| 2277 | [Closest Node to Path in Tree](https://leetcode.com/problems/closest-node-to-path-in-tree/) | [2277_closest_node_to_path_in_tree.ipynb](DSA/Hard/2277_closest_node_to_path_in_tree.ipynb) |
+| 2281 | [Sum of Total Strength of Wizards](https://leetcode.com/problems/sum-of-total-strength-of-wizards/) | [2281_sum_of_total_strength_of_wizards.ipynb](DSA/Hard/2281_sum_of_total_strength_of_wizards.ipynb) |
+| 2286 | [Booking Concert Tickets in Groups](https://leetcode.com/problems/booking-concert-tickets-in-groups/) | [2286_booking_concert_tickets_in_groups.ipynb](DSA/Hard/2286_booking_concert_tickets_in_groups.ipynb) |
+| 2290 | [Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/) | [2290_minimum_obstacle_removal_to_reach_corner.ipynb](DSA/Hard/2290_minimum_obstacle_removal_to_reach_corner.ipynb) |
+| 2296 | [Design a Text Editor](https://leetcode.com/problems/design-a-text-editor/) | [2296_design_a_text_editor.ipynb](DSA/Hard/2296_design_a_text_editor.ipynb) |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | [2301_match_substring_after_replacement.ipynb](DSA/Hard/2301_match_substring_after_replacement.ipynb) |
+| 2302 | [Count Subarrays With Score Less Than K](https://leetcode.com/problems/count-subarrays-with-score-less-than-k/) | [2302_count_subarrays_with_score_less_than_k.ipynb](DSA/Hard/2302_count_subarrays_with_score_less_than_k.ipynb) |
+| 2306 | [Naming a Company](https://leetcode.com/problems/naming-a-company/) | [2306_naming_a_company.ipynb](DSA/Hard/2306_naming_a_company.ipynb) |
+| 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | [2307_check_for_contradictions_in_equations.ipynb](DSA/Hard/2307_check_for_contradictions_in_equations.ipynb) |
 | 2398 | [Maximum Number of Robots Within Budget](https://leetcode.com/problems/maximum-number-of-robots-within-budget/) | [2398_maximum_number_of_robots_within_budget.ipynb](DSA/Hard/2398_maximum_number_of_robots_within_budget.ipynb) |
 | 2402 | [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii/) | [2402_meeting_rooms_iii.ipynb](DSA/Hard/2402_meeting_rooms_iii.ipynb) |
 | 2403 | [Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/) | [2403_minimum_time_to_kill_all_monsters.ipynb](DSA/Hard/2403_minimum_time_to_kill_all_monsters.ipynb) |
