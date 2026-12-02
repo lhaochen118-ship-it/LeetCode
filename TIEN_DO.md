@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 02/12/2026, sau Đợt 87
+- Cập nhật: 02/12/2026, sau Đợt 88
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1304/1958 — ID Medium tiếp theo (từ đầu): 2537, 2539, 2541, 2542, 2545, 2546, 2548, 2550, 2554, 2555, …
+- Medium: 1324/1958 — ID Medium tiếp theo (từ đầu): 2575, 2576, 2579, 2580, 2583, 2587, 2588, 2590, 2592, 2593, …
 - Hard: 832/920 — ID Hard tiếp theo (từ đầu): 1284, 1368, 1373, 1377, 1383, 1388, 1392, 1397, 1402, 1406, … · (từ cuối đếm lên): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, …
-- Tổng DSA: 2969/3711 (80,0%) — số bài DSA còn lại: 742 (Medium 654, Hard 88)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2984 notebook
+- Tổng DSA: 2989/3711 (80,5%) — số bài DSA còn lại: 722 (Medium 634, Hard 88)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3004 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1201,3 +1201,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2505 (`subsequenceSumOr(self, nums)`), 2510 (`isThereAPath(self, grid)`), 2533 (`goodBinaryStrings(self, minLength, maxLength, oneGroup, zeroGroup)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2502: ví dụ từ đề (doocs); 2505: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2510: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2526: ví dụ từ đề (doocs); 2527: chứng minh triệt tiêu; ngắn (20k); 2533: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc.
 - Số đếm sau đợt: DSA 2.969 (Easy 833 · Medium 1304 · Hard 832), SQL 13, Shell 2 → README 2.984 = số file; Excel 2.969 "Đã có notebook" ở sheet DSA (2.984 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2537, 2539, 2541, 2542, 2545, 2546, 2548, 2550, 2554, 2555, 2556, 2557, 2559, 2560, 2563, 2564, 2567, 2568, 2571, 2572. Còn 654 bài Medium, 88 bài Hard chưa có.
+
+### Đợt 88 (Medium, 3 agent song song) — 02/12/2026
+
+- Đã xong (Medium): 2537, 2539, 2541, 2542, 2545, 2546, 2548, 2550, 2554, 2555, 2556, 2557, 2559, 2560, 2563, 2564, 2567, 2568, 2571, 2572
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2539 (`countGoodSubsequences(self, s)`), 2548 (`maxPrice(self, items, capacity)`), 2557 (`maxCount(self, banned, n, maxSum)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2539: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ doocs đã kiểm bằng brute 2^n. Đối chiếu đề gốc nếu có Premium. Độ khó trên LeetCode có thể khác Medium (lưu thư mục Medium).; 2548: Premium: đề viết theo hiểu biết/nguồn doocs; đã kiểm bằng brute chính xác (Fraction). Đối chiếu đề gốc nếu có Premium. Trả float, so sánh với dung sai 1e-5.; 2557: Premium: đề viết theo hiểu biết/nguồn doocs; ví dụ doocs đã kiểm bằng brute. Đối chiếu đề gốc nếu có Premium..
+- Số đếm sau đợt: DSA 2.989 (Easy 833 · Medium 1324 · Hard 832), SQL 13, Shell 2 → README 3.004 = số file; Excel 2.989 "Đã có notebook" ở sheet DSA (3.004 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2575, 2576, 2579, 2580, 2583, 2587, 2588, 2590, 2592, 2593, 2594, 2596, 2597, 2598, 2599, 2601, 2602, 2606, 2607, 2610. Còn 634 bài Medium, 88 bài Hard chưa có.

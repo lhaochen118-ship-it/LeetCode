@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2984 notebook** — DSA/Easy: 833 · DSA/Medium: 1304 · DSA/Hard: 832 · SQL: 13 · Shell: 2
+**Tổng: 3004 notebook** — DSA/Easy: 833 · DSA/Medium: 1324 · DSA/Hard: 832 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1304 bài
+## DSA — Medium — 1324 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2104,6 +2104,26 @@ Shell/                            bài Shell (Bash)
 | 2531 | [Make Number of Distinct Characters Equal](https://leetcode.com/problems/make-number-of-distinct-characters-equal/) | [2531_make_number_of_distinct_characters_equal.ipynb](DSA/Medium/2531_make_number_of_distinct_characters_equal.ipynb) |
 | 2533 | [Number of Good Binary Strings](https://leetcode.com/problems/number-of-good-binary-strings/) | [2533_number_of_good_binary_strings.ipynb](DSA/Medium/2533_number_of_good_binary_strings.ipynb) |
 | 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | [2536_increment_submatrices_by_one.ipynb](DSA/Medium/2536_increment_submatrices_by_one.ipynb) |
+| 2537 | [Count the Number of Good Subarrays](https://leetcode.com/problems/count-the-number-of-good-subarrays/) | [2537_count_the_number_of_good_subarrays.ipynb](DSA/Medium/2537_count_the_number_of_good_subarrays.ipynb) |
+| 2539 | [Count the Number of Good Subsequences](https://leetcode.com/problems/count-the-number-of-good-subsequences/) | [2539_count_the_number_of_good_subsequences.ipynb](DSA/Medium/2539_count_the_number_of_good_subsequences.ipynb) |
+| 2541 | [Minimum Operations to Make Array Equal II](https://leetcode.com/problems/minimum-operations-to-make-array-equal-ii/) | [2541_minimum_operations_to_make_array_equal_ii.ipynb](DSA/Medium/2541_minimum_operations_to_make_array_equal_ii.ipynb) |
+| 2542 | [Maximum Subsequence Score](https://leetcode.com/problems/maximum-subsequence-score/) | [2542_maximum_subsequence_score.ipynb](DSA/Medium/2542_maximum_subsequence_score.ipynb) |
+| 2545 | [Sort the Students by Their Kth Score](https://leetcode.com/problems/sort-the-students-by-their-kth-score/) | [2545_sort_the_students_by_their_kth_score.ipynb](DSA/Medium/2545_sort_the_students_by_their_kth_score.ipynb) |
+| 2546 | [Apply Bitwise Operations to Make Strings Equal](https://leetcode.com/problems/apply-bitwise-operations-to-make-strings-equal/) | [2546_apply_bitwise_operations_to_make_strings_equal.ipynb](DSA/Medium/2546_apply_bitwise_operations_to_make_strings_equal.ipynb) |
+| 2548 | [Maximum Price to Fill a Bag](https://leetcode.com/problems/maximum-price-to-fill-a-bag/) | [2548_maximum_price_to_fill_a_bag.ipynb](DSA/Medium/2548_maximum_price_to_fill_a_bag.ipynb) |
+| 2550 | [Count Collisions of Monkeys on a Polygon](https://leetcode.com/problems/count-collisions-of-monkeys-on-a-polygon/) | [2550_count_collisions_of_monkeys_on_a_polygon.ipynb](DSA/Medium/2550_count_collisions_of_monkeys_on_a_polygon.ipynb) |
+| 2554 | [Maximum Number of Integers to Choose From a Range I](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/) | [2554_maximum_number_of_integers_to_choose_from_a_range_i.ipynb](DSA/Medium/2554_maximum_number_of_integers_to_choose_from_a_range_i.ipynb) |
+| 2555 | [Maximize Win From Two Segments](https://leetcode.com/problems/maximize-win-from-two-segments/) | [2555_maximize_win_from_two_segments.ipynb](DSA/Medium/2555_maximize_win_from_two_segments.ipynb) |
+| 2556 | [Disconnect Path in a Binary Matrix by at Most One Flip](https://leetcode.com/problems/disconnect-path-in-a-binary-matrix-by-at-most-one-flip/) | [2556_disconnect_path_in_a_binary_matrix_by_at_most_one_flip.ipynb](DSA/Medium/2556_disconnect_path_in_a_binary_matrix_by_at_most_one_flip.ipynb) |
+| 2557 | [Maximum Number of Integers to Choose From a Range II](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-ii/) | [2557_maximum_number_of_integers_to_choose_from_a_range_ii.ipynb](DSA/Medium/2557_maximum_number_of_integers_to_choose_from_a_range_ii.ipynb) |
+| 2559 | [Count Vowel Strings in Ranges](https://leetcode.com/problems/count-vowel-strings-in-ranges/) | [2559_count_vowel_strings_in_ranges.ipynb](DSA/Medium/2559_count_vowel_strings_in_ranges.ipynb) |
+| 2560 | [House Robber IV](https://leetcode.com/problems/house-robber-iv/) | [2560_house_robber_iv.ipynb](DSA/Medium/2560_house_robber_iv.ipynb) |
+| 2563 | [Count the Number of Fair Pairs](https://leetcode.com/problems/count-the-number-of-fair-pairs/) | [2563_count_the_number_of_fair_pairs.ipynb](DSA/Medium/2563_count_the_number_of_fair_pairs.ipynb) |
+| 2564 | [Substring XOR Queries](https://leetcode.com/problems/substring-xor-queries/) | [2564_substring_xor_queries.ipynb](DSA/Medium/2564_substring_xor_queries.ipynb) |
+| 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | [2567_minimum_score_by_changing_two_elements.ipynb](DSA/Medium/2567_minimum_score_by_changing_two_elements.ipynb) |
+| 2568 | [Minimum Impossible OR](https://leetcode.com/problems/minimum-impossible-or/) | [2568_minimum_impossible_or.ipynb](DSA/Medium/2568_minimum_impossible_or.ipynb) |
+| 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | [2571_minimum_operations_to_reduce_an_integer_to_0.ipynb](DSA/Medium/2571_minimum_operations_to_reduce_an_integer_to_0.ipynb) |
+| 2572 | [Count the Number of Square-Free Subsets](https://leetcode.com/problems/count-the-number-of-square-free-subsets/) | [2572_count_the_number_of_square_free_subsets.ipynb](DSA/Medium/2572_count_the_number_of_square_free_subsets.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
