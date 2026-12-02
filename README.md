@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2708 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 636 · SQL: 13 · Shell: 2
+**Tổng: 2728 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 656 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 636 bài
+## DSA — Hard — 656 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2276,6 +2276,26 @@ Shell/                            bài Shell (Bash)
 | 0936 | [Stamping The Sequence](https://leetcode.com/problems/stamping-the-sequence/) | [0936_stamping_the_sequence.ipynb](DSA/Hard/0936_stamping_the_sequence.ipynb) |
 | 0940 | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | [0940_distinct_subsequences_ii.ipynb](DSA/Hard/0940_distinct_subsequences_ii.ipynb) |
 | 0943 | [Find the Shortest Superstring](https://leetcode.com/problems/find-the-shortest-superstring/) | [0943_find_the_shortest_superstring.ipynb](DSA/Hard/0943_find_the_shortest_superstring.ipynb) |
+| 0952 | [Largest Component Size by Common Factor](https://leetcode.com/problems/largest-component-size-by-common-factor/) | [0952_largest_component_size_by_common_factor.ipynb](DSA/Hard/0952_largest_component_size_by_common_factor.ipynb) |
+| 0956 | [Tallest Billboard](https://leetcode.com/problems/tallest-billboard/) | [0956_tallest_billboard.ipynb](DSA/Hard/0956_tallest_billboard.ipynb) |
+| 0960 | [Delete Columns to Make Sorted III](https://leetcode.com/problems/delete-columns-to-make-sorted-iii/) | [0960_delete_columns_to_make_sorted_iii.ipynb](DSA/Hard/0960_delete_columns_to_make_sorted_iii.ipynb) |
+| 0964 | [Least Operators to Express Number](https://leetcode.com/problems/least-operators-to-express-number/) | [0964_least_operators_to_express_number.ipynb](DSA/Hard/0964_least_operators_to_express_number.ipynb) |
+| 0968 | [Binary Tree Cameras](https://leetcode.com/problems/binary-tree-cameras/) | [0968_binary_tree_cameras.ipynb](DSA/Hard/0968_binary_tree_cameras.ipynb) |
+| 0972 | [Equal Rational Numbers](https://leetcode.com/problems/equal-rational-numbers/) | [0972_equal_rational_numbers.ipynb](DSA/Hard/0972_equal_rational_numbers.ipynb) |
+| 0975 | [Odd Even Jump](https://leetcode.com/problems/odd-even-jump/) | [0975_odd_even_jump.ipynb](DSA/Hard/0975_odd_even_jump.ipynb) |
+| 0980 | [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) | [0980_unique_paths_iii.ipynb](DSA/Hard/0980_unique_paths_iii.ipynb) |
+| 0982 | [Triples with Bitwise AND Equal To Zero](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/) | [0982_triples_with_bitwise_and_equal_to_zero.ipynb](DSA/Hard/0982_triples_with_bitwise_and_equal_to_zero.ipynb) |
+| 0987 | [Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | [0987_vertical_order_traversal_of_a_binary_tree.ipynb](DSA/Hard/0987_vertical_order_traversal_of_a_binary_tree.ipynb) |
+| 0992 | [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | [0992_subarrays_with_k_different_integers.ipynb](DSA/Hard/0992_subarrays_with_k_different_integers.ipynb) |
+| 0995 | [Minimum Number of K Consecutive Bit Flips](https://leetcode.com/problems/minimum-number-of-k-consecutive-bit-flips/) | [0995_minimum_number_of_k_consecutive_bit_flips.ipynb](DSA/Hard/0995_minimum_number_of_k_consecutive_bit_flips.ipynb) |
+| 0996 | [Number of Squareful Arrays](https://leetcode.com/problems/number-of-squareful-arrays/) | [0996_number_of_squareful_arrays.ipynb](DSA/Hard/0996_number_of_squareful_arrays.ipynb) |
+| 1000 | [Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | [1000_minimum_cost_to_merge_stones.ipynb](DSA/Hard/1000_minimum_cost_to_merge_stones.ipynb) |
+| 1001 | [Grid Illumination](https://leetcode.com/problems/grid-illumination/) | [1001_grid_illumination.ipynb](DSA/Hard/1001_grid_illumination.ipynb) |
+| 1012 | [Numbers With Repeated Digits](https://leetcode.com/problems/numbers-with-repeated-digits/) | [1012_numbers_with_repeated_digits.ipynb](DSA/Hard/1012_numbers_with_repeated_digits.ipynb) |
+| 1028 | [Recover a Tree From Preorder Traversal](https://leetcode.com/problems/recover-a-tree-from-preorder-traversal/) | [1028_recover_a_tree_from_preorder_traversal.ipynb](DSA/Hard/1028_recover_a_tree_from_preorder_traversal.ipynb) |
+| 1032 | [Stream of Characters](https://leetcode.com/problems/stream-of-characters/) | [1032_stream_of_characters.ipynb](DSA/Hard/1032_stream_of_characters.ipynb) |
+| 1036 | [Escape a Large Maze](https://leetcode.com/problems/escape-a-large-maze/) | [1036_escape_a_large_maze.ipynb](DSA/Hard/1036_escape_a_large_maze.ipynb) |
+| 1044 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | [1044_longest_duplicate_substring.ipynb](DSA/Hard/1044_longest_duplicate_substring.ipynb) |
 | 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) | [1136_parallel_courses.ipynb](DSA/Hard/1136_parallel_courses.ipynb) |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | [2251_number_of_flowers_in_full_bloom.ipynb](DSA/Hard/2251_number_of_flowers_in_full_bloom.ipynb) |
 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | [2254_design_video_sharing_platform.ipynb](DSA/Hard/2254_design_video_sharing_platform.ipynb) |
