@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2844 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 772 · SQL: 13 · Shell: 2
+**Tổng: 2864 notebook** — DSA/Easy: 833 · DSA/Medium: 1244 · DSA/Hard: 772 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1224 bài
+## DSA — Medium — 1244 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2024,6 +2024,26 @@ Shell/                            bài Shell (Bash)
 | 2374 | [Node With Highest Edge Score](https://leetcode.com/problems/node-with-highest-edge-score/) | [2374_node_with_highest_edge_score.ipynb](DSA/Medium/2374_node_with_highest_edge_score.ipynb) |
 | 2375 | [Construct Smallest Number From DI String](https://leetcode.com/problems/construct-smallest-number-from-di-string/) | [2375_construct_smallest_number_from_di_string.ipynb](DSA/Medium/2375_construct_smallest_number_from_di_string.ipynb) |
 | 2378 | [Choose Edges to Maximize Score in a Tree](https://leetcode.com/problems/choose-edges-to-maximize-score-in-a-tree/) | [2378_choose_edges_to_maximize_score_in_a_tree.ipynb](DSA/Medium/2378_choose_edges_to_maximize_score_in_a_tree.ipynb) |
+| 2380 | [Time Needed to Rearrange a Binary String](https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string/) | [2380_time_needed_to_rearrange_a_binary_string.ipynb](DSA/Medium/2380_time_needed_to_rearrange_a_binary_string.ipynb) |
+| 2381 | [Shifting Letters II](https://leetcode.com/problems/shifting-letters-ii/) | [2381_shifting_letters_ii.ipynb](DSA/Medium/2381_shifting_letters_ii.ipynb) |
+| 2384 | [Largest Palindromic Number](https://leetcode.com/problems/largest-palindromic-number/) | [2384_largest_palindromic_number.ipynb](DSA/Medium/2384_largest_palindromic_number.ipynb) |
+| 2385 | [Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/) | [2385_amount_of_time_for_binary_tree_to_be_infected.ipynb](DSA/Medium/2385_amount_of_time_for_binary_tree_to_be_infected.ipynb) |
+| 2387 | [Median of a Row Wise Sorted Matrix](https://leetcode.com/problems/median-of-a-row-wise-sorted-matrix/) | [2387_median_of_a_row_wise_sorted_matrix.ipynb](DSA/Medium/2387_median_of_a_row_wise_sorted_matrix.ipynb) |
+| 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | [2390_removing_stars_from_a_string.ipynb](DSA/Medium/2390_removing_stars_from_a_string.ipynb) |
+| 2391 | [Minimum Amount of Time to Collect Garbage](https://leetcode.com/problems/minimum-amount-of-time-to-collect-garbage/) | [2391_minimum_amount_of_time_to_collect_garbage.ipynb](DSA/Medium/2391_minimum_amount_of_time_to_collect_garbage.ipynb) |
+| 2393 | [Count Strictly Increasing Subarrays](https://leetcode.com/problems/count-strictly-increasing-subarrays/) | [2393_count_strictly_increasing_subarrays.ipynb](DSA/Medium/2393_count_strictly_increasing_subarrays.ipynb) |
+| 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | [2396_strictly_palindromic_number.ipynb](DSA/Medium/2396_strictly_palindromic_number.ipynb) |
+| 2397 | [Maximum Rows Covered by Columns](https://leetcode.com/problems/maximum-rows-covered-by-columns/) | [2397_maximum_rows_covered_by_columns.ipynb](DSA/Medium/2397_maximum_rows_covered_by_columns.ipynb) |
+| 2400 | [Number of Ways to Reach a Position After Exactly k Steps](https://leetcode.com/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps/) | [2400_number_of_ways_to_reach_a_position_after_exactly_k_steps.ipynb](DSA/Medium/2400_number_of_ways_to_reach_a_position_after_exactly_k_steps.ipynb) |
+| 2401 | [Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray/) | [2401_longest_nice_subarray.ipynb](DSA/Medium/2401_longest_nice_subarray.ipynb) |
+| 2405 | [Optimal Partition of String](https://leetcode.com/problems/optimal-partition-of-string/) | [2405_optimal_partition_of_string.ipynb](DSA/Medium/2405_optimal_partition_of_string.ipynb) |
+| 2406 | [Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/) | [2406_divide_intervals_into_minimum_number_of_groups.ipynb](DSA/Medium/2406_divide_intervals_into_minimum_number_of_groups.ipynb) |
+| 2408 | [Design SQL](https://leetcode.com/problems/design-sql/) | [2408_design_sql.ipynb](DSA/Medium/2408_design_sql.ipynb) |
+| 2410 | [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) | [2410_maximum_matching_of_players_with_trainers.ipynb](DSA/Medium/2410_maximum_matching_of_players_with_trainers.ipynb) |
+| 2411 | [Smallest Subarrays With Maximum Bitwise OR](https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or/) | [2411_smallest_subarrays_with_maximum_bitwise_or.ipynb](DSA/Medium/2411_smallest_subarrays_with_maximum_bitwise_or.ipynb) |
+| 2414 | [Length of the Longest Alphabetical Continuous Substring](https://leetcode.com/problems/length-of-the-longest-alphabetical-continuous-substring/) | [2414_length_of_the_longest_alphabetical_continuous_substring.ipynb](DSA/Medium/2414_length_of_the_longest_alphabetical_continuous_substring.ipynb) |
+| 2415 | [Reverse Odd Levels of Binary Tree](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/) | [2415_reverse_odd_levels_of_binary_tree.ipynb](DSA/Medium/2415_reverse_odd_levels_of_binary_tree.ipynb) |
+| 2417 | [Closest Fair Integer](https://leetcode.com/problems/closest-fair-integer/) | [2417_closest_fair_integer.ipynb](DSA/Medium/2417_closest_fair_integer.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |

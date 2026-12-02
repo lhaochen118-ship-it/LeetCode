@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 02/12/2026, sau Đợt Hard tăng 3
+- Cập nhật: 02/12/2026, sau Đợt 84
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1224/1958 — ID Medium tiếp theo (từ đầu): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, … · (từ cuối đếm lên): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, …
-- Hard: 696/920 — ID Hard tiếp theo (từ đầu): 1199, 1203, 1206, 1210, 1216, 1220, 1223, 1224, 1231, 1235, … · (từ cuối đếm lên): 2247, 2246, 2242, 2234, 2227, 2223, 2218, 2213, 2209, 2204, …
-- Tổng DSA: 2753/3711 (74,2%) — số bài DSA còn lại: 958 (Medium 734, Hard 224)
-- Ngoài DSA: SQL 13, Shell 2 — README: 2768 notebook
+- Medium: 1244/1958 — ID Medium tiếp theo (từ đầu): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, …
+- Hard: 772/920 — ID Hard tiếp theo (từ đầu): 1284, 1368, 1373, 1377, 1383, 1388, 1392, 1397, 1402, 1406, … · (từ cuối đếm lên): 2071, 2065, 2060, 2056, 2050, 2045, 2040, 2035, 2030, 2025, …
+- Tổng DSA: 2849/3711 (76,8%) — số bài DSA còn lại: 862 (Medium 714, Hard 148)
+- Ngoài DSA: SQL 13, Shell 2 — README: 2864 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1138,3 +1138,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Chạy song song với Đợt Hard 33 (2 agent, mỗi agent 1 đợt 20 bài). Bài Premium (đề lấy từ doocs, chữ ký theo lời giải Python của doocs; đối chiếu lại nếu có tài khoản Premium): 2247 (`maximumCost(self, n, highways, k)`), 2204 (`distanceToCycle(self, n, edges)`), 2158 (`amountPainted(self, paint)`). 2183: doocs để trống phần code, chữ ký theo bài LeetCode `countPairs(self, nums, k)` (bài không Premium), code nộp tự viết và kiểm bằng brute force. Bài thiết kế 2227 (`Encrypter`): bộ chạy chuỗi lệnh kiểu LeetCode, đối chiếu brute force. Code nộp khác doocs (đều đối chiếu với bản doocs và brute force): 2247 (DP theo tầng), 2246 (DP cây lặp theo BFS ngược), 2242 (giữ top-3 hàng xóm), 2234 (hai con trỏ), 2213 (cây phân đoạn lặp), 2193 (ghép cặp + BIT, O(n log n)), 2188 (loại lốp bị trội), 2172 (DP cơ số 3), 2158 (DSU "ô chưa sơn kế tiếp"). Bản lặp thay đệ quy: 2246, 2204, 2158, 2209, 2218. Edge case tự dựng đều kiểm chứng bằng brute force/vét cạn — đối chiếu lại đề gốc; không thấy ví dụ doocs nào có vẻ sai. Đã tự kiểm tra lại 20 file: 52–62 cell, 24.381–39.229 ký tự (2167, 2183, 2179, 2197, 2163 dưới mức nhắm 28.000 nhưng trên mức tối thiểu 18.000), đủ mục 1–20, chạy sạch trên kernel mới (mỗi notebook ≤ ~8 s), không lỗi/stderr, không cell chưa chạy, cell TODO không bị gọi. Đã gộp main trước khi ghi.
 - Số đếm sau đợt: DSA 2.829 (Easy 833 · Medium 1224 · Hard 772), SQL 13, Shell 2 → README 2.844 = số file; Excel 2.829 "Đã có notebook" ở sheet DSA (2.844 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (tính từ cuối đếm lên, chưa có): Đợt Hard 34 (đang làm): 2071, 2065, 2060, 2056, 2050, 2045, 2040, 2035, 2030, 2025, 2019, 2014, 2009, 2005, 2003, 1998, 1994, 1987, 1982, 1977; Đợt Hard 35 (đang làm): 1970, 1964, 1960, 1956, 1955, 1948, 1944, 1938, 1932, 1931, 1928, 1924, 1923, 1916, 1912, 1900, 1896, 1889, 1883, 1879; sau đó 1872, 1866, 1862, …
+
+### Đợt 84 (Medium, 3 agent song song) — 02/12/2026
+
+- Đã xong (Medium): 2380, 2381, 2384, 2385, 2387, 2390, 2391, 2393, 2396, 2397, 2400, 2401, 2405, 2406, 2408, 2410, 2411, 2414, 2415, 2417
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2387 (`matrixMedian(self, grid)`), 2393 (`countSubarrays(self, nums)`), 2417 (`closestFair(self, n)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2387: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2393: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2396: bài mẹo, luôn False; cell 18.6k ký tự; 2408: ví dụ 1,2 từ đề (doocs); 2417: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; bản doocs đệ quy n+1 sâu ~1111 ở n=1e9 nên nộp bản vòng lặp.
+- Số đếm sau đợt: DSA 2.849 (Easy 833 · Medium 1244 · Hard 772), SQL 13, Shell 2 → README 2.864 = số file; Excel 2.849 "Đã có notebook" ở sheet DSA (2.864 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2419, 2420, 2422, 2424, 2425, 2428, 2429, 2431, 2433, 2434, 2436, 2438, 2439, 2442, 2443, 2445, 2447, 2450, 2452, 2453. Còn 714 bài Medium, 148 bài Hard chưa có.
