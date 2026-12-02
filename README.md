@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2924 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 792 · SQL: 13 · Shell: 2
+**Tổng: 2944 notebook** — DSA/Easy: 833 · DSA/Medium: 1284 · DSA/Hard: 812 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2144,7 +2144,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 792 bài
+## DSA — Hard — 812 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2413,6 +2413,26 @@ Shell/                            bài Shell (Bash)
 | 1354 | [Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums/) | [1354_construct_target_array_with_multiple_sums.ipynb](DSA/Hard/1354_construct_target_array_with_multiple_sums.ipynb) |
 | 1359 | [Count All Valid Pickup and Delivery Options](https://leetcode.com/problems/count-all-valid-pickup-and-delivery-options/) | [1359_count_all_valid_pickup_and_delivery_options.ipynb](DSA/Hard/1359_count_all_valid_pickup_and_delivery_options.ipynb) |
 | 1363 | [Largest Multiple of Three](https://leetcode.com/problems/largest-multiple-of-three/) | [1363_largest_multiple_of_three.ipynb](DSA/Hard/1363_largest_multiple_of_three.ipynb) |
+| 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | [1782_count_pairs_of_nodes.ipynb](DSA/Hard/1782_count_pairs_of_nodes.ipynb) |
+| 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | [1787_make_the_xor_of_all_segments_equal_to_zero.ipynb](DSA/Hard/1787_make_the_xor_of_all_segments_equal_to_zero.ipynb) |
+| 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | [1788_maximize_the_beauty_of_the_garden.ipynb](DSA/Hard/1788_maximize_the_beauty_of_the_garden.ipynb) |
+| 1793 | [Maximum Score of a Good Subarray](https://leetcode.com/problems/maximum-score-of-a-good-subarray/) | [1793_maximum_score_of_a_good_subarray.ipynb](DSA/Hard/1793_maximum_score_of_a_good_subarray.ipynb) |
+| 1799 | [Maximize Score After N Operations](https://leetcode.com/problems/maximize-score-after-n-operations/) | [1799_maximize_score_after_n_operations.ipynb](DSA/Hard/1799_maximize_score_after_n_operations.ipynb) |
+| 1803 | [Count Pairs With XOR in a Range](https://leetcode.com/problems/count-pairs-with-xor-in-a-range/) | [1803_count_pairs_with_xor_in_a_range.ipynb](DSA/Hard/1803_count_pairs_with_xor_in_a_range.ipynb) |
+| 1808 | [Maximize Number of Nice Divisors](https://leetcode.com/problems/maximize-number-of-nice-divisors/) | [1808_maximize_number_of_nice_divisors.ipynb](DSA/Hard/1808_maximize_number_of_nice_divisors.ipynb) |
+| 1815 | [Maximum Number of Groups Getting Fresh Donuts](https://leetcode.com/problems/maximum-number-of-groups-getting-fresh-donuts/) | [1815_maximum_number_of_groups_getting_fresh_donuts.ipynb](DSA/Hard/1815_maximum_number_of_groups_getting_fresh_donuts.ipynb) |
+| 1819 | [Number of Different Subsequences GCDs](https://leetcode.com/problems/number-of-different-subsequences-gcds/) | [1819_number_of_different_subsequences_gcds.ipynb](DSA/Hard/1819_number_of_different_subsequences_gcds.ipynb) |
+| 1825 | [Finding MK Average](https://leetcode.com/problems/finding-mk-average/) | [1825_finding_mk_average.ipynb](DSA/Hard/1825_finding_mk_average.ipynb) |
+| 1830 | [Minimum Number of Operations to Make String Sorted](https://leetcode.com/problems/minimum-number-of-operations-to-make-string-sorted/) | [1830_minimum_number_of_operations_to_make_string_sorted.ipynb](DSA/Hard/1830_minimum_number_of_operations_to_make_string_sorted.ipynb) |
+| 1835 | [Find XOR Sum of All Pairs Bitwise AND](https://leetcode.com/problems/find-xor-sum-of-all-pairs-bitwise-and/) | [1835_find_xor_sum_of_all_pairs_bitwise_and.ipynb](DSA/Hard/1835_find_xor_sum_of_all_pairs_bitwise_and.ipynb) |
+| 1840 | [Maximum Building Height](https://leetcode.com/problems/maximum-building-height/) | [1840_maximum_building_height.ipynb](DSA/Hard/1840_maximum_building_height.ipynb) |
+| 1842 | [Next Palindrome Using Same Digits](https://leetcode.com/problems/next-palindrome-using-same-digits/) | [1842_next_palindrome_using_same_digits.ipynb](DSA/Hard/1842_next_palindrome_using_same_digits.ipynb) |
+| 1847 | [Closest Room](https://leetcode.com/problems/closest-room/) | [1847_closest_room.ipynb](DSA/Hard/1847_closest_room.ipynb) |
+| 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | [1851_minimum_interval_to_include_each_query.ipynb](DSA/Hard/1851_minimum_interval_to_include_each_query.ipynb) |
+| 1857 | [Largest Color Value in a Directed Graph](https://leetcode.com/problems/largest-color-value-in-a-directed-graph/) | [1857_largest_color_value_in_a_directed_graph.ipynb](DSA/Hard/1857_largest_color_value_in_a_directed_graph.ipynb) |
+| 1862 | [Sum of Floored Pairs](https://leetcode.com/problems/sum-of-floored-pairs/) | [1862_sum_of_floored_pairs.ipynb](DSA/Hard/1862_sum_of_floored_pairs.ipynb) |
+| 1866 | [Number of Ways to Rearrange Sticks With K Sticks Visible](https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | [1866_number_of_ways_to_rearrange_sticks_with_k_sticks_visible.ipynb](DSA/Hard/1866_number_of_ways_to_rearrange_sticks_with_k_sticks_visible.ipynb) |
+| 1872 | [Stone Game VIII](https://leetcode.com/problems/stone-game-viii/) | [1872_stone_game_viii.ipynb](DSA/Hard/1872_stone_game_viii.ipynb) |
 | 1977 | [Number of Ways to Separate Numbers](https://leetcode.com/problems/number-of-ways-to-separate-numbers/) | [1977_number_of_ways_to_separate_numbers.ipynb](DSA/Hard/1977_number_of_ways_to_separate_numbers.ipynb) |
 | 1982 | [Find Array Given Subset Sums](https://leetcode.com/problems/find-array-given-subset-sums/) | [1982_find_array_given_subset_sums.ipynb](DSA/Hard/1982_find_array_given_subset_sums.ipynb) |
 | 1987 | [Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences/) | [1987_number_of_unique_good_subsequences.ipynb](DSA/Hard/1987_number_of_unique_good_subsequences.ipynb) |
