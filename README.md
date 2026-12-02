@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2824 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 752 · SQL: 13 · Shell: 2
+**Tổng: 2844 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 772 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 752 bài
+## DSA — Hard — 772 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2373,6 +2373,26 @@ Shell/                            bài Shell (Bash)
 | 2151 | [Maximum Good People Based on Statements](https://leetcode.com/problems/maximum-good-people-based-on-statements/) | [2151_maximum_good_people_based_on_statements.ipynb](DSA/Hard/2151_maximum_good_people_based_on_statements.ipynb) |
 | 2156 | [Find Substring With Given Hash Value](https://leetcode.com/problems/find-substring-with-given-hash-value/) | [2156_find_substring_with_given_hash_value.ipynb](DSA/Hard/2156_find_substring_with_given_hash_value.ipynb) |
 | 2157 | [Groups of Strings](https://leetcode.com/problems/groups-of-strings/) | [2157_groups_of_strings.ipynb](DSA/Hard/2157_groups_of_strings.ipynb) |
+| 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | [2158_amount_of_new_area_painted_each_day.ipynb](DSA/Hard/2158_amount_of_new_area_painted_each_day.ipynb) |
+| 2163 | [Minimum Difference in Sums After Removal of Elements](https://leetcode.com/problems/minimum-difference-in-sums-after-removal-of-elements/) | [2163_minimum_difference_in_sums_after_removal_of_elements.ipynb](DSA/Hard/2163_minimum_difference_in_sums_after_removal_of_elements.ipynb) |
+| 2167 | [Minimum Time to Remove All Cars Containing Illegal Goods](https://leetcode.com/problems/minimum-time-to-remove-all-cars-containing-illegal-goods/) | [2167_minimum_time_to_remove_all_cars_containing_illegal_goods.ipynb](DSA/Hard/2167_minimum_time_to_remove_all_cars_containing_illegal_goods.ipynb) |
+| 2172 | [Maximum AND Sum of Array](https://leetcode.com/problems/maximum-and-sum-of-array/) | [2172_maximum_and_sum_of_array.ipynb](DSA/Hard/2172_maximum_and_sum_of_array.ipynb) |
+| 2179 | [Count Good Triplets in an Array](https://leetcode.com/problems/count-good-triplets-in-an-array/) | [2179_count_good_triplets_in_an_array.ipynb](DSA/Hard/2179_count_good_triplets_in_an_array.ipynb) |
+| 2183 | [Count Array Pairs Divisible by K](https://leetcode.com/problems/count-array-pairs-divisible-by-k/) | [2183_count_array_pairs_divisible_by_k.ipynb](DSA/Hard/2183_count_array_pairs_divisible_by_k.ipynb) |
+| 2188 | [Minimum Time to Finish the Race](https://leetcode.com/problems/minimum-time-to-finish-the-race/) | [2188_minimum_time_to_finish_the_race.ipynb](DSA/Hard/2188_minimum_time_to_finish_the_race.ipynb) |
+| 2193 | [Minimum Number of Moves to Make Palindrome](https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome/) | [2193_minimum_number_of_moves_to_make_palindrome.ipynb](DSA/Hard/2193_minimum_number_of_moves_to_make_palindrome.ipynb) |
+| 2197 | [Replace Non-Coprime Numbers in Array](https://leetcode.com/problems/replace-non-coprime-numbers-in-array/) | [2197_replace_non_coprime_numbers_in_array.ipynb](DSA/Hard/2197_replace_non_coprime_numbers_in_array.ipynb) |
+| 2203 | [Minimum Weighted Subgraph With the Required Paths](https://leetcode.com/problems/minimum-weighted-subgraph-with-the-required-paths/) | [2203_minimum_weighted_subgraph_with_the_required_paths.ipynb](DSA/Hard/2203_minimum_weighted_subgraph_with_the_required_paths.ipynb) |
+| 2204 | [Distance to a Cycle in Undirected Graph](https://leetcode.com/problems/distance-to-a-cycle-in-undirected-graph/) | [2204_distance_to_a_cycle_in_undirected_graph.ipynb](DSA/Hard/2204_distance_to_a_cycle_in_undirected_graph.ipynb) |
+| 2209 | [Minimum White Tiles After Covering With Carpets](https://leetcode.com/problems/minimum-white-tiles-after-covering-with-carpets/) | [2209_minimum_white_tiles_after_covering_with_carpets.ipynb](DSA/Hard/2209_minimum_white_tiles_after_covering_with_carpets.ipynb) |
+| 2213 | [Longest Substring of One Repeating Character](https://leetcode.com/problems/longest-substring-of-one-repeating-character/) | [2213_longest_substring_of_one_repeating_character.ipynb](DSA/Hard/2213_longest_substring_of_one_repeating_character.ipynb) |
+| 2218 | [Maximum Value of K Coins From Piles](https://leetcode.com/problems/maximum-value-of-k-coins-from-piles/) | [2218_maximum_value_of_k_coins_from_piles.ipynb](DSA/Hard/2218_maximum_value_of_k_coins_from_piles.ipynb) |
+| 2223 | [Sum of Scores of Built Strings](https://leetcode.com/problems/sum-of-scores-of-built-strings/) | [2223_sum_of_scores_of_built_strings.ipynb](DSA/Hard/2223_sum_of_scores_of_built_strings.ipynb) |
+| 2227 | [Encrypt and Decrypt Strings](https://leetcode.com/problems/encrypt-and-decrypt-strings/) | [2227_encrypt_and_decrypt_strings.ipynb](DSA/Hard/2227_encrypt_and_decrypt_strings.ipynb) |
+| 2234 | [Maximum Total Beauty of the Gardens](https://leetcode.com/problems/maximum-total-beauty-of-the-gardens/) | [2234_maximum_total_beauty_of_the_gardens.ipynb](DSA/Hard/2234_maximum_total_beauty_of_the_gardens.ipynb) |
+| 2242 | [Maximum Score of a Node Sequence](https://leetcode.com/problems/maximum-score-of-a-node-sequence/) | [2242_maximum_score_of_a_node_sequence.ipynb](DSA/Hard/2242_maximum_score_of_a_node_sequence.ipynb) |
+| 2246 | [Longest Path With Different Adjacent Characters](https://leetcode.com/problems/longest-path-with-different-adjacent-characters/) | [2246_longest_path_with_different_adjacent_characters.ipynb](DSA/Hard/2246_longest_path_with_different_adjacent_characters.ipynb) |
+| 2247 | [Maximum Cost of Trip With K Highways](https://leetcode.com/problems/maximum-cost-of-trip-with-k-highways/) | [2247_maximum_cost_of_trip_with_k_highways.ipynb](DSA/Hard/2247_maximum_cost_of_trip_with_k_highways.ipynb) |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | [2251_number_of_flowers_in_full_bloom.ipynb](DSA/Hard/2251_number_of_flowers_in_full_bloom.ipynb) |
 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | [2254_design_video_sharing_platform.ipynb](DSA/Hard/2254_design_video_sharing_platform.ipynb) |
 | 2258 | [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) | [2258_escape_the_spreading_fire.ipynb](DSA/Hard/2258_escape_the_spreading_fire.ipynb) |
