@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 2804 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 732 · SQL: 13 · Shell: 2
+**Tổng: 2824 notebook** — DSA/Easy: 833 · DSA/Medium: 1224 · DSA/Hard: 752 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2084,7 +2084,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 732 bài
+## DSA — Hard — 752 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2353,6 +2353,26 @@ Shell/                            bài Shell (Bash)
 | 1354 | [Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums/) | [1354_construct_target_array_with_multiple_sums.ipynb](DSA/Hard/1354_construct_target_array_with_multiple_sums.ipynb) |
 | 1359 | [Count All Valid Pickup and Delivery Options](https://leetcode.com/problems/count-all-valid-pickup-and-delivery-options/) | [1359_count_all_valid_pickup_and_delivery_options.ipynb](DSA/Hard/1359_count_all_valid_pickup_and_delivery_options.ipynb) |
 | 1363 | [Largest Multiple of Three](https://leetcode.com/problems/largest-multiple-of-three/) | [1363_largest_multiple_of_three.ipynb](DSA/Hard/1363_largest_multiple_of_three.ipynb) |
+| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | [2076_process_restricted_friend_requests.ipynb](DSA/Hard/2076_process_restricted_friend_requests.ipynb) |
+| 2081 | [Sum of k-Mirror Numbers](https://leetcode.com/problems/sum-of-k-mirror-numbers/) | [2081_sum_of_k_mirror_numbers.ipynb](DSA/Hard/2081_sum_of_k_mirror_numbers.ipynb) |
+| 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [2088_count_fertile_pyramids_in_a_land.ipynb](DSA/Hard/2088_count_fertile_pyramids_in_a_land.ipynb) |
+| 2092 | [Find All People With Secret](https://leetcode.com/problems/find-all-people-with-secret/) | [2092_find_all_people_with_secret.ipynb](DSA/Hard/2092_find_all_people_with_secret.ipynb) |
+| 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [2097_valid_arrangement_of_pairs.ipynb](DSA/Hard/2097_valid_arrangement_of_pairs.ipynb) |
+| 2102 | [Sequentially Ordinal Rank Tracker](https://leetcode.com/problems/sequentially-ordinal-rank-tracker/) | [2102_sequentially_ordinal_rank_tracker.ipynb](DSA/Hard/2102_sequentially_ordinal_rank_tracker.ipynb) |
+| 2106 | [Maximum Fruits Harvested After at Most K Steps](https://leetcode.com/problems/maximum-fruits-harvested-after-at-most-k-steps/) | [2106_maximum_fruits_harvested_after_at_most_k_steps.ipynb](DSA/Hard/2106_maximum_fruits_harvested_after_at_most_k_steps.ipynb) |
+| 2111 | [Minimum Operations to Make the Array K-Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-k-increasing/) | [2111_minimum_operations_to_make_the_array_k_increasing.ipynb](DSA/Hard/2111_minimum_operations_to_make_the_array_k_increasing.ipynb) |
+| 2117 | [Abbreviating the Product of a Range](https://leetcode.com/problems/abbreviating-the-product-of-a-range/) | [2117_abbreviating_the_product_of_a_range.ipynb](DSA/Hard/2117_abbreviating_the_product_of_a_range.ipynb) |
+| 2122 | [Recover the Original Array](https://leetcode.com/problems/recover-the-original-array/) | [2122_recover_the_original_array.ipynb](DSA/Hard/2122_recover_the_original_array.ipynb) |
+| 2123 | [Minimum Operations to Remove Adjacent Ones in Matrix](https://leetcode.com/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/) | [2123_minimum_operations_to_remove_adjacent_ones_in_matrix.ipynb](DSA/Hard/2123_minimum_operations_to_remove_adjacent_ones_in_matrix.ipynb) |
+| 2127 | [Maximum Employees to Be Invited to a Meeting](https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting/) | [2127_maximum_employees_to_be_invited_to_a_meeting.ipynb](DSA/Hard/2127_maximum_employees_to_be_invited_to_a_meeting.ipynb) |
+| 2132 | [Stamping the Grid](https://leetcode.com/problems/stamping-the-grid/) | [2132_stamping_the_grid.ipynb](DSA/Hard/2132_stamping_the_grid.ipynb) |
+| 2136 | [Earliest Possible Day of Full Bloom](https://leetcode.com/problems/earliest-possible-day-of-full-bloom/) | [2136_earliest_possible_day_of_full_bloom.ipynb](DSA/Hard/2136_earliest_possible_day_of_full_bloom.ipynb) |
+| 2141 | [Maximum Running Time of N Computers](https://leetcode.com/problems/maximum-running-time-of-n-computers/) | [2141_maximum_running_time_of_n_computers.ipynb](DSA/Hard/2141_maximum_running_time_of_n_computers.ipynb) |
+| 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | [2143_choose_numbers_from_two_arrays_in_range.ipynb](DSA/Hard/2143_choose_numbers_from_two_arrays_in_range.ipynb) |
+| 2147 | [Number of Ways to Divide a Long Corridor](https://leetcode.com/problems/number-of-ways-to-divide-a-long-corridor/) | [2147_number_of_ways_to_divide_a_long_corridor.ipynb](DSA/Hard/2147_number_of_ways_to_divide_a_long_corridor.ipynb) |
+| 2151 | [Maximum Good People Based on Statements](https://leetcode.com/problems/maximum-good-people-based-on-statements/) | [2151_maximum_good_people_based_on_statements.ipynb](DSA/Hard/2151_maximum_good_people_based_on_statements.ipynb) |
+| 2156 | [Find Substring With Given Hash Value](https://leetcode.com/problems/find-substring-with-given-hash-value/) | [2156_find_substring_with_given_hash_value.ipynb](DSA/Hard/2156_find_substring_with_given_hash_value.ipynb) |
+| 2157 | [Groups of Strings](https://leetcode.com/problems/groups-of-strings/) | [2157_groups_of_strings.ipynb](DSA/Hard/2157_groups_of_strings.ipynb) |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | [2251_number_of_flowers_in_full_bloom.ipynb](DSA/Hard/2251_number_of_flowers_in_full_bloom.ipynb) |
 | 2254 | [Design Video Sharing Platform](https://leetcode.com/problems/design-video-sharing-platform/) | [2254_design_video_sharing_platform.ipynb](DSA/Hard/2254_design_video_sharing_platform.ipynb) |
 | 2258 | [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) | [2258_escape_the_spreading_fire.ipynb](DSA/Hard/2258_escape_the_spreading_fire.ipynb) |
