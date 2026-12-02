@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3004 notebook** — DSA/Easy: 833 · DSA/Medium: 1324 · DSA/Hard: 832 · SQL: 13 · Shell: 2
+**Tổng: 3024 notebook** — DSA/Easy: 833 · DSA/Medium: 1344 · DSA/Hard: 832 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1324 bài
+## DSA — Medium — 1344 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2124,6 +2124,26 @@ Shell/                            bài Shell (Bash)
 | 2568 | [Minimum Impossible OR](https://leetcode.com/problems/minimum-impossible-or/) | [2568_minimum_impossible_or.ipynb](DSA/Medium/2568_minimum_impossible_or.ipynb) |
 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/) | [2571_minimum_operations_to_reduce_an_integer_to_0.ipynb](DSA/Medium/2571_minimum_operations_to_reduce_an_integer_to_0.ipynb) |
 | 2572 | [Count the Number of Square-Free Subsets](https://leetcode.com/problems/count-the-number-of-square-free-subsets/) | [2572_count_the_number_of_square_free_subsets.ipynb](DSA/Medium/2572_count_the_number_of_square_free_subsets.ipynb) |
+| 2575 | [Find the Divisibility Array of a String](https://leetcode.com/problems/find-the-divisibility-array-of-a-string/) | [2575_find_the_divisibility_array_of_a_string.ipynb](DSA/Medium/2575_find_the_divisibility_array_of_a_string.ipynb) |
+| 2576 | [Find the Maximum Number of Marked Indices](https://leetcode.com/problems/find-the-maximum-number-of-marked-indices/) | [2576_find_the_maximum_number_of_marked_indices.ipynb](DSA/Medium/2576_find_the_maximum_number_of_marked_indices.ipynb) |
+| 2579 | [Count Total Number of Colored Cells](https://leetcode.com/problems/count-total-number-of-colored-cells/) | [2579_count_total_number_of_colored_cells.ipynb](DSA/Medium/2579_count_total_number_of_colored_cells.ipynb) |
+| 2580 | [Count Ways to Group Overlapping Ranges](https://leetcode.com/problems/count-ways-to-group-overlapping-ranges/) | [2580_count_ways_to_group_overlapping_ranges.ipynb](DSA/Medium/2580_count_ways_to_group_overlapping_ranges.ipynb) |
+| 2583 | [Kth Largest Sum in a Binary Tree](https://leetcode.com/problems/kth-largest-sum-in-a-binary-tree/) | [2583_kth_largest_sum_in_a_binary_tree.ipynb](DSA/Medium/2583_kth_largest_sum_in_a_binary_tree.ipynb) |
+| 2587 | [Rearrange Array to Maximize Prefix Score](https://leetcode.com/problems/rearrange-array-to-maximize-prefix-score/) | [2587_rearrange_array_to_maximize_prefix_score.ipynb](DSA/Medium/2587_rearrange_array_to_maximize_prefix_score.ipynb) |
+| 2588 | [Count the Number of Beautiful Subarrays](https://leetcode.com/problems/count-the-number-of-beautiful-subarrays/) | [2588_count_the_number_of_beautiful_subarrays.ipynb](DSA/Medium/2588_count_the_number_of_beautiful_subarrays.ipynb) |
+| 2590 | [Design a Todo List](https://leetcode.com/problems/design-a-todo-list/) | [2590_design_a_todo_list.ipynb](DSA/Medium/2590_design_a_todo_list.ipynb) |
+| 2592 | [Maximize Greatness of an Array](https://leetcode.com/problems/maximize-greatness-of-an-array/) | [2592_maximize_greatness_of_an_array.ipynb](DSA/Medium/2592_maximize_greatness_of_an_array.ipynb) |
+| 2593 | [Find Score of an Array After Marking All Elements](https://leetcode.com/problems/find-score-of-an-array-after-marking-all-elements/) | [2593_find_score_of_an_array_after_marking_all_elements.ipynb](DSA/Medium/2593_find_score_of_an_array_after_marking_all_elements.ipynb) |
+| 2594 | [Minimum Time to Repair Cars](https://leetcode.com/problems/minimum-time-to-repair-cars/) | [2594_minimum_time_to_repair_cars.ipynb](DSA/Medium/2594_minimum_time_to_repair_cars.ipynb) |
+| 2596 | [Check Knight Tour Configuration](https://leetcode.com/problems/check-knight-tour-configuration/) | [2596_check_knight_tour_configuration.ipynb](DSA/Medium/2596_check_knight_tour_configuration.ipynb) |
+| 2597 | [The Number of Beautiful Subsets](https://leetcode.com/problems/the-number-of-beautiful-subsets/) | [2597_the_number_of_beautiful_subsets.ipynb](DSA/Medium/2597_the_number_of_beautiful_subsets.ipynb) |
+| 2598 | [Smallest Missing Non-negative Integer After Operations](https://leetcode.com/problems/smallest-missing-non-negative-integer-after-operations/) | [2598_smallest_missing_non_negative_integer_after_operations.ipynb](DSA/Medium/2598_smallest_missing_non_negative_integer_after_operations.ipynb) |
+| 2599 | [Make the Prefix Sum Non-negative](https://leetcode.com/problems/make-the-prefix-sum-non-negative/) | [2599_make_the_prefix_sum_non_negative.ipynb](DSA/Medium/2599_make_the_prefix_sum_non_negative.ipynb) |
+| 2601 | [Prime Subtraction Operation](https://leetcode.com/problems/prime-subtraction-operation/) | [2601_prime_subtraction_operation.ipynb](DSA/Medium/2601_prime_subtraction_operation.ipynb) |
+| 2602 | [Minimum Operations to Make All Array Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-all-array-elements-equal/) | [2602_minimum_operations_to_make_all_array_elements_equal.ipynb](DSA/Medium/2602_minimum_operations_to_make_all_array_elements_equal.ipynb) |
+| 2606 | [Find the Substring With Maximum Cost](https://leetcode.com/problems/find-the-substring-with-maximum-cost/) | [2606_find_the_substring_with_maximum_cost.ipynb](DSA/Medium/2606_find_the_substring_with_maximum_cost.ipynb) |
+| 2607 | [Make K-Subarray Sums Equal](https://leetcode.com/problems/make-k-subarray-sums-equal/) | [2607_make_k_subarray_sums_equal.ipynb](DSA/Medium/2607_make_k_subarray_sums_equal.ipynb) |
+| 2610 | [Convert an Array Into a 2D Array With Conditions](https://leetcode.com/problems/convert-an-array-into-a-2d-array-with-conditions/) | [2610_convert_an_array_into_a_2d_array_with_conditions.ipynb](DSA/Medium/2610_convert_an_array_into_a_2d_array_with_conditions.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
