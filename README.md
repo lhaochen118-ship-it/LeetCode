@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3380 notebook** — DSA/Easy: 833 · DSA/Medium: 1612 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3400 notebook** — DSA/Easy: 833 · DSA/Medium: 1632 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1612 bài
+## DSA — Medium — 1632 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2252,6 +2252,26 @@ Shell/                            bài Shell (Bash)
 | 3650 | [Minimum Cost Path with Edge Reversals](https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/) | [3650_minimum_cost_path_with_edge_reversals.ipynb](DSA/Medium/3650_minimum_cost_path_with_edge_reversals.ipynb) |
 | 3652 | [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) | [3652_best_time_to_buy_and_sell_stock_using_strategy.ipynb](DSA/Medium/3652_best_time_to_buy_and_sell_stock_using_strategy.ipynb) |
 | 3653 | [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) | [3653_xor_after_range_multiplication_queries_i.ipynb](DSA/Medium/3653_xor_after_range_multiplication_queries_i.ipynb) |
+| 3654 | [Minimum Sum After Divisible Sum Deletions](https://leetcode.com/problems/minimum-sum-after-divisible-sum-deletions/) | [3654_minimum_sum_after_divisible_sum_deletions.ipynb](DSA/Medium/3654_minimum_sum_after_divisible_sum_deletions.ipynb) |
+| 3656 | [Determine if a Simple Graph Exists](https://leetcode.com/problems/determine-if-a-simple-graph-exists/) | [3656_determine_if_a_simple_graph_exists.ipynb](DSA/Medium/3656_determine_if_a_simple_graph_exists.ipynb) |
+| 3659 | [Partition Array Into K-Distinct Groups](https://leetcode.com/problems/partition-array-into-k-distinct-groups/) | [3659_partition_array_into_k_distinct_groups.ipynb](DSA/Medium/3659_partition_array_into_k_distinct_groups.ipynb) |
+| 3660 | [Jump Game IX](https://leetcode.com/problems/jump-game-ix/) | [3660_jump_game_ix.ipynb](DSA/Medium/3660_jump_game_ix.ipynb) |
+| 3664 | [Two-Letter Card Game](https://leetcode.com/problems/two-letter-card-game/) | [3664_two_letter_card_game.ipynb](DSA/Medium/3664_two_letter_card_game.ipynb) |
+| 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | [3665_twisted_mirror_path_count.ipynb](DSA/Medium/3665_twisted_mirror_path_count.ipynb) |
+| 3669 | [Balanced K-Factor Decomposition](https://leetcode.com/problems/balanced-k-factor-decomposition/) | [3669_balanced_k_factor_decomposition.ipynb](DSA/Medium/3669_balanced_k_factor_decomposition.ipynb) |
+| 3670 | [Maximum Product of Two Integers With No Common Bits](https://leetcode.com/problems/maximum-product-of-two-integers-with-no-common-bits/) | [3670_maximum_product_of_two_integers_with_no_common_bits.ipynb](DSA/Medium/3670_maximum_product_of_two_integers_with_no_common_bits.ipynb) |
+| 3672 | [Sum of Weighted Modes in Subarrays](https://leetcode.com/problems/sum-of-weighted-modes-in-subarrays/) | [3672_sum_of_weighted_modes_in_subarrays.ipynb](DSA/Medium/3672_sum_of_weighted_modes_in_subarrays.ipynb) |
+| 3675 | [Minimum Operations to Transform String](https://leetcode.com/problems/minimum-operations-to-transform-string/) | [3675_minimum_operations_to_transform_string.ipynb](DSA/Medium/3675_minimum_operations_to_transform_string.ipynb) |
+| 3676 | [Count Bowl Subarrays](https://leetcode.com/problems/count-bowl-subarrays/) | [3676_count_bowl_subarrays.ipynb](DSA/Medium/3676_count_bowl_subarrays.ipynb) |
+| 3679 | [Minimum Discards to Balance Inventory](https://leetcode.com/problems/minimum-discards-to-balance-inventory/) | [3679_minimum_discards_to_balance_inventory.ipynb](DSA/Medium/3679_minimum_discards_to_balance_inventory.ipynb) |
+| 3680 | [Generate Schedule](https://leetcode.com/problems/generate-schedule/) | [3680_generate_schedule.ipynb](DSA/Medium/3680_generate_schedule.ipynb) |
+| 3682 | [Minimum Index Sum of Common Elements](https://leetcode.com/problems/minimum-index-sum-of-common-elements/) | [3682_minimum_index_sum_of_common_elements.ipynb](DSA/Medium/3682_minimum_index_sum_of_common_elements.ipynb) |
+| 3685 | [Subsequence Sum After Capping Elements](https://leetcode.com/problems/subsequence-sum-after-capping-elements/) | [3685_subsequence_sum_after_capping_elements.ipynb](DSA/Medium/3685_subsequence_sum_after_capping_elements.ipynb) |
+| 3689 | [Maximum Total Subarray Value I](https://leetcode.com/problems/maximum-total-subarray-value-i/) | [3689_maximum_total_subarray_value_i.ipynb](DSA/Medium/3689_maximum_total_subarray_value_i.ipynb) |
+| 3690 | [Split and Merge Array Transformation](https://leetcode.com/problems/split-and-merge-array-transformation/) | [3690_split_and_merge_array_transformation.ipynb](DSA/Medium/3690_split_and_merge_array_transformation.ipynb) |
+| 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | [3693_climbing_stairs_ii.ipynb](DSA/Medium/3693_climbing_stairs_ii.ipynb) |
+| 3694 | [Distinct Points Reachable After Substring Removal](https://leetcode.com/problems/distinct-points-reachable-after-substring-removal/) | [3694_distinct_points_reachable_after_substring_removal.ipynb](DSA/Medium/3694_distinct_points_reachable_after_substring_removal.ipynb) |
+| 3698 | [Split Array With Minimum Difference](https://leetcode.com/problems/split-array-with-minimum-difference/) | [3698_split_array_with_minimum_difference.ipynb](DSA/Medium/3698_split_array_with_minimum_difference.ipynb) |
 | 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | [3702_longest_subsequence_with_non_zero_bitwise_xor.ipynb](DSA/Medium/3702_longest_subsequence_with_non_zero_bitwise_xor.ipynb) |
 | 3703 | [Remove K-Balanced Substrings](https://leetcode.com/problems/remove-k-balanced-substrings/) | [3703_remove_k_balanced_substrings.ipynb](DSA/Medium/3703_remove_k_balanced_substrings.ipynb) |
 | 3706 | [Maximum Distance Between Unequal Words in Array II](https://leetcode.com/problems/maximum-distance-between-unequal-words-in-array-ii/) | [3706_maximum_distance_between_unequal_words_in_array_ii.ipynb](DSA/Medium/3706_maximum_distance_between_unequal_words_in_array_ii.ipynb) |
