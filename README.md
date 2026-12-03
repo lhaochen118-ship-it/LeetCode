@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3280 notebook** — DSA/Easy: 833 · DSA/Medium: 1512 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3300 notebook** — DSA/Easy: 833 · DSA/Medium: 1532 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1512 bài
+## DSA — Medium — 1532 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2222,6 +2222,26 @@ Shell/                            bài Shell (Bash)
 | 3784 | [Minimum Deletion Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-deletion-cost-to-make-all-characters-equal/) | [3784_minimum_deletion_cost_to_make_all_characters_equal.ipynb](DSA/Medium/3784_minimum_deletion_cost_to_make_all_characters_equal.ipynb) |
 | 3787 | [Find Diameter Endpoints of a Tree](https://leetcode.com/problems/find-diameter-endpoints-of-a-tree/) | [3787_find_diameter_endpoints_of_a_tree.ipynb](DSA/Medium/3787_find_diameter_endpoints_of_a_tree.ipynb) |
 | 3788 | [Maximum Score of a Split](https://leetcode.com/problems/maximum-score-of-a-split/) | [3788_maximum_score_of_a_split.ipynb](DSA/Medium/3788_maximum_score_of_a_split.ipynb) |
+| 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | [3789_minimum_cost_to_acquire_required_items.ipynb](DSA/Medium/3789_minimum_cost_to_acquire_required_items.ipynb) |
+| 3790 | [Smallest All-Ones Multiple](https://leetcode.com/problems/smallest-all-ones-multiple/) | [3790_smallest_all_ones_multiple.ipynb](DSA/Medium/3790_smallest_all_ones_multiple.ipynb) |
+| 3792 | [Sum of Increasing Product Blocks](https://leetcode.com/problems/sum-of-increasing-product-blocks/) | [3792_sum_of_increasing_product_blocks.ipynb](DSA/Medium/3792_sum_of_increasing_product_blocks.ipynb) |
+| 3795 | [Minimum Subarray Length With Distinct Sum At Least K](https://leetcode.com/problems/minimum-subarray-length-with-distinct-sum-at-least-k/) | [3795_minimum_subarray_length_with_distinct_sum_at_least_k.ipynb](DSA/Medium/3795_minimum_subarray_length_with_distinct_sum_at_least_k.ipynb) |
+| 3796 | [Find Maximum Value in a Constrained Sequence](https://leetcode.com/problems/find-maximum-value-in-a-constrained-sequence/) | [3796_find_maximum_value_in_a_constrained_sequence.ipynb](DSA/Medium/3796_find_maximum_value_in_a_constrained_sequence.ipynb) |
+| 3799 | [Word Squares II](https://leetcode.com/problems/word-squares-ii/) | [3799_word_squares_ii.ipynb](DSA/Medium/3799_word_squares_ii.ipynb) |
+| 3800 | [Minimum Cost to Make Two Binary Strings Equal](https://leetcode.com/problems/minimum-cost-to-make-two-binary-strings-equal/) | [3800_minimum_cost_to_make_two_binary_strings_equal.ipynb](DSA/Medium/3800_minimum_cost_to_make_two_binary_strings_equal.ipynb) |
+| 3804 | [Number of Centered Subarrays](https://leetcode.com/problems/number-of-centered-subarrays/) | [3804_number_of_centered_subarrays.ipynb](DSA/Medium/3804_number_of_centered_subarrays.ipynb) |
+| 3805 | [Count Caesar Cipher Pairs](https://leetcode.com/problems/count-caesar-cipher-pairs/) | [3805_count_caesar_cipher_pairs.ipynb](DSA/Medium/3805_count_caesar_cipher_pairs.ipynb) |
+| 3807 | [Minimum Cost to Repair Edges to Traverse a Graph](https://leetcode.com/problems/minimum-cost-to-repair-edges-to-traverse-a-graph/) | [3807_minimum_cost_to_repair_edges_to_traverse_a_graph.ipynb](DSA/Medium/3807_minimum_cost_to_repair_edges_to_traverse_a_graph.ipynb) |
+| 3809 | [Best Reachable Tower](https://leetcode.com/problems/best-reachable-tower/) | [3809_best_reachable_tower.ipynb](DSA/Medium/3809_best_reachable_tower.ipynb) |
+| 3810 | [Minimum Operations to Reach Target Array](https://leetcode.com/problems/minimum-operations-to-reach-target-array/) | [3810_minimum_operations_to_reach_target_array.ipynb](DSA/Medium/3810_minimum_operations_to_reach_target_array.ipynb) |
+| 3811 | [Number of Alternating XOR Partitions](https://leetcode.com/problems/number-of-alternating-xor-partitions/) | [3811_number_of_alternating_xor_partitions.ipynb](DSA/Medium/3811_number_of_alternating_xor_partitions.ipynb) |
+| 3814 | [Maximum Capacity Within Budget](https://leetcode.com/problems/maximum-capacity-within-budget/) | [3814_maximum_capacity_within_budget.ipynb](DSA/Medium/3814_maximum_capacity_within_budget.ipynb) |
+| 3815 | [Design Auction System](https://leetcode.com/problems/design-auction-system/) | [3815_design_auction_system.ipynb](DSA/Medium/3815_design_auction_system.ipynb) |
+| 3817 | [Good Indices in a Digit String](https://leetcode.com/problems/good-indices-in-a-digit-string/) | [3817_good_indices_in_a_digit_string.ipynb](DSA/Medium/3817_good_indices_in_a_digit_string.ipynb) |
+| 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | [3818_minimum_prefix_removal_to_make_array_strictly_increasing.ipynb](DSA/Medium/3818_minimum_prefix_removal_to_make_array_strictly_increasing.ipynb) |
+| 3819 | [Rotate Non Negative Elements](https://leetcode.com/problems/rotate-non-negative-elements/) | [3819_rotate_non_negative_elements.ipynb](DSA/Medium/3819_rotate_non_negative_elements.ipynb) |
+| 3820 | [Pythagorean Distance Nodes in a Tree](https://leetcode.com/problems/pythagorean-distance-nodes-in-a-tree/) | [3820_pythagorean_distance_nodes_in_a_tree.ipynb](DSA/Medium/3820_pythagorean_distance_nodes_in_a_tree.ipynb) |
+| 3822 | [Design Order Management System](https://leetcode.com/problems/design-order-management-system/) | [3822_design_order_management_system.ipynb](DSA/Medium/3822_design_order_management_system.ipynb) |
 | 3824 | [Minimum K to Reduce Array Within Limit](https://leetcode.com/problems/minimum-k-to-reduce-array-within-limit/) | [3824_minimum_k_to_reduce_array_within_limit.ipynb](DSA/Medium/3824_minimum_k_to_reduce_array_within_limit.ipynb) |
 | 3825 | [Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND](https://leetcode.com/problems/longest-strictly-increasing-subsequence-with-non-zero-bitwise-and/) | [3825_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and.ipynb](DSA/Medium/3825_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and.ipynb) |
 | 3828 | [Final Element After Subarray Deletions](https://leetcode.com/problems/final-element-after-subarray-deletions/) | [3828_final_element_after_subarray_deletions.ipynb](DSA/Medium/3828_final_element_after_subarray_deletions.ipynb) |
