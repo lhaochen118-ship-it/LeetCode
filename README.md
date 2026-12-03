@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3600 notebook** — DSA/Easy: 833 · DSA/Medium: 1832 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3622 notebook** — DSA/Easy: 833 · DSA/Medium: 1854 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1832 bài
+## DSA — Medium — 1854 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2312,6 +2312,28 @@ Shell/                            bài Shell (Bash)
 | 3048 | [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) | [3048_earliest_second_to_mark_indices_i.ipynb](DSA/Medium/3048_earliest_second_to_mark_indices_i.ipynb) |
 | 3063 | [Linked List Frequency](https://leetcode.com/problems/linked-list-frequency/) | [3063_linked_list_frequency.ipynb](DSA/Medium/3063_linked_list_frequency.ipynb) |
 | 3064 | [Guess the Number Using Bitwise Questions I](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-i/) | [3064_guess_the_number_using_bitwise_questions_i.ipynb](DSA/Medium/3064_guess_the_number_using_bitwise_questions_i.ipynb) |
+| 3296 | [Minimum Number of Seconds to Make Mountain Height Zero](https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/) | [3296_minimum_number_of_seconds_to_make_mountain_height_zero.ipynb](DSA/Medium/3296_minimum_number_of_seconds_to_make_mountain_height_zero.ipynb) |
+| 3297 | [Count Substrings That Can Be Rearranged to Contain a String I](https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | [3297_count_substrings_that_can_be_rearranged_to_contain_a_string_i.ipynb](DSA/Medium/3297_count_substrings_that_can_be_rearranged_to_contain_a_string_i.ipynb) |
+| 3301 | [Maximize the Total Height of Unique Towers](https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/) | [3301_maximize_the_total_height_of_unique_towers.ipynb](DSA/Medium/3301_maximize_the_total_height_of_unique_towers.ipynb) |
+| 3302 | [Find the Lexicographically Smallest Valid Sequence](https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/) | [3302_find_the_lexicographically_smallest_valid_sequence.ipynb](DSA/Medium/3302_find_the_lexicographically_smallest_valid_sequence.ipynb) |
+| 3305 | [Count of Substrings Containing Every Vowel and K Consonants I](https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-i/) | [3305_count_of_substrings_containing_every_vowel_and_k_consonants_i.ipynb](DSA/Medium/3305_count_of_substrings_containing_every_vowel_and_k_consonants_i.ipynb) |
+| 3306 | [Count of Substrings Containing Every Vowel and K Consonants II](https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-ii/) | [3306_count_of_substrings_containing_every_vowel_and_k_consonants_ii.ipynb](DSA/Medium/3306_count_of_substrings_containing_every_vowel_and_k_consonants_ii.ipynb) |
+| 3309 | [Maximum Possible Number by Binary Concatenation](https://leetcode.com/problems/maximum-possible-number-by-binary-concatenation/) | [3309_maximum_possible_number_by_binary_concatenation.ipynb](DSA/Medium/3309_maximum_possible_number_by_binary_concatenation.ipynb) |
+| 3310 | [Remove Methods From Project](https://leetcode.com/problems/remove-methods-from-project/) | [3310_remove_methods_from_project.ipynb](DSA/Medium/3310_remove_methods_from_project.ipynb) |
+| 3315 | [Construct the Minimum Bitwise Array II](https://leetcode.com/problems/construct-the-minimum-bitwise-array-ii/) | [3315_construct_the_minimum_bitwise_array_ii.ipynb](DSA/Medium/3315_construct_the_minimum_bitwise_array_ii.ipynb) |
+| 3316 | [Find Maximum Removals From Source String](https://leetcode.com/problems/find-maximum-removals-from-source-string/) | [3316_find_maximum_removals_from_source_string.ipynb](DSA/Medium/3316_find_maximum_removals_from_source_string.ipynb) |
+| 3319 | [K-th Largest Perfect Subtree Size in Binary Tree](https://leetcode.com/problems/k-th-largest-perfect-subtree-size-in-binary-tree/) | [3319_k_th_largest_perfect_subtree_size_in_binary_tree.ipynb](DSA/Medium/3319_k_th_largest_perfect_subtree_size_in_binary_tree.ipynb) |
+| 3323 | [Minimize Connected Groups by Inserting Interval](https://leetcode.com/problems/minimize-connected-groups-by-inserting-interval/) | [3323_minimize_connected_groups_by_inserting_interval.ipynb](DSA/Medium/3323_minimize_connected_groups_by_inserting_interval.ipynb) |
+| 3324 | [Find the Sequence of Strings Appeared on the Screen](https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen/) | [3324_find_the_sequence_of_strings_appeared_on_the_screen.ipynb](DSA/Medium/3324_find_the_sequence_of_strings_appeared_on_the_screen.ipynb) |
+| 3325 | [Count Substrings With K-Frequency Characters I](https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/) | [3325_count_substrings_with_k_frequency_characters_i.ipynb](DSA/Medium/3325_count_substrings_with_k_frequency_characters_i.ipynb) |
+| 3326 | [Minimum Division Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-division-operations-to-make-array-non-decreasing/) | [3326_minimum_division_operations_to_make_array_non_decreasing.ipynb](DSA/Medium/3326_minimum_division_operations_to_make_array_non_decreasing.ipynb) |
+| 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [3331_find_subtree_sizes_after_changes.ipynb](DSA/Medium/3331_find_subtree_sizes_after_changes.ipynb) |
+| 3332 | [Maximum Points Tourist Can Earn](https://leetcode.com/problems/maximum-points-tourist-can-earn/) | [3332_maximum_points_tourist_can_earn.ipynb](DSA/Medium/3332_maximum_points_tourist_can_earn.ipynb) |
+| 3334 | [Find the Maximum Factor Score of Array](https://leetcode.com/problems/find-the-maximum-factor-score-of-array/) | [3334_find_the_maximum_factor_score_of_array.ipynb](DSA/Medium/3334_find_the_maximum_factor_score_of_array.ipynb) |
+| 3335 | [Total Characters in String After Transformations I](https://leetcode.com/problems/total-characters-in-string-after-transformations-i/) | [3335_total_characters_in_string_after_transformations_i.ipynb](DSA/Medium/3335_total_characters_in_string_after_transformations_i.ipynb) |
+| 3339 | [Find the Number of K-Even Arrays](https://leetcode.com/problems/find-the-number-of-k-even-arrays/) | [3339_find_the_number_of_k_even_arrays.ipynb](DSA/Medium/3339_find_the_number_of_k_even_arrays.ipynb) |
+| 3341 | [Find Minimum Time to Reach Last Room I](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-i/) | [3341_find_minimum_time_to_reach_last_room_i.ipynb](DSA/Medium/3341_find_minimum_time_to_reach_last_room_i.ipynb) |
+| 3342 | [Find Minimum Time to Reach Last Room II](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii/) | [3342_find_minimum_time_to_reach_last_room_ii.ipynb](DSA/Medium/3342_find_minimum_time_to_reach_last_room_ii.ipynb) |
 | 3344 | [Maximum Sized Array](https://leetcode.com/problems/maximum-sized-array/) | [3344_maximum_sized_array.ipynb](DSA/Medium/3344_maximum_sized_array.ipynb) |
 | 3346 | [Maximum Frequency of an Element After Performing Operations I](https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i/) | [3346_maximum_frequency_of_an_element_after_performing_operations_i.ipynb](DSA/Medium/3346_maximum_frequency_of_an_element_after_performing_operations_i.ipynb) |
 | 3350 | [Adjacent Increasing Subarrays Detection II](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii/) | [3350_adjacent_increasing_subarrays_detection_ii.ipynb](DSA/Medium/3350_adjacent_increasing_subarrays_detection_ii.ipynb) |
