@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3069 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 867 · SQL: 13 · Shell: 2
+**Tổng: 3079 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 877 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2214,7 +2214,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 867 bài
+## DSA — Hard — 877 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2518,6 +2518,16 @@ Shell/                            bài Shell (Bash)
 | 1521 | [Find a Value of a Mysterious Function Closest to Target](https://leetcode.com/problems/find-a-value-of-a-mysterious-function-closest-to-target/) | [1521_find_a_value_of_a_mysterious_function_closest_to_target.ipynb](DSA/Hard/1521_find_a_value_of_a_mysterious_function_closest_to_target.ipynb) |
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | [1526_minimum_number_of_increments_on_subarrays_to_form_a_target_array.ipynb](DSA/Hard/1526_minimum_number_of_increments_on_subarrays_to_form_a_target_array.ipynb) |
 | 1531 | [String Compression II](https://leetcode.com/problems/string-compression-ii/) | [1531_string_compression_ii.ipynb](DSA/Hard/1531_string_compression_ii.ipynb) |
+| 1537 | [Get the Maximum Score](https://leetcode.com/problems/get-the-maximum-score/) | [1537_get_the_maximum_score.ipynb](DSA/Hard/1537_get_the_maximum_score.ipynb) |
+| 1542 | [Find Longest Awesome Substring](https://leetcode.com/problems/find-longest-awesome-substring/) | [1542_find_longest_awesome_substring.ipynb](DSA/Hard/1542_find_longest_awesome_substring.ipynb) |
+| 1547 | [Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) | [1547_minimum_cost_to_cut_a_stick.ipynb](DSA/Hard/1547_minimum_cost_to_cut_a_stick.ipynb) |
+| 1548 | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | [1548_the_most_similar_path_in_a_graph.ipynb](DSA/Hard/1548_the_most_similar_path_in_a_graph.ipynb) |
+| 1553 | [Minimum Number of Days to Eat N Oranges](https://leetcode.com/problems/minimum-number-of-days-to-eat-n-oranges/) | [1553_minimum_number_of_days_to_eat_n_oranges.ipynb](DSA/Hard/1553_minimum_number_of_days_to_eat_n_oranges.ipynb) |
+| 1563 | [Stone Game V](https://leetcode.com/problems/stone-game-v/) | [1563_stone_game_v.ipynb](DSA/Hard/1563_stone_game_v.ipynb) |
+| 1568 | [Minimum Number of Days to Disconnect Island](https://leetcode.com/problems/minimum-number-of-days-to-disconnect-island/) | [1568_minimum_number_of_days_to_disconnect_island.ipynb](DSA/Hard/1568_minimum_number_of_days_to_disconnect_island.ipynb) |
+| 1569 | [Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | [1569_number_of_ways_to_reorder_array_to_get_same_bst.ipynb](DSA/Hard/1569_number_of_ways_to_reorder_array_to_get_same_bst.ipynb) |
+| 1575 | [Count All Possible Routes](https://leetcode.com/problems/count-all-possible-routes/) | [1575_count_all_possible_routes.ipynb](DSA/Hard/1575_count_all_possible_routes.ipynb) |
+| 1579 | [Remove Max Number of Edges to Keep Graph Fully Traversable](https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/) | [1579_remove_max_number_of_edges_to_keep_graph_fully_traversable.ipynb](DSA/Hard/1579_remove_max_number_of_edges_to_keep_graph_fully_traversable.ipynb) |
 | 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | [1782_count_pairs_of_nodes.ipynb](DSA/Hard/1782_count_pairs_of_nodes.ipynb) |
 | 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | [1787_make_the_xor_of_all_segments_equal_to_zero.ipynb](DSA/Hard/1787_make_the_xor_of_all_segments_equal_to_zero.ipynb) |
 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | [1788_maximize_the_beauty_of_the_garden.ipynb](DSA/Hard/1788_maximize_the_beauty_of_the_garden.ipynb) |

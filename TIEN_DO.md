@@ -1267,3 +1267,13 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
  Bỏ qua 1411 (Hard): doocs chưa có đề.
 - Số đếm sau đợt: DSA 3.054 (Easy 833 · Medium 1354 · Hard 867), SQL 13, Shell 2 → README 3.069 = số file; Excel 3.054 "Đã có notebook" ở sheet DSA (3.069 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1411, 1537, 1542, 1547, 1548, 1553, 1563, 1568, 1569, 1575, 1579, 1585, 1591, 1595, 1601, 1606, 1610, 1611, 1617, 1622. Còn 53 bài Hard chưa có.
+
+### Đợt Hard tăng 10 (nhóm Hard, tính từ đầu danh sách, ID tăng dần) — 03/12/2026
+
+- Đã xong (Hard): 1537, 1542, 1547, 1548, 1553, 1563, 1568, 1569, 1575, 1579
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đợt hard_tang_10 gồm 10 bài Hard (1537, 1542, 1547, 1548, 1553, 1563, 1568, 1569, 1575, 1579), tất cả đã chạy sạch và qua check_nb. Bài 1548 là bài Premium nên không có trong repo doocs với chữ ký đầy đủ: chữ ký `mostSimilar(self, n, roads, names, targetPath) -> List[int]` được nhớ từ LeetCode (cần đối chiếu lại), "khoảng cách chỉnh sửa" được hiểu là số vị trí tên khác nhau vì hai đường cùng độ dài (khớp cả ba ví dụ), và vì đề cho phép nhiều đáp án nên notebook dùng hàm kiểm tra (hợp lệ + tối ưu) thay vì so sánh mảng mẫu. Các ví dụ do chính notebook tự dựng (cần đối chiếu với đề gốc): 1568 với `[[1,0,1]]` -> 0, `[[1]]` -> 1, `[[1,1,1]]` -> 1; 1579 với `n=2, [[3,1,2]]` -> 0 và tam giác loại 3 -> 1; một số bảng kiểm tay nhỏ ở 1547, 1553, 1569 (ví dụ n=1..12 của 1553, `[2,3,1,4]` của 1569). Lưu ý đề 1569 yêu cầu trừ đi hoán vị gốc (đáp án là số cách khác, ví dụ `[1,2,3]` -> 0), 1568 chứng minh đáp án chỉ có thể là 0, 1 hoặc 2, còn 1553 chỉ khả thi nhờ số trạng thái đạt được cỡ O(log^2 n) và dùng công thức "ăn n mod k quả rồi chia". Các bài có bộ mô phỏng/đối chiếu brute force theo thiết kế thay vì giao diện tương tác: 1547 (mô phỏng thứ tự cắt), 1548 (checker đường đi), 1575 (liệt kê tuyến). Không có bài nào bị bỏ qua trong đợt này vì đề lệch độ khó; mọi ví dụ của đề đều khớp với đầu ra của lời giải.
+ Bỏ qua 1411 (Hard): doocs chưa có đề.
+- Số đếm sau đợt: DSA 3.064 (Easy 833 · Medium 1354 · Hard 877), SQL 13, Shell 2 → README 3.079 = số file; Excel 3.064 "Đã có notebook" ở sheet DSA (3.079 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1411, 1585, 1591, 1595, 1601, 1606, 1610, 1611, 1617, 1622, 1627, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675. Còn 43 bài Hard chưa có.
