@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3207 notebook** — DSA/Easy: 833 · DSA/Medium: 1472 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3226 notebook** — DSA/Easy: 833 · DSA/Medium: 1491 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1472 bài
+## DSA — Medium — 1491 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2252,6 +2252,25 @@ Shell/                            bài Shell (Bash)
 | 3909 | [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts/) | [3909_compare_sums_of_bitonic_parts.ipynb](DSA/Medium/3909_compare_sums_of_bitonic_parts.ipynb) |
 | 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency/) | [3913_sort_vowels_by_frequency.ipynb](DSA/Medium/3913_sort_vowels_by_frequency.ipynb) |
 | 3914 | [Minimum Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/) | [3914_minimum_operations_to_make_array_non_decreasing.ipynb](DSA/Medium/3914_minimum_operations_to_make_array_non_decreasing.ipynb) |
+| 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse/) | [3918_sum_of_primes_between_number_and_its_reverse.ipynb](DSA/Medium/3918_sum_of_primes_between_number_and_its_reverse.ipynb) |
+| 3922 | [Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/) | [3922_minimum_flips_to_make_binary_string_coherent.ipynb](DSA/Medium/3922_minimum_flips_to_make_binary_string_coherent.ipynb) |
+| 3923 | [Minimum Generations to Target Point](https://leetcode.com/problems/minimum-generations-to-target-point/) | [3923_minimum_generations_to_target_point.ipynb](DSA/Medium/3923_minimum_generations_to_target_point.ipynb) |
+| 3926 | [Count Valid Word Occurrences](https://leetcode.com/problems/count-valid-word-occurrences/) | [3926_count_valid_word_occurrences.ipynb](DSA/Medium/3926_count_valid_word_occurrences.ipynb) |
+| 3927 | [Minimize Array Sum Using Divisible Replacements](https://leetcode.com/problems/minimize-array-sum-using-divisible-replacements/) | [3927_minimize_array_sum_using_divisible_replacements.ipynb](DSA/Medium/3927_minimize_array_sum_using_divisible_replacements.ipynb) |
+| 3932 | [Count K-th Roots in a Range](https://leetcode.com/problems/count-k-th-roots-in-a-range/) | [3932_count_k_th_roots_in_a_range.ipynb](DSA/Medium/3932_count_k_th_roots_in_a_range.ipynb) |
+| 3933 | [Largest Local Values in a Matrix II](https://leetcode.com/problems/largest-local-values-in-a-matrix-ii/) | [3933_largest_local_values_in_a_matrix_ii.ipynb](DSA/Medium/3933_largest_local_values_in_a_matrix_ii.ipynb) |
+| 3935 | [Power Update After K-th Largest Insertion I](https://leetcode.com/problems/power-update-after-k-th-largest-insertion-i/) | [3935_power_update_after_k_th_largest_insertion_i.ipynb](DSA/Medium/3935_power_update_after_k_th_largest_insertion_i.ipynb) |
+| 3937 | [Minimum Operations to Make Array Modulo Alternating I](https://leetcode.com/problems/minimum-operations-to-make-array-modulo-alternating-i/) | [3937_minimum_operations_to_make_array_modulo_alternating_i.ipynb](DSA/Medium/3937_minimum_operations_to_make_array_modulo_alternating_i.ipynb) |
+| 3938 | [Maximum Path Intersection Sum in a Grid](https://leetcode.com/problems/maximum-path-intersection-sum-in-a-grid/) | [3938_maximum_path_intersection_sum_in_a_grid.ipynb](DSA/Medium/3938_maximum_path_intersection_sum_in_a_grid.ipynb) |
+| 3941 | [Password Strength](https://leetcode.com/problems/password-strength/) | [3941_password_strength.ipynb](DSA/Medium/3941_password_strength.ipynb) |
+| 3942 | [Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | [3942_minimum_operations_to_sort_a_permutation.ipynb](DSA/Medium/3942_minimum_operations_to_sort_a_permutation.ipynb) |
+| 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [3946_maximum_number_of_items_from_sale_i.ipynb](DSA/Medium/3946_maximum_number_of_items_from_sale_i.ipynb) |
+| 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [3947_maximum_number_of_items_from_sale_ii.ipynb](DSA/Medium/3947_maximum_number_of_items_from_sale_ii.ipynb) |
+| 3951 | [Minimum Energy to Maintain Brightness](https://leetcode.com/problems/minimum-energy-to-maintain-brightness/) | [3951_minimum_energy_to_maintain_brightness.ipynb](DSA/Medium/3951_minimum_energy_to_maintain_brightness.ipynb) |
+| 3952 | [Maximum Total Value of Covered Indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/) | [3952_maximum_total_value_of_covered_indices.ipynb](DSA/Medium/3952_maximum_total_value_of_covered_indices.ipynb) |
+| 3955 | [Valid Binary Strings With Cost Limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/) | [3955_valid_binary_strings_with_cost_limit.ipynb](DSA/Medium/3955_valid_binary_strings_with_cost_limit.ipynb) |
+| 3958 | [Minimum Cost to Split into Ones II](https://leetcode.com/problems/minimum-cost-to-split-into-ones-ii/) | [3958_minimum_cost_to_split_into_ones_ii.ipynb](DSA/Medium/3958_minimum_cost_to_split_into_ones_ii.ipynb) |
+| 3960 | [Frequency Balance Subarray](https://leetcode.com/problems/frequency-balance-subarray/) | [3960_frequency_balance_subarray.ipynb](DSA/Medium/3960_frequency_balance_subarray.ipynb) |
 | 3961 | [Maximize Sum of Device Ratings](https://leetcode.com/problems/maximize-sum-of-device-ratings/) | [3961_maximize_sum_of_device_ratings.ipynb](DSA/Medium/3961_maximize_sum_of_device_ratings.ipynb) |
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [3964_minimum_lights_to_illuminate_a_road.ipynb](DSA/Medium/3964_minimum_lights_to_illuminate_a_road.ipynb) |
 | 3965 | [Finish Time of Tasks I](https://leetcode.com/problems/finish-time-of-tasks-i/) | [3965_finish_time_of_tasks_i.ipynb](DSA/Medium/3965_finish_time_of_tasks_i.ipynb) |
