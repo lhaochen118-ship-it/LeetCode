@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3089 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3108 notebook** — DSA/Easy: 833 · DSA/Medium: 1373 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1354 bài
+## DSA — Medium — 1373 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2154,6 +2154,25 @@ Shell/                            bài Shell (Bash)
 | 2653 | [Sliding Subarray Beauty](https://leetcode.com/problems/sliding-subarray-beauty/) | [2653_sliding_subarray_beauty.ipynb](DSA/Medium/2653_sliding_subarray_beauty.ipynb) |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | [2654_minimum_number_of_operations_to_make_all_array_elements_equal_to_1.ipynb](DSA/Medium/2654_minimum_number_of_operations_to_make_all_array_elements_equal_to_1.ipynb) |
 | 2655 | [Find Maximal Uncovered Ranges](https://leetcode.com/problems/find-maximal-uncovered-ranges/) | [2655_find_maximal_uncovered_ranges.ipynb](DSA/Medium/2655_find_maximal_uncovered_ranges.ipynb) |
+| 2657 | [Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | [2657_find_the_prefix_common_array_of_two_arrays.ipynb](DSA/Medium/2657_find_the_prefix_common_array_of_two_arrays.ipynb) |
+| 2658 | [Maximum Number of Fish in a Grid](https://leetcode.com/problems/maximum-number-of-fish-in-a-grid/) | [2658_maximum_number_of_fish_in_a_grid.ipynb](DSA/Medium/2658_maximum_number_of_fish_in_a_grid.ipynb) |
+| 2661 | [First Completely Painted Row or Column](https://leetcode.com/problems/first-completely-painted-row-or-column/) | [2661_first_completely_painted_row_or_column.ipynb](DSA/Medium/2661_first_completely_painted_row_or_column.ipynb) |
+| 2662 | [Minimum Cost of a Path With Special Roads](https://leetcode.com/problems/minimum-cost-of-a-path-with-special-roads/) | [2662_minimum_cost_of_a_path_with_special_roads.ipynb](DSA/Medium/2662_minimum_cost_of_a_path_with_special_roads.ipynb) |
+| 2671 | [Frequency Tracker](https://leetcode.com/problems/frequency-tracker/) | [2671_frequency_tracker.ipynb](DSA/Medium/2671_frequency_tracker.ipynb) |
+| 2672 | [Number of Adjacent Elements With the Same Color](https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color/) | [2672_number_of_adjacent_elements_with_the_same_color.ipynb](DSA/Medium/2672_number_of_adjacent_elements_with_the_same_color.ipynb) |
+| 2673 | [Make Costs of Paths Equal in a Binary Tree](https://leetcode.com/problems/make-costs-of-paths-equal-in-a-binary-tree/) | [2673_make_costs_of_paths_equal_in_a_binary_tree.ipynb](DSA/Medium/2673_make_costs_of_paths_equal_in_a_binary_tree.ipynb) |
+| 2674 | [Split a Circular Linked List](https://leetcode.com/problems/split-a-circular-linked-list/) | [2674_split_a_circular_linked_list.ipynb](DSA/Medium/2674_split_a_circular_linked_list.ipynb) |
+| 2679 | [Sum in a Matrix](https://leetcode.com/problems/sum-in-a-matrix/) | [2679_sum_in_a_matrix.ipynb](DSA/Medium/2679_sum_in_a_matrix.ipynb) |
+| 2680 | [Maximum OR](https://leetcode.com/problems/maximum-or/) | [2680_maximum_or.ipynb](DSA/Medium/2680_maximum_or.ipynb) |
+| 2683 | [Neighboring Bitwise XOR](https://leetcode.com/problems/neighboring-bitwise-xor/) | [2683_neighboring_bitwise_xor.ipynb](DSA/Medium/2683_neighboring_bitwise_xor.ipynb) |
+| 2684 | [Maximum Number of Moves in a Grid](https://leetcode.com/problems/maximum-number-of-moves-in-a-grid/) | [2684_maximum_number_of_moves_in_a_grid.ipynb](DSA/Medium/2684_maximum_number_of_moves_in_a_grid.ipynb) |
+| 2685 | [Count the Number of Complete Components](https://leetcode.com/problems/count-the-number-of-complete-components/) | [2685_count_the_number_of_complete_components.ipynb](DSA/Medium/2685_count_the_number_of_complete_components.ipynb) |
+| 2689 | [Extract Kth Character From The Rope Tree](https://leetcode.com/problems/extract-kth-character-from-the-rope-tree/) | [2689_extract_kth_character_from_the_rope_tree.ipynb](DSA/Medium/2689_extract_kth_character_from_the_rope_tree.ipynb) |
+| 2698 | [Find the Punishment Number of an Integer](https://leetcode.com/problems/find-the-punishment-number-of-an-integer/) | [2698_find_the_punishment_number_of_an_integer.ipynb](DSA/Medium/2698_find_the_punishment_number_of_an_integer.ipynb) |
+| 2707 | [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) | [2707_extra_characters_in_a_string.ipynb](DSA/Medium/2707_extra_characters_in_a_string.ipynb) |
+| 2708 | [Maximum Strength of a Group](https://leetcode.com/problems/maximum-strength-of-a-group/) | [2708_maximum_strength_of_a_group.ipynb](DSA/Medium/2708_maximum_strength_of_a_group.ipynb) |
+| 2711 | [Difference of Number of Distinct Values on Diagonals](https://leetcode.com/problems/difference-of-number-of-distinct-values-on-diagonals/) | [2711_difference_of_number_of_distinct_values_on_diagonals.ipynb](DSA/Medium/2711_difference_of_number_of_distinct_values_on_diagonals.ipynb) |
+| 2712 | [Minimum Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-cost-to-make-all-characters-equal/) | [2712_minimum_cost_to_make_all_characters_equal.ipynb](DSA/Medium/2712_minimum_cost_to_make_all_characters_equal.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
