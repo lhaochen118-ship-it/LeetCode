@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3580 notebook** — DSA/Easy: 833 · DSA/Medium: 1812 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3600 notebook** — DSA/Easy: 833 · DSA/Medium: 1832 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1812 bài
+## DSA — Medium — 1832 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2392,6 +2392,26 @@ Shell/                            bài Shell (Bash)
 | 3531 | [Count Covered Buildings](https://leetcode.com/problems/count-covered-buildings/) | [3531_count_covered_buildings.ipynb](DSA/Medium/3531_count_covered_buildings.ipynb) |
 | 3532 | [Path Existence Queries in a Graph I](https://leetcode.com/problems/path-existence-queries-in-a-graph-i/) | [3532_path_existence_queries_in_a_graph_i.ipynb](DSA/Medium/3532_path_existence_queries_in_a_graph_i.ipynb) |
 | 3535 | [Unit Conversion II](https://leetcode.com/problems/unit-conversion-ii/) | [3535_unit_conversion_ii.ipynb](DSA/Medium/3535_unit_conversion_ii.ipynb) |
+| 3537 | [Fill a Special Grid](https://leetcode.com/problems/fill-a-special-grid/) | [3537_fill_a_special_grid.ipynb](DSA/Medium/3537_fill_a_special_grid.ipynb) |
+| 3540 | [Minimum Time to Visit All Houses](https://leetcode.com/problems/minimum-time-to-visit-all-houses/) | [3540_minimum_time_to_visit_all_houses.ipynb](DSA/Medium/3540_minimum_time_to_visit_all_houses.ipynb) |
+| 3542 | [Minimum Operations to Convert All Elements to Zero](https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero/) | [3542_minimum_operations_to_convert_all_elements_to_zero.ipynb](DSA/Medium/3542_minimum_operations_to_convert_all_elements_to_zero.ipynb) |
+| 3543 | [Maximum Weighted K-Edge Path](https://leetcode.com/problems/maximum-weighted-k-edge-path/) | [3543_maximum_weighted_k_edge_path.ipynb](DSA/Medium/3543_maximum_weighted_k_edge_path.ipynb) |
+| 3546 | [Equal Sum Grid Partition I](https://leetcode.com/problems/equal-sum-grid-partition-i/) | [3546_equal_sum_grid_partition_i.ipynb](DSA/Medium/3546_equal_sum_grid_partition_i.ipynb) |
+| 3551 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | [3551_minimum_swaps_to_sort_by_digit_sum.ipynb](DSA/Medium/3551_minimum_swaps_to_sort_by_digit_sum.ipynb) |
+| 3552 | [Grid Teleportation Traversal](https://leetcode.com/problems/grid-teleportation-traversal/) | [3552_grid_teleportation_traversal.ipynb](DSA/Medium/3552_grid_teleportation_traversal.ipynb) |
+| 3555 | [Smallest Subarray to Sort in Every Sliding Window](https://leetcode.com/problems/smallest-subarray-to-sort-in-every-sliding-window/) | [3555_smallest_subarray_to_sort_in_every_sliding_window.ipynb](DSA/Medium/3555_smallest_subarray_to_sort_in_every_sliding_window.ipynb) |
+| 3556 | [Sum of Largest Prime Substrings](https://leetcode.com/problems/sum-of-largest-prime-substrings/) | [3556_sum_of_largest_prime_substrings.ipynb](DSA/Medium/3556_sum_of_largest_prime_substrings.ipynb) |
+| 3557 | [Find Maximum Number of Non Intersecting Substrings](https://leetcode.com/problems/find-maximum-number-of-non-intersecting-substrings/) | [3557_find_maximum_number_of_non_intersecting_substrings.ipynb](DSA/Medium/3557_find_maximum_number_of_non_intersecting_substrings.ipynb) |
+| 3558 | [Number of Ways to Assign Edge Weights I](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i/) | [3558_number_of_ways_to_assign_edge_weights_i.ipynb](DSA/Medium/3558_number_of_ways_to_assign_edge_weights_i.ipynb) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [3561_resulting_string_after_adjacent_removals.ipynb](DSA/Medium/3561_resulting_string_after_adjacent_removals.ipynb) |
+| 3565 | [Sequential Grid Path Cover](https://leetcode.com/problems/sequential-grid-path-cover/) | [3565_sequential_grid_path_cover.ipynb](DSA/Medium/3565_sequential_grid_path_cover.ipynb) |
+| 3566 | [Partition Array into Two Equal Product Subsets](https://leetcode.com/problems/partition-array-into-two-equal-product-subsets/) | [3566_partition_array_into_two_equal_product_subsets.ipynb](DSA/Medium/3566_partition_array_into_two_equal_product_subsets.ipynb) |
+| 3567 | [Minimum Absolute Difference in Sliding Submatrix](https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix/) | [3567_minimum_absolute_difference_in_sliding_submatrix.ipynb](DSA/Medium/3567_minimum_absolute_difference_in_sliding_submatrix.ipynb) |
+| 3568 | [Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | [3568_minimum_moves_to_clean_the_classroom.ipynb](DSA/Medium/3568_minimum_moves_to_clean_the_classroom.ipynb) |
+| 3573 | [Best Time to Buy and Sell Stock V](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-v/) | [3573_best_time_to_buy_and_sell_stock_v.ipynb](DSA/Medium/3573_best_time_to_buy_and_sell_stock_v.ipynb) |
+| 3576 | [Transform Array to All Equal Elements](https://leetcode.com/problems/transform-array-to-all-equal-elements/) | [3576_transform_array_to_all_equal_elements.ipynb](DSA/Medium/3576_transform_array_to_all_equal_elements.ipynb) |
+| 3577 | [Count the Number of Computer Unlocking Permutations](https://leetcode.com/problems/count-the-number-of-computer-unlocking-permutations/) | [3577_count_the_number_of_computer_unlocking_permutations.ipynb](DSA/Medium/3577_count_the_number_of_computer_unlocking_permutations.ipynb) |
+| 3578 | [Count Partitions With Max-Min Difference at Most K](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/) | [3578_count_partitions_with_max_min_difference_at_most_k.ipynb](DSA/Medium/3578_count_partitions_with_max_min_difference_at_most_k.ipynb) |
 | 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [3583_count_special_triplets.ipynb](DSA/Medium/3583_count_special_triplets.ipynb) |
 | 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb](DSA/Medium/3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb) |
 | 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [3587_minimum_adjacent_swaps_to_alternate_parity.ipynb](DSA/Medium/3587_minimum_adjacent_swaps_to_alternate_parity.ipynb) |
