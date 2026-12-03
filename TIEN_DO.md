@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 99
+- Cập nhật: 03/12/2026, sau Đợt 97
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1672/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
+- Medium: 1692/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
 - Hard: 920/920 — ID Hard tiếp theo (từ đầu): , … · (từ cuối đếm lên): , …
-- Tổng DSA: 3425/3711 (92,3%) — số bài DSA còn lại: 286 (Medium 286, Hard 0)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3440 notebook
+- Tổng DSA: 3445/3711 (92,8%) — số bài DSA còn lại: 266 (Medium 266, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3460 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1485,3 +1485,16 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2964 (`class Solution: def divisibleTripletCount(self, nums: List[int], d: int) -> int`), 2979 (`class Solution: def mostExpensiveItem(self, primeOne: int, primeTwo: int) -> int`), 2992 (`class Solution: def selfDivisiblePermutationCount(self, n: int) -> int  (dùng int.bit_count, Python>=3.10)`), 3004 (`maximumSubtreeSize(self, edges: List[List[int]], colors: List[int]) -> int`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2964: Premium: đề viết theo doocs/hiểu biết, đối chiếu đề gốc nếu có Premium; 2966: đáp án nhiều dạng: kiểm bằng hàm hợp lệ; 2979: Premium: đề viết theo doocs/hiểu biết, đối chiếu đề gốc nếu có Premium; 2992: Premium: đề viết theo doocs/hiểu biết, đối chiếu đề gốc nếu có Premium; 3004: Premium: de viet theo doocs; 3007: LeetCode Hard, luu thu muc Medium; 3011: dung int.bit_count, Python>=3.10.
 - Số đếm sau đợt: DSA 3.425 (Easy 833 · Medium 1672 · Hard 920), SQL 13, Shell 2 → README 3.440 = số file; Excel 3.425 "Đã có notebook" ở sheet DSA (3.440 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 286 bài Medium, 0 bài Hard chưa có.
+
+### Đợt 97 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2863, 2865, 2866, 2870, 2871, 2874, 2875, 2892, 2895, 2896, 2898, 2901, 2904, 2905, 2906, 2907, 2909, 2910, 2914, 2915
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2863 (`class Solution:
+    def maxSubarrayLength(self, nums: List[int]) -> int:`), 2892 (`class Solution:
+    def minArrayLength(self, nums: List[int], k: int) -> int:`), 2898 (`class Solution:
+    def maxScore(self, prices: List[int]) -> int:`), 2907 (`class Solution:
+    def maxProfit(self, prices: List[int], profits: List[int]) -> int:`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2863: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc nếu có Premium; 2892: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc nếu có Premium; 2898: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc nếu có Premium; 2907: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc.
+- Số đếm sau đợt: DSA 3.445 (Easy 833 · Medium 1692 · Hard 920), SQL 13, Shell 2 → README 3.460 = số file; Excel 3.445 "Đã có notebook" ở sheet DSA (3.460 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 266 bài Medium, 0 bài Hard chưa có.

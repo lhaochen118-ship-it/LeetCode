@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3440 notebook** — DSA/Easy: 833 · DSA/Medium: 1672 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3460 notebook** — DSA/Easy: 833 · DSA/Medium: 1692 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1672 bài
+## DSA — Medium — 1692 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,26 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 2863 | [Maximum Length of Semi-Decreasing Subarrays](https://leetcode.com/problems/maximum-length-of-semi-decreasing-subarrays/) | [2863_maximum_length_of_semi_decreasing_subarrays.ipynb](DSA/Medium/2863_maximum_length_of_semi_decreasing_subarrays.ipynb) |
+| 2865 | [Beautiful Towers I](https://leetcode.com/problems/beautiful-towers-i/) | [2865_beautiful_towers_i.ipynb](DSA/Medium/2865_beautiful_towers_i.ipynb) |
+| 2866 | [Beautiful Towers II](https://leetcode.com/problems/beautiful-towers-ii/) | [2866_beautiful_towers_ii.ipynb](DSA/Medium/2866_beautiful_towers_ii.ipynb) |
+| 2870 | [Minimum Number of Operations to Make Array Empty](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/) | [2870_minimum_number_of_operations_to_make_array_empty.ipynb](DSA/Medium/2870_minimum_number_of_operations_to_make_array_empty.ipynb) |
+| 2871 | [Split Array Into Maximum Number of Subarrays](https://leetcode.com/problems/split-array-into-maximum-number-of-subarrays/) | [2871_split_array_into_maximum_number_of_subarrays.ipynb](DSA/Medium/2871_split_array_into_maximum_number_of_subarrays.ipynb) |
+| 2874 | [Maximum Value of an Ordered Triplet II](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii/) | [2874_maximum_value_of_an_ordered_triplet_ii.ipynb](DSA/Medium/2874_maximum_value_of_an_ordered_triplet_ii.ipynb) |
+| 2875 | [Minimum Size Subarray in Infinite Array](https://leetcode.com/problems/minimum-size-subarray-in-infinite-array/) | [2875_minimum_size_subarray_in_infinite_array.ipynb](DSA/Medium/2875_minimum_size_subarray_in_infinite_array.ipynb) |
+| 2892 | [Minimizing Array After Replacing Pairs With Their Product](https://leetcode.com/problems/minimizing-array-after-replacing-pairs-with-their-product/) | [2892_minimizing_array_after_replacing_pairs_with_their_product.ipynb](DSA/Medium/2892_minimizing_array_after_replacing_pairs_with_their_product.ipynb) |
+| 2895 | [Minimum Processing Time](https://leetcode.com/problems/minimum-processing-time/) | [2895_minimum_processing_time.ipynb](DSA/Medium/2895_minimum_processing_time.ipynb) |
+| 2896 | [Apply Operations to Make Two Strings Equal](https://leetcode.com/problems/apply-operations-to-make-two-strings-equal/) | [2896_apply_operations_to_make_two_strings_equal.ipynb](DSA/Medium/2896_apply_operations_to_make_two_strings_equal.ipynb) |
+| 2898 | [Maximum Linear Stock Score](https://leetcode.com/problems/maximum-linear-stock-score/) | [2898_maximum_linear_stock_score.ipynb](DSA/Medium/2898_maximum_linear_stock_score.ipynb) |
+| 2901 | [Longest Unequal Adjacent Groups Subsequence II](https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-ii/) | [2901_longest_unequal_adjacent_groups_subsequence_ii.ipynb](DSA/Medium/2901_longest_unequal_adjacent_groups_subsequence_ii.ipynb) |
+| 2904 | [Shortest and Lexicographically Smallest Beautiful String](https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/) | [2904_shortest_and_lexicographically_smallest_beautiful_string.ipynb](DSA/Medium/2904_shortest_and_lexicographically_smallest_beautiful_string.ipynb) |
+| 2905 | [Find Indices With Index and Value Difference II](https://leetcode.com/problems/find-indices-with-index-and-value-difference-ii/) | [2905_find_indices_with_index_and_value_difference_ii.ipynb](DSA/Medium/2905_find_indices_with_index_and_value_difference_ii.ipynb) |
+| 2906 | [Construct Product Matrix](https://leetcode.com/problems/construct-product-matrix/) | [2906_construct_product_matrix.ipynb](DSA/Medium/2906_construct_product_matrix.ipynb) |
+| 2907 | [Maximum Profitable Triplets With Increasing Prices I](https://leetcode.com/problems/maximum-profitable-triplets-with-increasing-prices-i/) | [2907_maximum_profitable_triplets_with_increasing_prices_i.ipynb](DSA/Medium/2907_maximum_profitable_triplets_with_increasing_prices_i.ipynb) |
+| 2909 | [Minimum Sum of Mountain Triplets II](https://leetcode.com/problems/minimum-sum-of-mountain-triplets-ii/) | [2909_minimum_sum_of_mountain_triplets_ii.ipynb](DSA/Medium/2909_minimum_sum_of_mountain_triplets_ii.ipynb) |
+| 2910 | [Minimum Number of Groups to Create a Valid Assignment](https://leetcode.com/problems/minimum-number-of-groups-to-create-a-valid-assignment/) | [2910_minimum_number_of_groups_to_create_a_valid_assignment.ipynb](DSA/Medium/2910_minimum_number_of_groups_to_create_a_valid_assignment.ipynb) |
+| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | [2914_minimum_number_of_changes_to_make_binary_string_beautiful.ipynb](DSA/Medium/2914_minimum_number_of_changes_to_make_binary_string_beautiful.ipynb) |
+| 2915 | [Length of the Longest Subsequence That Sums to Target](https://leetcode.com/problems/length-of-the-longest-subsequence-that-sums-to-target/) | [2915_length_of_the_longest_subsequence_that_sums_to_target.ipynb](DSA/Medium/2915_length_of_the_longest_subsequence_that_sums_to_target.ipynb) |
 | 2918 | [Minimum Equal Sum of Two Arrays After Replacing Zeros](https://leetcode.com/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros/) | [2918_minimum_equal_sum_of_two_arrays_after_replacing_zeros.ipynb](DSA/Medium/2918_minimum_equal_sum_of_two_arrays_after_replacing_zeros.ipynb) |
 | 2919 | [Minimum Increment Operations to Make Array Beautiful](https://leetcode.com/problems/minimum-increment-operations-to-make-array-beautiful/) | [2919_minimum_increment_operations_to_make_array_beautiful.ipynb](DSA/Medium/2919_minimum_increment_operations_to_make_array_beautiful.ipynb) |
 | 2924 | [Find Champion II](https://leetcode.com/problems/find-champion-ii/) | [2924_find_champion_ii.ipynb](DSA/Medium/2924_find_champion_ii.ipynb) |
