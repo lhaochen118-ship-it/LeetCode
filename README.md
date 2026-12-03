@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3270 notebook** — DSA/Easy: 833 · DSA/Medium: 1502 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3280 notebook** — DSA/Easy: 833 · DSA/Medium: 1512 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1502 bài
+## DSA — Medium — 1512 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,16 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 3773 | [Maximum Number of Equal Length Runs](https://leetcode.com/problems/maximum-number-of-equal-length-runs/) | [3773_maximum_number_of_equal_length_runs.ipynb](DSA/Medium/3773_maximum_number_of_equal_length_runs.ipynb) |
+| 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | [3775_reverse_words_with_same_vowel_count.ipynb](DSA/Medium/3775_reverse_words_with_same_vowel_count.ipynb) |
+| 3776 | [Minimum Moves to Balance Circular Array](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/) | [3776_minimum_moves_to_balance_circular_array.ipynb](DSA/Medium/3776_minimum_moves_to_balance_circular_array.ipynb) |
+| 3778 | [Minimum Distance Excluding One Maximum Weighted Edge](https://leetcode.com/problems/minimum-distance-excluding-one-maximum-weighted-edge/) | [3778_minimum_distance_excluding_one_maximum_weighted_edge.ipynb](DSA/Medium/3778_minimum_distance_excluding_one_maximum_weighted_edge.ipynb) |
+| 3779 | [Minimum Number of Operations to Have Distinct Elements](https://leetcode.com/problems/minimum-number-of-operations-to-have-distinct-elements/) | [3779_minimum_number_of_operations_to_have_distinct_elements.ipynb](DSA/Medium/3779_minimum_number_of_operations_to_have_distinct_elements.ipynb) |
+| 3780 | [Maximum Sum of Three Numbers Divisible by Three](https://leetcode.com/problems/maximum-sum-of-three-numbers-divisible-by-three/) | [3780_maximum_sum_of_three_numbers_divisible_by_three.ipynb](DSA/Medium/3780_maximum_sum_of_three_numbers_divisible_by_three.ipynb) |
+| 3781 | [Maximum Score After Binary Swaps](https://leetcode.com/problems/maximum-score-after-binary-swaps/) | [3781_maximum_score_after_binary_swaps.ipynb](DSA/Medium/3781_maximum_score_after_binary_swaps.ipynb) |
+| 3784 | [Minimum Deletion Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-deletion-cost-to-make-all-characters-equal/) | [3784_minimum_deletion_cost_to_make_all_characters_equal.ipynb](DSA/Medium/3784_minimum_deletion_cost_to_make_all_characters_equal.ipynb) |
+| 3787 | [Find Diameter Endpoints of a Tree](https://leetcode.com/problems/find-diameter-endpoints-of-a-tree/) | [3787_find_diameter_endpoints_of_a_tree.ipynb](DSA/Medium/3787_find_diameter_endpoints_of_a_tree.ipynb) |
+| 3788 | [Maximum Score of a Split](https://leetcode.com/problems/maximum-score-of-a-split/) | [3788_maximum_score_of_a_split.ipynb](DSA/Medium/3788_maximum_score_of_a_split.ipynb) |
 | 3824 | [Minimum K to Reduce Array Within Limit](https://leetcode.com/problems/minimum-k-to-reduce-array-within-limit/) | [3824_minimum_k_to_reduce_array_within_limit.ipynb](DSA/Medium/3824_minimum_k_to_reduce_array_within_limit.ipynb) |
 | 3825 | [Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND](https://leetcode.com/problems/longest-strictly-increasing-subsequence-with-non-zero-bitwise-and/) | [3825_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and.ipynb](DSA/Medium/3825_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and.ipynb) |
 | 3828 | [Final Element After Subarray Deletions](https://leetcode.com/problems/final-element-after-subarray-deletions/) | [3828_final_element_after_subarray_deletions.ipynb](DSA/Medium/3828_final_element_after_subarray_deletions.ipynb) |
