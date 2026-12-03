@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3360 notebook** — DSA/Easy: 833 · DSA/Medium: 1592 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3380 notebook** — DSA/Easy: 833 · DSA/Medium: 1612 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1592 bài
+## DSA — Medium — 1612 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2272,6 +2272,26 @@ Shell/                            bài Shell (Bash)
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [3732_maximum_product_of_three_elements_after_one_replacement.ipynb](DSA/Medium/3732_maximum_product_of_three_elements_after_one_replacement.ipynb) |
 | 3733 | [Minimum Time to Complete All Deliveries](https://leetcode.com/problems/minimum-time-to-complete-all-deliveries/) | [3733_minimum_time_to_complete_all_deliveries.ipynb](DSA/Medium/3733_minimum_time_to_complete_all_deliveries.ipynb) |
 | 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i/) | [3737_count_subarrays_with_majority_element_i.ipynb](DSA/Medium/3737_count_subarrays_with_majority_element_i.ipynb) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | [3738_longest_non_decreasing_subarray_after_replacing_at_most_one_element.ipynb](DSA/Medium/3738_longest_non_decreasing_subarray_after_replacing_at_most_one_element.ipynb) |
+| 3741 | [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/) | [3741_minimum_distance_between_three_equal_elements_ii.ipynb](DSA/Medium/3741_minimum_distance_between_three_equal_elements_ii.ipynb) |
+| 3742 | [Maximum Path Score in a Grid](https://leetcode.com/problems/maximum-path-score-in-a-grid/) | [3742_maximum_path_score_in_a_grid.ipynb](DSA/Medium/3742_maximum_path_score_in_a_grid.ipynb) |
+| 3744 | [Find Kth Character in Expanded String](https://leetcode.com/problems/find-kth-character-in-expanded-string/) | [3744_find_kth_character_in_expanded_string.ipynb](DSA/Medium/3744_find_kth_character_in_expanded_string.ipynb) |
+| 3746 | [Minimum String Length After Balanced Removals](https://leetcode.com/problems/minimum-string-length-after-balanced-removals/) | [3746_minimum_string_length_after_balanced_removals.ipynb](DSA/Medium/3746_minimum_string_length_after_balanced_removals.ipynb) |
+| 3747 | [Count Distinct Integers After Removing Zeros](https://leetcode.com/problems/count-distinct-integers-after-removing-zeros/) | [3747_count_distinct_integers_after_removing_zeros.ipynb](DSA/Medium/3747_count_distinct_integers_after_removing_zeros.ipynb) |
+| 3751 | [Total Waviness of Numbers in Range I](https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/) | [3751_total_waviness_of_numbers_in_range_i.ipynb](DSA/Medium/3751_total_waviness_of_numbers_in_range_i.ipynb) |
+| 3752 | [Lexicographically Smallest Negated Permutation that Sums to Target](https://leetcode.com/problems/lexicographically-smallest-negated-permutation-that-sums-to-target/) | [3752_lexicographically_smallest_negated_permutation_that_sums_to_target.ipynb](DSA/Medium/3752_lexicographically_smallest_negated_permutation_that_sums_to_target.ipynb) |
+| 3755 | [Find Maximum Balanced XOR Subarray Length](https://leetcode.com/problems/find-maximum-balanced-xor-subarray-length/) | [3755_find_maximum_balanced_xor_subarray_length.ipynb](DSA/Medium/3755_find_maximum_balanced_xor_subarray_length.ipynb) |
+| 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-ii/) | [3756_concatenate_non_zero_digits_and_multiply_by_sum_ii.ipynb](DSA/Medium/3756_concatenate_non_zero_digits_and_multiply_by_sum_ii.ipynb) |
+| 3758 | [Convert Number Words to Digits](https://leetcode.com/problems/convert-number-words-to-digits/) | [3758_convert_number_words_to_digits.ipynb](DSA/Medium/3758_convert_number_words_to_digits.ipynb) |
+| 3759 | [Count Elements With at Least K Greater Values](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/) | [3759_count_elements_with_at_least_k_greater_values.ipynb](DSA/Medium/3759_count_elements_with_at_least_k_greater_values.ipynb) |
+| 3760 | [Maximum Substrings With Distinct Start](https://leetcode.com/problems/maximum-substrings-with-distinct-start/) | [3760_maximum_substrings_with_distinct_start.ipynb](DSA/Medium/3760_maximum_substrings_with_distinct_start.ipynb) |
+| 3761 | [Minimum Absolute Distance Between Mirror Pairs](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/) | [3761_minimum_absolute_distance_between_mirror_pairs.ipynb](DSA/Medium/3761_minimum_absolute_distance_between_mirror_pairs.ipynb) |
+| 3763 | [Maximum Total Sum with Threshold Constraints](https://leetcode.com/problems/maximum-total-sum-with-threshold-constraints/) | [3763_maximum_total_sum_with_threshold_constraints.ipynb](DSA/Medium/3763_maximum_total_sum_with_threshold_constraints.ipynb) |
+| 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | [3765_complete_prime_number.ipynb](DSA/Medium/3765_complete_prime_number.ipynb) |
+| 3766 | [Minimum Operations to Make Binary Palindrome](https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/) | [3766_minimum_operations_to_make_binary_palindrome.ipynb](DSA/Medium/3766_minimum_operations_to_make_binary_palindrome.ipynb) |
+| 3767 | [Maximize Points After Choosing K Tasks](https://leetcode.com/problems/maximize-points-after-choosing-k-tasks/) | [3767_maximize_points_after_choosing_k_tasks.ipynb](DSA/Medium/3767_maximize_points_after_choosing_k_tasks.ipynb) |
+| 3770 | [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | [3770_largest_prime_from_consecutive_prime_sum.ipynb](DSA/Medium/3770_largest_prime_from_consecutive_prime_sum.ipynb) |
+| 3771 | [Total Score of Dungeon Runs](https://leetcode.com/problems/total-score-of-dungeon-runs/) | [3771_total_score_of_dungeon_runs.ipynb](DSA/Medium/3771_total_score_of_dungeon_runs.ipynb) |
 | 3773 | [Maximum Number of Equal Length Runs](https://leetcode.com/problems/maximum-number-of-equal-length-runs/) | [3773_maximum_number_of_equal_length_runs.ipynb](DSA/Medium/3773_maximum_number_of_equal_length_runs.ipynb) |
 | 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | [3775_reverse_words_with_same_vowel_count.ipynb](DSA/Medium/3775_reverse_words_with_same_vowel_count.ipynb) |
 | 3776 | [Minimum Moves to Balance Circular Array](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/) | [3776_minimum_moves_to_balance_circular_array.ipynb](DSA/Medium/3776_minimum_moves_to_balance_circular_array.ipynb) |
