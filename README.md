@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3177 notebook** — DSA/Easy: 833 · DSA/Medium: 1442 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3187 notebook** — DSA/Easy: 833 · DSA/Medium: 1452 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1442 bài
+## DSA — Medium — 1452 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2192,6 +2192,16 @@ Shell/                            bài Shell (Bash)
 | 2766 | [Relocate Marbles](https://leetcode.com/problems/relocate-marbles/) | [2766_relocate_marbles.ipynb](DSA/Medium/2766_relocate_marbles.ipynb) |
 | 2767 | [Partition String Into Minimum Beautiful Substrings](https://leetcode.com/problems/partition-string-into-minimum-beautiful-substrings/) | [2767_partition_string_into_minimum_beautiful_substrings.ipynb](DSA/Medium/2767_partition_string_into_minimum_beautiful_substrings.ipynb) |
 | 2768 | [Number of Black Blocks](https://leetcode.com/problems/number-of-black-blocks/) | [2768_number_of_black_blocks.ipynb](DSA/Medium/2768_number_of_black_blocks.ipynb) |
+| 2770 | [Maximum Number of Jumps to Reach the Last Index](https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/) | [2770_maximum_number_of_jumps_to_reach_the_last_index.ipynb](DSA/Medium/2770_maximum_number_of_jumps_to_reach_the_last_index.ipynb) |
+| 2771 | [Longest Non-decreasing Subarray From Two Arrays](https://leetcode.com/problems/longest-non-decreasing-subarray-from-two-arrays/) | [2771_longest_non_decreasing_subarray_from_two_arrays.ipynb](DSA/Medium/2771_longest_non_decreasing_subarray_from_two_arrays.ipynb) |
+| 2772 | [Apply Operations to Make All Array Elements Equal to Zero](https://leetcode.com/problems/apply-operations-to-make-all-array-elements-equal-to-zero/) | [2772_apply_operations_to_make_all_array_elements_equal_to_zero.ipynb](DSA/Medium/2772_apply_operations_to_make_all_array_elements_equal_to_zero.ipynb) |
+| 2773 | [Height of Special Binary Tree](https://leetcode.com/problems/height-of-special-binary-tree/) | [2773_height_of_special_binary_tree.ipynb](DSA/Medium/2773_height_of_special_binary_tree.ipynb) |
+| 2779 | [Maximum Beauty of an Array After Applying Operation](https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/) | [2779_maximum_beauty_of_an_array_after_applying_operation.ipynb](DSA/Medium/2779_maximum_beauty_of_an_array_after_applying_operation.ipynb) |
+| 2780 | [Minimum Index of a Valid Split](https://leetcode.com/problems/minimum-index-of-a-valid-split/) | [2780_minimum_index_of_a_valid_split.ipynb](DSA/Medium/2780_minimum_index_of_a_valid_split.ipynb) |
+| 2782 | [Number of Unique Categories](https://leetcode.com/problems/number-of-unique-categories/) | [2782_number_of_unique_categories.ipynb](DSA/Medium/2782_number_of_unique_categories.ipynb) |
+| 2785 | [Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/) | [2785_sort_vowels_in_a_string.ipynb](DSA/Medium/2785_sort_vowels_in_a_string.ipynb) |
+| 2786 | [Visit Array Positions to Maximize Score](https://leetcode.com/problems/visit-array-positions-to-maximize-score/) | [2786_visit_array_positions_to_maximize_score.ipynb](DSA/Medium/2786_visit_array_positions_to_maximize_score.ipynb) |
+| 2787 | [Ways to Express an Integer as Sum of Powers](https://leetcode.com/problems/ways-to-express-an-integer-as-sum-of-powers/) | [2787_ways_to_express_an_integer_as_sum_of_powers.ipynb](DSA/Medium/2787_ways_to_express_an_integer_as_sum_of_powers.ipynb) |
 | 2789 | [Largest Element in an Array after Merge Operations](https://leetcode.com/problems/largest-element-in-an-array-after-merge-operations/) | [2789_largest_element_in_an_array_after_merge_operations.ipynb](DSA/Medium/2789_largest_element_in_an_array_after_merge_operations.ipynb) |
 | 2799 | [Count Complete Subarrays in an Array](https://leetcode.com/problems/count-complete-subarrays-in-an-array/) | [2799_count_complete_subarrays_in_an_array.ipynb](DSA/Medium/2799_count_complete_subarrays_in_an_array.ipynb) |
 | 2800 | [Shortest String That Contains Three Strings](https://leetcode.com/problems/shortest-string-that-contains-three-strings/) | [2800_shortest_string_that_contains_three_strings.ipynb](DSA/Medium/2800_shortest_string_that_contains_three_strings.ipynb) |

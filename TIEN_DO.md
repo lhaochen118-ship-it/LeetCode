@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 95
+- Cập nhật: 03/12/2026, sau Đợt 94
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1412/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785, …
+- Medium: 1452/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
 - Hard: 887/920 — ID Hard tiếp theo (từ đầu): 1411, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675, … · (từ cuối đếm lên): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, …
-- Tổng DSA: 3132/3711 (84,4%) — số bài DSA còn lại: 579 (Medium 546, Hard 33)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3147 notebook
+- Tổng DSA: 3172/3711 (85,5%) — số bài DSA còn lại: 539 (Medium 506, Hard 33)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3187 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1350,3 +1350,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Chạy song song với các đợt Medium cuối 1/2/6/7 (mỗi đợt một agent). Toàn bộ là bài mới 2026, đề chỉ dựa vào doocs nên cần đối chiếu đề gốc và chữ ký hàm. Bài Premium (đối chiếu lại nếu có tài khoản Premium): 3851 Maximum Requests Without Violating the Limit, 3846 Total Distance to Type a String Using One Finger (chữ ký theo code doocs). 3843 `firstUniqueFreq(self, nums)` theo doocs. Ví dụ phụ đều tự dựng, kiểm vét cạn hoặc ngẫu nhiên (đối chiếu lại đề gốc); phản ví dụ mục 13 tự tìm và chạy thật. 3853: chứng minh tương đương chỉ là phác thảo kèm kiểm chứng thực nghiệm, thứ tự merge quan trọng (ví dụ "abaca"). 3849: hai giai đoạn tham lam sai, có phản ví dụ ("00","01","11"). 10 file: 54–64 cell, 26.346–33.114 ký tự, đủ mục 1–20, không lỗi/stderr.
 - Số đếm sau đợt: DSA 3.162 (Easy 833 · Medium 1442 · Hard 887), SQL 13, Shell 2 → README 3.177 = số file; Excel 3.162 "Đã có notebook" ở sheet DSA (3.177 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, 3979, 3976, 3975, 3974, 3970, 3969, 3968, 3965, 3964, 3961. Còn 516 bài Medium, 33 bài Hard chưa có.
+
+### Đợt 94 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785, 2786, 2787
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2773 (`heightOfTree(self, root: Optional[TreeNode])`), 2782 (`numberOfCategories(self, n, categoryHandler)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2770: Ví dụ lấy từ đề; kiểm chứng bằng vét cạn; 2771: Ví dụ từ đề; kiểm chứng vét cạn 2^n; 2772: Ví dụ từ đề; trọng tài vét cạn trạng thái; 2773: PREMIUM: đề viết theo doocs, cần đối chiếu đề gốc (hình minh hoạ). Ví dụ lấy từ doocs; cây đặc biệt tự dựng (build_tree + link_leaves); k=1 lá không có con. Trọng tài: chiều cao cây gốc trước khi nối lá.; 2779: Ví dụ từ đề; kiểm chứng bằng vét cạn giá trị đích và mô phỏng thao tác thật; 2780: Ví dụ từ đề; kiểm chứng vét cạn O(n^2); 2782: PREMIUM + interactive: đề viết theo doocs, cần đối chiếu đề gốc. CategoryHandler là BẢN GIẢ LẬP tự dựng (có đếm số lần gọi). Ví dụ doocs: categoryHandler=[1,1,2,2,3,3] là nhãn loại ẩn.; 2785: Ví dụ từ đề; kiểm chứng bằng hàm kiểm tra độc lập (is_valid_answer) và 4 cách; 2786: Ví dụ từ đề; kiểm chứng vét cạn 2^n và DP O(n^2); 2787: Ví dụ từ đề; mọi giá trị khác được kiểm chứng bằng quay lui, itertools.combinations và dãy A000009. Ví dụ minh hoạ 160=2^3+3^3+5^3 lấy từ đề..
+- Số đếm sau đợt: DSA 3.172 (Easy 833 · Medium 1452 · Hard 887), SQL 13, Shell 2 → README 3.187 = số file; Excel 3.172 "Đã có notebook" ở sheet DSA (3.187 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 506 bài Medium, 33 bài Hard chưa có.
