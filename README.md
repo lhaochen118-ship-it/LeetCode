@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3480 notebook** — DSA/Easy: 833 · DSA/Medium: 1712 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3500 notebook** — DSA/Easy: 833 · DSA/Medium: 1732 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1712 bài
+## DSA — Medium — 1732 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2292,6 +2292,26 @@ Shell/                            bài Shell (Bash)
 | 3006 | [Find Beautiful Indices in the Given Array I](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/) | [3006_find_beautiful_indices_in_the_given_array_i.ipynb](DSA/Medium/3006_find_beautiful_indices_in_the_given_array_i.ipynb) |
 | 3007 | [Maximum Number That Sum of the Prices Is Less Than or Equal to K](https://leetcode.com/problems/maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k/) | [3007_maximum_number_that_sum_of_the_prices_is_less_than_or_equal_to_k.ipynb](DSA/Medium/3007_maximum_number_that_sum_of_the_prices_is_less_than_or_equal_to_k.ipynb) |
 | 3011 | [Find if Array Can Be Sorted](https://leetcode.com/problems/find-if-array-can-be-sorted/) | [3011_find_if_array_can_be_sorted.ipynb](DSA/Medium/3011_find_if_array_can_be_sorted.ipynb) |
+| 3012 | [Minimize Length of Array Using Operations](https://leetcode.com/problems/minimize-length-of-array-using-operations/) | [3012_minimize_length_of_array_using_operations.ipynb](DSA/Medium/3012_minimize_length_of_array_using_operations.ipynb) |
+| 3015 | [Count the Number of Houses at a Certain Distance I](https://leetcode.com/problems/count-the-number-of-houses-at-a-certain-distance-i/) | [3015_count_the_number_of_houses_at_a_certain_distance_i.ipynb](DSA/Medium/3015_count_the_number_of_houses_at_a_certain_distance_i.ipynb) |
+| 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | [3016_minimum_number_of_pushes_to_type_word_ii.ipynb](DSA/Medium/3016_minimum_number_of_pushes_to_type_word_ii.ipynb) |
+| 3020 | [Find the Maximum Number of Elements in Subset](https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/) | [3020_find_the_maximum_number_of_elements_in_subset.ipynb](DSA/Medium/3020_find_the_maximum_number_of_elements_in_subset.ipynb) |
+| 3021 | [Alice and Bob Playing Flower Game](https://leetcode.com/problems/alice-and-bob-playing-flower-game/) | [3021_alice_and_bob_playing_flower_game.ipynb](DSA/Medium/3021_alice_and_bob_playing_flower_game.ipynb) |
+| 3023 | [Find Pattern in Infinite Stream I](https://leetcode.com/problems/find-pattern-in-infinite-stream-i/) | [3023_find_pattern_in_infinite_stream_i.ipynb](DSA/Medium/3023_find_pattern_in_infinite_stream_i.ipynb) |
+| 3025 | [Find the Number of Ways to Place People I](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i/) | [3025_find_the_number_of_ways_to_place_people_i.ipynb](DSA/Medium/3025_find_the_number_of_ways_to_place_people_i.ipynb) |
+| 3026 | [Maximum Good Subarray Sum](https://leetcode.com/problems/maximum-good-subarray-sum/) | [3026_maximum_good_subarray_sum.ipynb](DSA/Medium/3026_maximum_good_subarray_sum.ipynb) |
+| 3029 | [Minimum Time to Revert Word to Initial State I](https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-i/) | [3029_minimum_time_to_revert_word_to_initial_state_i.ipynb](DSA/Medium/3029_minimum_time_to_revert_word_to_initial_state_i.ipynb) |
+| 3030 | [Find the Grid of Region Average](https://leetcode.com/problems/find-the-grid-of-region-average/) | [3030_find_the_grid_of_region_average.ipynb](DSA/Medium/3030_find_the_grid_of_region_average.ipynb) |
+| 3034 | [Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/) | [3034_number_of_subarrays_that_match_a_pattern_i.ipynb](DSA/Medium/3034_number_of_subarrays_that_match_a_pattern_i.ipynb) |
+| 3035 | [Maximum Palindromes After Operations](https://leetcode.com/problems/maximum-palindromes-after-operations/) | [3035_maximum_palindromes_after_operations.ipynb](DSA/Medium/3035_maximum_palindromes_after_operations.ipynb) |
+| 3039 | [Apply Operations to Make String Empty](https://leetcode.com/problems/apply-operations-to-make-string-empty/) | [3039_apply_operations_to_make_string_empty.ipynb](DSA/Medium/3039_apply_operations_to_make_string_empty.ipynb) |
+| 3040 | [Maximum Number of Operations With the Same Score II](https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-ii/) | [3040_maximum_number_of_operations_with_the_same_score_ii.ipynb](DSA/Medium/3040_maximum_number_of_operations_with_the_same_score_ii.ipynb) |
+| 3043 | [Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | [3043_find_the_length_of_the_longest_common_prefix.ipynb](DSA/Medium/3043_find_the_length_of_the_longest_common_prefix.ipynb) |
+| 3044 | [Most Frequent Prime](https://leetcode.com/problems/most-frequent-prime/) | [3044_most_frequent_prime.ipynb](DSA/Medium/3044_most_frequent_prime.ipynb) |
+| 3047 | [Find the Largest Area of Square Inside Two Rectangles](https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles/) | [3047_find_the_largest_area_of_square_inside_two_rectangles.ipynb](DSA/Medium/3047_find_the_largest_area_of_square_inside_two_rectangles.ipynb) |
+| 3048 | [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) | [3048_earliest_second_to_mark_indices_i.ipynb](DSA/Medium/3048_earliest_second_to_mark_indices_i.ipynb) |
+| 3063 | [Linked List Frequency](https://leetcode.com/problems/linked-list-frequency/) | [3063_linked_list_frequency.ipynb](DSA/Medium/3063_linked_list_frequency.ipynb) |
+| 3064 | [Guess the Number Using Bitwise Questions I](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-i/) | [3064_guess_the_number_using_bitwise_questions_i.ipynb](DSA/Medium/3064_guess_the_number_using_bitwise_questions_i.ipynb) |
 | 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [3583_count_special_triplets.ipynb](DSA/Medium/3583_count_special_triplets.ipynb) |
 | 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb](DSA/Medium/3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb) |
 | 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [3587_minimum_adjacent_swaps_to_alternate_parity.ipynb](DSA/Medium/3587_minimum_adjacent_swaps_to_alternate_parity.ipynb) |

@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 96
+- Cập nhật: 03/12/2026, sau Đợt 100
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1712/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 3012, 3015, 3016, 3020, 3021, 3023, 3025, 3026, …
+- Medium: 1732/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 3066, 3067, 3070, 3071, 3073, 3075, 3076, 3078, …
 - Hard: 920/920 — ID Hard tiếp theo (từ đầu): , … · (từ cuối đếm lên): , …
-- Tổng DSA: 3465/3711 (93,4%) — số bài DSA còn lại: 246 (Medium 246, Hard 0)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3480 notebook
+- Tổng DSA: 3485/3711 (93,9%) — số bài DSA còn lại: 226 (Medium 226, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3500 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1507,3 +1507,15 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2832 (`class Solution: def maximumLengthOfRanges(self, nums: List[int]) -> List[int]`), 2838 (`class Solution: def maximumCoins(self, heroes: List[int], monsters: List[int], coins: List[int]) -> List[int]`), 2847 (`class Solution: def smallestNumber(self, n: int) -> str`), 2852 (`class Solution: def sumRemoteness(self, grid: List[List[int]]) -> int`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2852: Premium; ví dụ doocs đã kiểm bằng brute force, đối chiếu đề gốc.
 - Số đếm sau đợt: DSA 3.465 (Easy 833 · Medium 1712 · Hard 920), SQL 13, Shell 2 → README 3.480 = số file; Excel 3.465 "Đã có notebook" ở sheet DSA (3.480 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 3012, 3015, 3016, 3020, 3021, 3023, 3025, 3026, 3029, 3030, 3034, 3035, 3039, 3040, 3043, 3044, 3047, 3048. Còn 246 bài Medium, 0 bài Hard chưa có.
+
+### Đợt 100 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 3012, 3015, 3016, 3020, 3021, 3023, 3025, 3026, 3029, 3030, 3034, 3035, 3039, 3040, 3043, 3044, 3047, 3048, 3063, 3064
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 3023 (`class Solution:
+    def findPattern(self, stream: Optional['InfiniteStream'], pattern: List[int]) -> int`), 3063 (`class Solution:
+    def frequenciesOfElements(self, head: Optional[ListNode]) -> Optional[ListNode]`), 3064 (`class Solution:
+    def findNumber(self) -> int`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 3023: Premium: đề viết theo hiểu biết/doocs, chữ ký đã đối chiếu doocs nhưng cần đối chiếu đề gốc Premium; InfiniteStream là lớp giả lập; code doocs bị HTML-strip nên phần thân tự viết lại; 3025: Mô tả 'trên-trái' đọc theo doocs (x1<=x2, y1>=y2); thân code doocs bị cắt nên tự viết lại; 3035: Dùng int.bit_count (Python >= 3.10) trong code nộp; 3040: nộp bản theo lớp (set) thay vì dfs cache của doocs để tránh tràn đệ quy; 3063: Premium; độ khó thật là Easy (đã ghi chú trong cell 0); đề viết từ hiểu biết + doocs, cần đối chiếu nếu có Premium; ListNode tự dựng; kiểm bằng hàm hợp lệ (đa tập) vì thứ tự tuỳ ý; 3064: Premium, tương tác; đề viết từ hiểu biết + doocs, cần đối chiếu nếu có Premium; API commonSetBits mô phỏng bằng lớp Judge; doocs dùng range(32) (ngoài miền 2^30-1) nên notebook dùng range(30).
+- Số đếm sau đợt: DSA 3.485 (Easy 833 · Medium 1732 · Hard 920), SQL 13, Shell 2 → README 3.500 = số file; Excel 3.485 "Đã có notebook" ở sheet DSA (3.500 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 3066, 3067, 3070, 3071, 3073, 3075, 3076, 3078, 3080, 3081, 3084, 3085, 3091, 3092, 3094, 3096, 3097, 3100. Còn 226 bài Medium, 0 bài Hard chưa có.
