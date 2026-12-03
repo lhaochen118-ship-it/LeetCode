@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3340 notebook** — DSA/Easy: 833 · DSA/Medium: 1572 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3360 notebook** — DSA/Easy: 833 · DSA/Medium: 1592 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1572 bài
+## DSA — Medium — 1592 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,26 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [3583_count_special_triplets.ipynb](DSA/Medium/3583_count_special_triplets.ipynb) |
+| 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb](DSA/Medium/3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb) |
+| 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [3587_minimum_adjacent_swaps_to_alternate_parity.ipynb](DSA/Medium/3587_minimum_adjacent_swaps_to_alternate_parity.ipynb) |
+| 3588 | [Find Maximum Area of a Triangle](https://leetcode.com/problems/find-maximum-area-of-a-triangle/) | [3588_find_maximum_area_of_a_triangle.ipynb](DSA/Medium/3588_find_maximum_area_of_a_triangle.ipynb) |
+| 3589 | [Count Prime-Gap Balanced Subarrays](https://leetcode.com/problems/count-prime-gap-balanced-subarrays/) | [3589_count_prime_gap_balanced_subarrays.ipynb](DSA/Medium/3589_count_prime_gap_balanced_subarrays.ipynb) |
+| 3592 | [Inverse Coin Change](https://leetcode.com/problems/inverse-coin-change/) | [3592_inverse_coin_change.ipynb](DSA/Medium/3592_inverse_coin_change.ipynb) |
+| 3593 | [Minimum Increments to Equalize Leaf Paths](https://leetcode.com/problems/minimum-increments-to-equalize-leaf-paths/) | [3593_minimum_increments_to_equalize_leaf_paths.ipynb](DSA/Medium/3593_minimum_increments_to_equalize_leaf_paths.ipynb) |
+| 3595 | [Once Twice](https://leetcode.com/problems/once-twice/) | [3595_once_twice.ipynb](DSA/Medium/3595_once_twice.ipynb) |
+| 3596 | [Minimum Cost Path with Alternating Directions I](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-i/) | [3596_minimum_cost_path_with_alternating_directions_i.ipynb](DSA/Medium/3596_minimum_cost_path_with_alternating_directions_i.ipynb) |
+| 3597 | [Partition String](https://leetcode.com/problems/partition-string/) | [3597_partition_string.ipynb](DSA/Medium/3597_partition_string.ipynb) |
+| 3598 | [Longest Common Prefix Between Adjacent Strings After Removals](https://leetcode.com/problems/longest-common-prefix-between-adjacent-strings-after-removals/) | [3598_longest_common_prefix_between_adjacent_strings_after_removals.ipynb](DSA/Medium/3598_longest_common_prefix_between_adjacent_strings_after_removals.ipynb) |
+| 3599 | [Partition Array to Minimize XOR](https://leetcode.com/problems/partition-array-to-minimize-xor/) | [3599_partition_array_to_minimize_xor.ipynb](DSA/Medium/3599_partition_array_to_minimize_xor.ipynb) |
+| 3603 | [Minimum Cost Path with Alternating Directions II](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-ii/) | [3603_minimum_cost_path_with_alternating_directions_ii.ipynb](DSA/Medium/3603_minimum_cost_path_with_alternating_directions_ii.ipynb) |
+| 3604 | [Minimum Time to Reach Destination in Directed Graph](https://leetcode.com/problems/minimum-time-to-reach-destination-in-directed-graph/) | [3604_minimum_time_to_reach_destination_in_directed_graph.ipynb](DSA/Medium/3604_minimum_time_to_reach_destination_in_directed_graph.ipynb) |
+| 3607 | [Power Grid Maintenance](https://leetcode.com/problems/power-grid-maintenance/) | [3607_power_grid_maintenance.ipynb](DSA/Medium/3607_power_grid_maintenance.ipynb) |
+| 3608 | [Minimum Time for K Connected Components](https://leetcode.com/problems/minimum-time-for-k-connected-components/) | [3608_minimum_time_for_k_connected_components.ipynb](DSA/Medium/3608_minimum_time_for_k_connected_components.ipynb) |
+| 3610 | [Minimum Number of Primes to Sum to Target](https://leetcode.com/problems/minimum-number-of-primes-to-sum-to-target/) | [3610_minimum_number_of_primes_to_sum_to_target.ipynb](DSA/Medium/3610_minimum_number_of_primes_to_sum_to_target.ipynb) |
+| 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | [3612_process_string_with_special_operations_i.ipynb](DSA/Medium/3612_process_string_with_special_operations_i.ipynb) |
+| 3613 | [Minimize Maximum Component Cost](https://leetcode.com/problems/minimize-maximum-component-cost/) | [3613_minimize_maximum_component_cost.ipynb](DSA/Medium/3613_minimize_maximum_component_cost.ipynb) |
+| 3616 | [Number of Student Replacements](https://leetcode.com/problems/number-of-student-replacements/) | [3616_number_of_student_replacements.ipynb](DSA/Medium/3616_number_of_student_replacements.ipynb) |
 | 3618 | [Split Array by Prime Indices](https://leetcode.com/problems/split-array-by-prime-indices/) | [3618_split_array_by_prime_indices.ipynb](DSA/Medium/3618_split_array_by_prime_indices.ipynb) |
 | 3619 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | [3619_count_islands_with_total_value_divisible_by_k.ipynb](DSA/Medium/3619_count_islands_with_total_value_divisible_by_k.ipynb) |
 | 3623 | [Count Number of Trapezoids I](https://leetcode.com/problems/count-number-of-trapezoids-i/) | [3623_count_number_of_trapezoids_i.ipynb](DSA/Medium/3623_count_number_of_trapezoids_i.ipynb) |
