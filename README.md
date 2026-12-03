@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3137 notebook** — DSA/Easy: 833 · DSA/Medium: 1402 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3147 notebook** — DSA/Easy: 833 · DSA/Medium: 1412 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1402 bài
+## DSA — Medium — 1412 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2192,6 +2192,16 @@ Shell/                            bài Shell (Bash)
 | 2766 | [Relocate Marbles](https://leetcode.com/problems/relocate-marbles/) | [2766_relocate_marbles.ipynb](DSA/Medium/2766_relocate_marbles.ipynb) |
 | 2767 | [Partition String Into Minimum Beautiful Substrings](https://leetcode.com/problems/partition-string-into-minimum-beautiful-substrings/) | [2767_partition_string_into_minimum_beautiful_substrings.ipynb](DSA/Medium/2767_partition_string_into_minimum_beautiful_substrings.ipynb) |
 | 2768 | [Number of Black Blocks](https://leetcode.com/problems/number-of-black-blocks/) | [2768_number_of_black_blocks.ipynb](DSA/Medium/2768_number_of_black_blocks.ipynb) |
+| 2789 | [Largest Element in an Array after Merge Operations](https://leetcode.com/problems/largest-element-in-an-array-after-merge-operations/) | [2789_largest_element_in_an_array_after_merge_operations.ipynb](DSA/Medium/2789_largest_element_in_an_array_after_merge_operations.ipynb) |
+| 2799 | [Count Complete Subarrays in an Array](https://leetcode.com/problems/count-complete-subarrays-in-an-array/) | [2799_count_complete_subarrays_in_an_array.ipynb](DSA/Medium/2799_count_complete_subarrays_in_an_array.ipynb) |
+| 2800 | [Shortest String That Contains Three Strings](https://leetcode.com/problems/shortest-string-that-contains-three-strings/) | [2800_shortest_string_that_contains_three_strings.ipynb](DSA/Medium/2800_shortest_string_that_contains_three_strings.ipynb) |
+| 2802 | [Find The K-th Lucky Number](https://leetcode.com/problems/find-the-k-th-lucky-number/) | [2802_find_the_k_th_lucky_number.ipynb](DSA/Medium/2802_find_the_k_th_lucky_number.ipynb) |
+| 2807 | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/) | [2807_insert_greatest_common_divisors_in_linked_list.ipynb](DSA/Medium/2807_insert_greatest_common_divisors_in_linked_list.ipynb) |
+| 2808 | [Minimum Seconds to Equalize a Circular Array](https://leetcode.com/problems/minimum-seconds-to-equalize-a-circular-array/) | [2808_minimum_seconds_to_equalize_a_circular_array.ipynb](DSA/Medium/2808_minimum_seconds_to_equalize_a_circular_array.ipynb) |
+| 2811 | [Check if it is Possible to Split Array](https://leetcode.com/problems/check-if-it-is-possible-to-split-array/) | [2811_check_if_it_is_possible_to_split_array.ipynb](DSA/Medium/2811_check_if_it_is_possible_to_split_array.ipynb) |
+| 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
+| 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
+| 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
 | 3858 | [Minimum Bitwise OR From Grid](https://leetcode.com/problems/minimum-bitwise-or-from-grid/) | [3858_minimum_bitwise_or_from_grid.ipynb](DSA/Medium/3858_minimum_bitwise_or_from_grid.ipynb) |
 | 3860 | [Unique Email Groups](https://leetcode.com/problems/unique-email-groups/) | [3860_unique_email_groups.ipynb](DSA/Medium/3860_unique_email_groups.ipynb) |
 | 3862 | [Find the Smallest Balanced Index](https://leetcode.com/problems/find-the-smallest-balanced-index/) | [3862_find_the_smallest_balanced_index.ipynb](DSA/Medium/3862_find_the_smallest_balanced_index.ipynb) |

@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 92
+- Cập nhật: 03/12/2026, sau Đợt 95
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1392/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785, …
+- Medium: 1412/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785, …
 - Hard: 887/920 — ID Hard tiếp theo (từ đầu): 1411, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675, … · (từ cuối đếm lên): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, …
-- Tổng DSA: 3112/3711 (83,9%) — số bài DSA còn lại: 599 (Medium 566, Hard 33)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3127 notebook
+- Tổng DSA: 3132/3711 (84,4%) — số bài DSA còn lại: 579 (Medium 546, Hard 33)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3147 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1323,3 +1323,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Chạy song song với các đợt Medium cuối 1/2/3/5 (mỗi đợt một agent). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 3874 (`validSubarrays(self, nums, k)`), 3865 (`reverseSubarrays(self, nums, k)`), 3860 (`uniqueEmailGroups(self, emails)`). Tên hàm các bài còn lại lấy theo code doocs, cần đối chiếu skeleton thật: 3872 `longestArithmetic`, 3871 `countCommas`, 3868 `minCost`, 3867 `gcdSum`, 3863 `minOperations`, 3862 `smallestBalancedIndex`, 3858 `minimumOR`. 3872: phần giải thích ví dụ 2 của doocs viết [-2,2,6,7] là cấp số cộng nhưng không đúng (hiệu 4,4,1); đáp án 3 vẫn đúng (vét cạn), đã ghi chú trong notebook. Ví dụ phụ đều tự dựng, kiểm chứng vét cạn (đối chiếu lại đề gốc). 3863 xác nhận bằng BFS mọi chuỗi độ dài ≤6; 3868 xác nhận bằng 0-1 BFS; 3862 dựa vào tính chất "tối đa một chỉ số cân bằng". 10 file: 58–67 cell, 27.471–34.802 ký tự, đủ mục 1–20, không lỗi/stderr.
 - Số đếm sau đợt: DSA 3.122 (Easy 833 · Medium 1402 · Hard 887), SQL 13, Shell 2 → README 3.137 = số file; Excel 3.122 "Đã có notebook" ở sheet DSA (3.137 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3998, 3997, 3994, 3993, 3991, 3988, 3987, 3984, 3983, 3980, 3979, 3976, 3975, 3974, 3970, 3969, 3968, 3965, 3964, 3961. Còn 556 bài Medium, 33 bài Hard chưa có.
+
+### Đợt 95 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2789, 2799, 2800, 2802, 2807, 2808, 2811, 2812, 2816, 2817
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2802 (`kthLuckyNumber(self, k)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2789: Ví dụ đều từ đề; test tự dựng đối chiếu vét cạn. Ngăn xếp trái->phải sai (phản ví dụ chính ví dụ 1).; 2799: Ví dụ đều từ đề; test tự dựng đối chiếu brute.; 2800: Ví dụ đều từ đề; test tự dựng đối chiếu vét cạn.; 2802: Premium: đề viết theo doocs, đối chiếu đề gốc nếu có Premium. Ví dụ 1-3 từ doocs; test tự dựng đối chiếu định nghĩa.; 2807: Ví dụ đều từ đề; test tự dựng đối chiếu đặc tả.; 2808: Ví dụ đều từ đề; test tự dựng đối chiếu BFS định nghĩa.; 2811: Ví dụ đều từ đề; test tự dựng đối chiếu định nghĩa (đệ quy/DP đoạn).; 2812: Ví dụ đều từ đề; test tự dựng đối chiếu vét cạn đường đi đơn (n<=5). Cách nộp: BFS đa nguồn + Union-Find theo thùng (viết lại, không chép doocs).; 2816: Ví dụ đều từ đề; test tự dựng đối chiếu phép nhân số nguyên Python. Lưu ý giới hạn int(str)=4300 chữ số trong Python 3.11+ (bài nộp không dùng int).; 2817: 5 cách: vét cạn, insort, SortedList (nộp), Fenwick+nén toạ độ, nhị phân đáp án + deque; có timing n=1e5.
+- Số đếm sau đợt: DSA 3.132 (Easy 833 · Medium 1412 · Hard 887), SQL 13, Shell 2 → README 3.147 = số file; Excel 3.132 "Đã có notebook" ở sheet DSA (3.147 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785, 2786, 2787, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838. Còn 546 bài Medium, 33 bài Hard chưa có.
