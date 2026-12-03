@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3167 notebook** — DSA/Easy: 833 · DSA/Medium: 1432 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3177 notebook** — DSA/Easy: 833 · DSA/Medium: 1442 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1432 bài
+## DSA — Medium — 1442 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2202,6 +2202,16 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 3843 | [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency/) | [3843_first_element_with_unique_frequency.ipynb](DSA/Medium/3843_first_element_with_unique_frequency.ipynb) |
+| 3844 | [Longest Almost-Palindromic Substring](https://leetcode.com/problems/longest-almost-palindromic-substring/) | [3844_longest_almost_palindromic_substring.ipynb](DSA/Medium/3844_longest_almost_palindromic_substring.ipynb) |
+| 3846 | [Total Distance to Type a String Using One Finger](https://leetcode.com/problems/total-distance-to-type-a-string-using-one-finger/) | [3846_total_distance_to_type_a_string_using_one_finger.ipynb](DSA/Medium/3846_total_distance_to_type_a_string_using_one_finger.ipynb) |
+| 3847 | [Find the Score Difference in a Game](https://leetcode.com/problems/find-the-score-difference-in-a-game/) | [3847_find_the_score_difference_in_a_game.ipynb](DSA/Medium/3847_find_the_score_difference_in_a_game.ipynb) |
+| 3848 | [Check Digitorial Permutation](https://leetcode.com/problems/check-digitorial-permutation/) | [3848_check_digitorial_permutation.ipynb](DSA/Medium/3848_check_digitorial_permutation.ipynb) |
+| 3849 | [Maximum Bitwise XOR After Rearrangement](https://leetcode.com/problems/maximum-bitwise-xor-after-rearrangement/) | [3849_maximum_bitwise_xor_after_rearrangement.ipynb](DSA/Medium/3849_maximum_bitwise_xor_after_rearrangement.ipynb) |
+| 3851 | [Maximum Requests Without Violating the Limit](https://leetcode.com/problems/maximum-requests-without-violating-the-limit/) | [3851_maximum_requests_without_violating_the_limit.ipynb](DSA/Medium/3851_maximum_requests_without_violating_the_limit.ipynb) |
+| 3853 | [Merge Close Characters](https://leetcode.com/problems/merge-close-characters/) | [3853_merge_close_characters.ipynb](DSA/Medium/3853_merge_close_characters.ipynb) |
+| 3854 | [Minimum Operations to Make Array Parity Alternating](https://leetcode.com/problems/minimum-operations-to-make-array-parity-alternating/) | [3854_minimum_operations_to_make_array_parity_alternating.ipynb](DSA/Medium/3854_minimum_operations_to_make_array_parity_alternating.ipynb) |
+| 3857 | [Minimum Cost to Split into Ones](https://leetcode.com/problems/minimum-cost-to-split-into-ones/) | [3857_minimum_cost_to_split_into_ones.ipynb](DSA/Medium/3857_minimum_cost_to_split_into_ones.ipynb) |
 | 3858 | [Minimum Bitwise OR From Grid](https://leetcode.com/problems/minimum-bitwise-or-from-grid/) | [3858_minimum_bitwise_or_from_grid.ipynb](DSA/Medium/3858_minimum_bitwise_or_from_grid.ipynb) |
 | 3860 | [Unique Email Groups](https://leetcode.com/problems/unique-email-groups/) | [3860_unique_email_groups.ipynb](DSA/Medium/3860_unique_email_groups.ipynb) |
 | 3862 | [Find the Smallest Balanced Index](https://leetcode.com/problems/find-the-smallest-balanced-index/) | [3862_find_the_smallest_balanced_index.ipynb](DSA/Medium/3862_find_the_smallest_balanced_index.ipynb) |
