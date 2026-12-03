@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 91
+- Cập nhật: 03/12/2026, sau Đợt 93
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1373/1958 — ID Medium tiếp theo (từ đầu): 2664, 2718, 2730, 2731, 2734, 2735, 2737, 2740, 2741, 2743, …
+- Medium: 1382/1958 — ID Medium tiếp theo (từ đầu): 2664, 2718, 2730, 2731, 2734, 2735, 2737, 2740, 2741, 2743, …
 - Hard: 887/920 — ID Hard tiếp theo (từ đầu): 1411, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675, … · (từ cuối đếm lên): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, …
-- Tổng DSA: 3093/3711 (83,3%) — số bài DSA còn lại: 618 (Medium 585, Hard 33)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3108 notebook
+- Tổng DSA: 3102/3711 (83,6%) — số bài DSA còn lại: 609 (Medium 576, Hard 33)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3117 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1296,3 +1296,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2674 (`splitCircularLinkedList(self, list)`), 2689 (`getKthCharacter(self, root, k)`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2674: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; 2689: Premium: đề viết theo hiểu biết/doocs, cần đối chiếu đề gốc; LeetCode xếp Easy (không phải Medium).
 - Số đếm sau đợt: DSA 3.093 (Easy 833 · Medium 1373 · Hard 887), SQL 13, Shell 2 → README 3.108 = số file; Excel 3.093 "Đã có notebook" ở sheet DSA (3.108 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2664, 2718, 2730, 2731, 2734, 2735, 2737, 2740, 2741, 2743, 2745, 2746, 2747, 2749, 2750, 2761, 2762, 2764, 2766, 2767. Còn 585 bài Medium, 33 bài Hard chưa có.
+
+### Đợt 93 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2746, 2747, 2749, 2750, 2761, 2762, 2766, 2767, 2768
+- Lỗi: không có
+- Bỏ qua: 2764 (doocs chưa có đề)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): không có. Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: không có.
+- Số đếm sau đợt: DSA 3.102 (Easy 833 · Medium 1382 · Hard 887), SQL 13, Shell 2 → README 3.117 = số file; Excel 3.102 "Đã có notebook" ở sheet DSA (3.117 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2718, 2730, 2731, 2734, 2735, 2737, 2740, 2741, 2743, 2745, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785. Còn 576 bài Medium, 33 bài Hard chưa có.

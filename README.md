@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3108 notebook** — DSA/Easy: 833 · DSA/Medium: 1373 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3117 notebook** — DSA/Easy: 833 · DSA/Medium: 1382 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1373 bài
+## DSA — Medium — 1382 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2173,6 +2173,15 @@ Shell/                            bài Shell (Bash)
 | 2708 | [Maximum Strength of a Group](https://leetcode.com/problems/maximum-strength-of-a-group/) | [2708_maximum_strength_of_a_group.ipynb](DSA/Medium/2708_maximum_strength_of_a_group.ipynb) |
 | 2711 | [Difference of Number of Distinct Values on Diagonals](https://leetcode.com/problems/difference-of-number-of-distinct-values-on-diagonals/) | [2711_difference_of_number_of_distinct_values_on_diagonals.ipynb](DSA/Medium/2711_difference_of_number_of_distinct_values_on_diagonals.ipynb) |
 | 2712 | [Minimum Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-cost-to-make-all-characters-equal/) | [2712_minimum_cost_to_make_all_characters_equal.ipynb](DSA/Medium/2712_minimum_cost_to_make_all_characters_equal.ipynb) |
+| 2746 | [Decremental String Concatenation](https://leetcode.com/problems/decremental-string-concatenation/) | [2746_decremental_string_concatenation.ipynb](DSA/Medium/2746_decremental_string_concatenation.ipynb) |
+| 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | [2747_count_zero_request_servers.ipynb](DSA/Medium/2747_count_zero_request_servers.ipynb) |
+| 2749 | [Minimum Operations to Make the Integer Zero](https://leetcode.com/problems/minimum-operations-to-make-the-integer-zero/) | [2749_minimum_operations_to_make_the_integer_zero.ipynb](DSA/Medium/2749_minimum_operations_to_make_the_integer_zero.ipynb) |
+| 2750 | [Ways to Split Array Into Good Subarrays](https://leetcode.com/problems/ways-to-split-array-into-good-subarrays/) | [2750_ways_to_split_array_into_good_subarrays.ipynb](DSA/Medium/2750_ways_to_split_array_into_good_subarrays.ipynb) |
+| 2761 | [Prime Pairs With Target Sum](https://leetcode.com/problems/prime-pairs-with-target-sum/) | [2761_prime_pairs_with_target_sum.ipynb](DSA/Medium/2761_prime_pairs_with_target_sum.ipynb) |
+| 2762 | [Continuous Subarrays](https://leetcode.com/problems/continuous-subarrays/) | [2762_continuous_subarrays.ipynb](DSA/Medium/2762_continuous_subarrays.ipynb) |
+| 2766 | [Relocate Marbles](https://leetcode.com/problems/relocate-marbles/) | [2766_relocate_marbles.ipynb](DSA/Medium/2766_relocate_marbles.ipynb) |
+| 2767 | [Partition String Into Minimum Beautiful Substrings](https://leetcode.com/problems/partition-string-into-minimum-beautiful-substrings/) | [2767_partition_string_into_minimum_beautiful_substrings.ipynb](DSA/Medium/2767_partition_string_into_minimum_beautiful_substrings.ipynb) |
+| 2768 | [Number of Black Blocks](https://leetcode.com/problems/number-of-black-blocks/) | [2768_number_of_black_blocks.ipynb](DSA/Medium/2768_number_of_black_blocks.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
