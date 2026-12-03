@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 93
+- Cập nhật: 03/12/2026, sau Đợt 92
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1382/1958 — ID Medium tiếp theo (từ đầu): 2664, 2718, 2730, 2731, 2734, 2735, 2737, 2740, 2741, 2743, …
+- Medium: 1392/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785, …
 - Hard: 887/920 — ID Hard tiếp theo (từ đầu): 1411, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675, … · (từ cuối đếm lên): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, …
-- Tổng DSA: 3102/3711 (83,6%) — số bài DSA còn lại: 609 (Medium 576, Hard 33)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3117 notebook
+- Tổng DSA: 3112/3711 (83,9%) — số bài DSA còn lại: 599 (Medium 566, Hard 33)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3127 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1305,3 +1305,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): không có. Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: không có.
 - Số đếm sau đợt: DSA 3.102 (Easy 833 · Medium 1382 · Hard 887), SQL 13, Shell 2 → README 3.117 = số file; Excel 3.102 "Đã có notebook" ở sheet DSA (3.117 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2664, 2718, 2730, 2731, 2734, 2735, 2737, 2740, 2741, 2743, 2745, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785. Còn 576 bài Medium, 33 bài Hard chưa có.
+
+### Đợt 92 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2718, 2730, 2731, 2734, 2735, 2737, 2740, 2741, 2743, 2745
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2737 (`minimumDistance(self, n: int, edges: List[List[int]], s: int, marked: List[int]) -> int`), 2743 (`numberOfSpecialSubstrings(self, s: str) -> int`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2731: Mẹo đi xuyên qua nhau được kiểm chứng bằng mô phỏng va chạm nửa giây.; 2735: Mô hình cửa sổ min được kiểm chứng bằng DP bitmask mô phỏng đúng đề.; 2740: pairwise cần Python >= 3.10.; 2741: bitmask DP; kiem chung voi 14! mod p; 2743: Premium; skeleton name assumed from doocs solution; 2745: formula verified by brute/DP over [1,50]^3.
+- Số đếm sau đợt: DSA 3.112 (Easy 833 · Medium 1392 · Hard 887), SQL 13, Shell 2 → README 3.127 = số file; Excel 3.112 "Đã có notebook" ở sheet DSA (3.127 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2770, 2771, 2772, 2773, 2779, 2780, 2782, 2785, 2786, 2787, 2789, 2799, 2800, 2802, 2807, 2808, 2811, 2812. Còn 566 bài Medium, 33 bài Hard chưa có.

@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3117 notebook** — DSA/Easy: 833 · DSA/Medium: 1382 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3127 notebook** — DSA/Easy: 833 · DSA/Medium: 1392 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1382 bài
+## DSA — Medium — 1392 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2173,6 +2173,16 @@ Shell/                            bài Shell (Bash)
 | 2708 | [Maximum Strength of a Group](https://leetcode.com/problems/maximum-strength-of-a-group/) | [2708_maximum_strength_of_a_group.ipynb](DSA/Medium/2708_maximum_strength_of_a_group.ipynb) |
 | 2711 | [Difference of Number of Distinct Values on Diagonals](https://leetcode.com/problems/difference-of-number-of-distinct-values-on-diagonals/) | [2711_difference_of_number_of_distinct_values_on_diagonals.ipynb](DSA/Medium/2711_difference_of_number_of_distinct_values_on_diagonals.ipynb) |
 | 2712 | [Minimum Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-cost-to-make-all-characters-equal/) | [2712_minimum_cost_to_make_all_characters_equal.ipynb](DSA/Medium/2712_minimum_cost_to_make_all_characters_equal.ipynb) |
+| 2718 | [Sum of Matrix After Queries](https://leetcode.com/problems/sum-of-matrix-after-queries/) | [2718_sum_of_matrix_after_queries.ipynb](DSA/Medium/2718_sum_of_matrix_after_queries.ipynb) |
+| 2730 | [Find the Longest Semi-Repetitive Substring](https://leetcode.com/problems/find-the-longest-semi-repetitive-substring/) | [2730_find_the_longest_semi_repetitive_substring.ipynb](DSA/Medium/2730_find_the_longest_semi_repetitive_substring.ipynb) |
+| 2731 | [Movement of Robots](https://leetcode.com/problems/movement-of-robots/) | [2731_movement_of_robots.ipynb](DSA/Medium/2731_movement_of_robots.ipynb) |
+| 2734 | [Lexicographically Smallest String After Substring Operation](https://leetcode.com/problems/lexicographically-smallest-string-after-substring-operation/) | [2734_lexicographically_smallest_string_after_substring_operation.ipynb](DSA/Medium/2734_lexicographically_smallest_string_after_substring_operation.ipynb) |
+| 2735 | [Collecting Chocolates](https://leetcode.com/problems/collecting-chocolates/) | [2735_collecting_chocolates.ipynb](DSA/Medium/2735_collecting_chocolates.ipynb) |
+| 2737 | [Find the Closest Marked Node](https://leetcode.com/problems/find-the-closest-marked-node/) | [2737_find_the_closest_marked_node.ipynb](DSA/Medium/2737_find_the_closest_marked_node.ipynb) |
+| 2740 | [Find the Value of the Partition](https://leetcode.com/problems/find-the-value-of-the-partition/) | [2740_find_the_value_of_the_partition.ipynb](DSA/Medium/2740_find_the_value_of_the_partition.ipynb) |
+| 2741 | [Special Permutations](https://leetcode.com/problems/special-permutations/) | [2741_special_permutations.ipynb](DSA/Medium/2741_special_permutations.ipynb) |
+| 2743 | [Count Substrings Without Repeating Character](https://leetcode.com/problems/count-substrings-without-repeating-character/) | [2743_count_substrings_without_repeating_character.ipynb](DSA/Medium/2743_count_substrings_without_repeating_character.ipynb) |
+| 2745 | [Construct the Longest New String](https://leetcode.com/problems/construct-the-longest-new-string/) | [2745_construct_the_longest_new_string.ipynb](DSA/Medium/2745_construct_the_longest_new_string.ipynb) |
 | 2746 | [Decremental String Concatenation](https://leetcode.com/problems/decremental-string-concatenation/) | [2746_decremental_string_concatenation.ipynb](DSA/Medium/2746_decremental_string_concatenation.ipynb) |
 | 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | [2747_count_zero_request_servers.ipynb](DSA/Medium/2747_count_zero_request_servers.ipynb) |
 | 2749 | [Minimum Operations to Make the Integer Zero](https://leetcode.com/problems/minimum-operations-to-make-the-integer-zero/) | [2749_minimum_operations_to_make_the_integer_zero.ipynb](DSA/Medium/2749_minimum_operations_to_make_the_integer_zero.ipynb) |
