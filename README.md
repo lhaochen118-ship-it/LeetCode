@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3127 notebook** — DSA/Easy: 833 · DSA/Medium: 1392 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3137 notebook** — DSA/Easy: 833 · DSA/Medium: 1402 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1392 bài
+## DSA — Medium — 1402 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2192,6 +2192,16 @@ Shell/                            bài Shell (Bash)
 | 2766 | [Relocate Marbles](https://leetcode.com/problems/relocate-marbles/) | [2766_relocate_marbles.ipynb](DSA/Medium/2766_relocate_marbles.ipynb) |
 | 2767 | [Partition String Into Minimum Beautiful Substrings](https://leetcode.com/problems/partition-string-into-minimum-beautiful-substrings/) | [2767_partition_string_into_minimum_beautiful_substrings.ipynb](DSA/Medium/2767_partition_string_into_minimum_beautiful_substrings.ipynb) |
 | 2768 | [Number of Black Blocks](https://leetcode.com/problems/number-of-black-blocks/) | [2768_number_of_black_blocks.ipynb](DSA/Medium/2768_number_of_black_blocks.ipynb) |
+| 3858 | [Minimum Bitwise OR From Grid](https://leetcode.com/problems/minimum-bitwise-or-from-grid/) | [3858_minimum_bitwise_or_from_grid.ipynb](DSA/Medium/3858_minimum_bitwise_or_from_grid.ipynb) |
+| 3860 | [Unique Email Groups](https://leetcode.com/problems/unique-email-groups/) | [3860_unique_email_groups.ipynb](DSA/Medium/3860_unique_email_groups.ipynb) |
+| 3862 | [Find the Smallest Balanced Index](https://leetcode.com/problems/find-the-smallest-balanced-index/) | [3862_find_the_smallest_balanced_index.ipynb](DSA/Medium/3862_find_the_smallest_balanced_index.ipynb) |
+| 3863 | [Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | [3863_minimum_operations_to_sort_a_string.ipynb](DSA/Medium/3863_minimum_operations_to_sort_a_string.ipynb) |
+| 3865 | [Reverse K Subarrays](https://leetcode.com/problems/reverse-k-subarrays/) | [3865_reverse_k_subarrays.ipynb](DSA/Medium/3865_reverse_k_subarrays.ipynb) |
+| 3867 | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | [3867_sum_of_gcd_of_formed_pairs.ipynb](DSA/Medium/3867_sum_of_gcd_of_formed_pairs.ipynb) |
+| 3868 | [Minimum Cost to Equalize Arrays Using Swaps](https://leetcode.com/problems/minimum-cost-to-equalize-arrays-using-swaps/) | [3868_minimum_cost_to_equalize_arrays_using_swaps.ipynb](DSA/Medium/3868_minimum_cost_to_equalize_arrays_using_swaps.ipynb) |
+| 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | [3871_count_commas_in_range_ii.ipynb](DSA/Medium/3871_count_commas_in_range_ii.ipynb) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | [3872_longest_arithmetic_sequence_after_changing_at_most_one_element.ipynb](DSA/Medium/3872_longest_arithmetic_sequence_after_changing_at_most_one_element.ipynb) |
+| 3874 | [Valid Subarrays With Exactly One Peak](https://leetcode.com/problems/valid-subarrays-with-exactly-one-peak/) | [3874_valid_subarrays_with_exactly_one_peak.ipynb](DSA/Medium/3874_valid_subarrays_with_exactly_one_peak.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
