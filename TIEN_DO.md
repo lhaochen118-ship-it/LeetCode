@@ -1600,3 +1600,9 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Đợt Medium cuối 21 chỉ commit PHẦN ĐÃ HOÀN THÀNH (các bài còn lại ở mục Bỏ qua sẽ làm ở lượt sau, do 1 agent chạy tuần tự trong đợt này). Đề chỉ dựa vào doocs (bài ID ~3066–3342), cần đối chiếu đề gốc và chữ ký hàm; bài Premium có ghi chú ở cell đầu mỗi notebook, tên hàm lấy theo doocs hoặc suy từ skeleton chuẩn khi doocs không có code Python (đã ghi trong từng notebook). Ví dụ phụ đều tự dựng, kiểm vét cạn (đối chiếu lại đề gốc). Mỗi file đã qua check_nb: đủ mục 1–20, chạy sạch, không lỗi/stderr.
 - Số đếm sau đợt: DSA 3.660 (Easy 833 · Medium 1907 · Hard 920), SQL 13, Shell 2 → README 3.675 = số file; Excel 3.660 "Đã có notebook" ở sheet DSA (3.675 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3572, 3295, 3294, 3291, 3290, 3286, 3284, 3282, 3281, 3275, 3271, 3265, 3259, 3255, 3254, 3253, 3249, 3247, 3243, 3240. Còn 51 bài Medium, 0 bài Hard chưa có.
+
+### Ghi chú tạm dừng — 04/12/2026 05:30 (GMT+7)
+
+- Tạm dừng theo yêu cầu (đồng thời các agent chạm giới hạn usage 5 giờ). Đã commit phần hoàn thành của Đợt Medium cuối 19, 20, 21 (22 + 29 + 24 bài).
+- Bỏ qua (doocs không có đề): 3572, 2764, 2664 (Medium).
+- Còn lại của các đợt đang dở, sẽ làm khi chạy tiếp: xem dòng "Bỏ qua" của từng đợt Medium cuối 19, 20, 21 ở trên (19: 20 bài, 20: 13 bài, 21: 15 bài).
