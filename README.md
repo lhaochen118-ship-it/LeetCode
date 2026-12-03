@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3049 notebook** — DSA/Easy: 833 · DSA/Medium: 1344 · DSA/Hard: 857 · SQL: 13 · Shell: 2
+**Tổng: 3059 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 857 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1344 bài
+## DSA — Medium — 1354 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2144,6 +2144,16 @@ Shell/                            bài Shell (Bash)
 | 2606 | [Find the Substring With Maximum Cost](https://leetcode.com/problems/find-the-substring-with-maximum-cost/) | [2606_find_the_substring_with_maximum_cost.ipynb](DSA/Medium/2606_find_the_substring_with_maximum_cost.ipynb) |
 | 2607 | [Make K-Subarray Sums Equal](https://leetcode.com/problems/make-k-subarray-sums-equal/) | [2607_make_k_subarray_sums_equal.ipynb](DSA/Medium/2607_make_k_subarray_sums_equal.ipynb) |
 | 2610 | [Convert an Array Into a 2D Array With Conditions](https://leetcode.com/problems/convert-an-array-into-a-2d-array-with-conditions/) | [2610_convert_an_array_into_a_2d_array_with_conditions.ipynb](DSA/Medium/2610_convert_an_array_into_a_2d_array_with_conditions.ipynb) |
+| 2611 | [Mice and Cheese](https://leetcode.com/problems/mice-and-cheese/) | [2611_mice_and_cheese.ipynb](DSA/Medium/2611_mice_and_cheese.ipynb) |
+| 2615 | [Sum of Distances](https://leetcode.com/problems/sum-of-distances/) | [2615_sum_of_distances.ipynb](DSA/Medium/2615_sum_of_distances.ipynb) |
+| 2616 | [Minimize the Maximum Difference of Pairs](https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs/) | [2616_minimize_the_maximum_difference_of_pairs.ipynb](DSA/Medium/2616_minimize_the_maximum_difference_of_pairs.ipynb) |
+| 2638 | [Count the Number of K-Free Subsets](https://leetcode.com/problems/count-the-number-of-k-free-subsets/) | [2638_count_the_number_of_k_free_subsets.ipynb](DSA/Medium/2638_count_the_number_of_k_free_subsets.ipynb) |
+| 2640 | [Find the Score of All Prefixes of an Array](https://leetcode.com/problems/find-the-score-of-all-prefixes-of-an-array/) | [2640_find_the_score_of_all_prefixes_of_an_array.ipynb](DSA/Medium/2640_find_the_score_of_all_prefixes_of_an_array.ipynb) |
+| 2641 | [Cousins in Binary Tree II](https://leetcode.com/problems/cousins-in-binary-tree-ii/) | [2641_cousins_in_binary_tree_ii.ipynb](DSA/Medium/2641_cousins_in_binary_tree_ii.ipynb) |
+| 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | [2645_minimum_additions_to_make_valid_string.ipynb](DSA/Medium/2645_minimum_additions_to_make_valid_string.ipynb) |
+| 2653 | [Sliding Subarray Beauty](https://leetcode.com/problems/sliding-subarray-beauty/) | [2653_sliding_subarray_beauty.ipynb](DSA/Medium/2653_sliding_subarray_beauty.ipynb) |
+| 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | [2654_minimum_number_of_operations_to_make_all_array_elements_equal_to_1.ipynb](DSA/Medium/2654_minimum_number_of_operations_to_make_all_array_elements_equal_to_1.ipynb) |
+| 2655 | [Find Maximal Uncovered Ranges](https://leetcode.com/problems/find-maximal-uncovered-ranges/) | [2655_find_maximal_uncovered_ranges.ipynb](DSA/Medium/2655_find_maximal_uncovered_ranges.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
