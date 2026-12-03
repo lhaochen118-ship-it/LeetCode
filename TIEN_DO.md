@@ -1591,3 +1591,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Đợt Medium cuối 20 chỉ commit PHẦN ĐÃ HOÀN THÀNH (các bài còn lại ở mục Bỏ qua sẽ làm ở lượt sau, do 1 agent chạy tuần tự trong đợt này). Đề chỉ dựa vào doocs (bài ID ~3066–3342), cần đối chiếu đề gốc và chữ ký hàm; bài Premium có ghi chú ở cell đầu mỗi notebook, tên hàm lấy theo doocs hoặc suy từ skeleton chuẩn khi doocs không có code Python (đã ghi trong từng notebook). Ví dụ phụ đều tự dựng, kiểm vét cạn (đối chiếu lại đề gốc). Mỗi file đã qua check_nb: đủ mục 1–20, chạy sạch, không lỗi/stderr.
 - Số đếm sau đợt: DSA 3.636 (Easy 833 · Medium 1883 · Hard 920), SQL 13, Shell 2 → README 3.651 = số file; Excel 3.636 "Đã có notebook" ở sheet DSA (3.651 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3572, 3295, 3294, 3291, 3290, 3286, 3284, 3282, 3281, 3275, 3271, 3265, 3259, 3255, 3254, 3253, 3249, 3247, 3243, 3240. Còn 75 bài Medium, 0 bài Hard chưa có.
+
+### Đợt Medium cuối 21 (một phần) (nhóm Medium, tính từ cuối danh sách đếm lên; khối 3147–3096) — 03/12/2026
+
+- Đã xong (Medium): 3147, 3144, 3143, 3138, 3137, 3135, 3133, 3132, 3129, 3128, 3125, 3122, 3121, 3119, 3115, 3112, 3111, 3109, 3107, 3106, 3101, 3100, 3097, 3096
+- Lỗi: không có
+- Bỏ qua: chưa làm (tạm dừng do hết giới hạn usage 5 giờ và theo yêu cầu dừng lúc 5h30 sáng 4/12/2026 GMT+7): 3094, 3092, 3091, 3085, 3084, 3081, 3080, 3078, 3076, 3075, 3073, 3071, 3070, 3067, 3066
+- Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Đợt Medium cuối 21 chỉ commit PHẦN ĐÃ HOÀN THÀNH (các bài còn lại ở mục Bỏ qua sẽ làm ở lượt sau, do 1 agent chạy tuần tự trong đợt này). Đề chỉ dựa vào doocs (bài ID ~3066–3342), cần đối chiếu đề gốc và chữ ký hàm; bài Premium có ghi chú ở cell đầu mỗi notebook, tên hàm lấy theo doocs hoặc suy từ skeleton chuẩn khi doocs không có code Python (đã ghi trong từng notebook). Ví dụ phụ đều tự dựng, kiểm vét cạn (đối chiếu lại đề gốc). Mỗi file đã qua check_nb: đủ mục 1–20, chạy sạch, không lỗi/stderr.
+- Số đếm sau đợt: DSA 3.660 (Easy 833 · Medium 1907 · Hard 920), SQL 13, Shell 2 → README 3.675 = số file; Excel 3.660 "Đã có notebook" ở sheet DSA (3.675 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3572, 3295, 3294, 3291, 3290, 3286, 3284, 3282, 3281, 3275, 3271, 3265, 3259, 3255, 3254, 3253, 3249, 3247, 3243, 3240. Còn 51 bài Medium, 0 bài Hard chưa có.
