@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3300 notebook** — DSA/Easy: 833 · DSA/Medium: 1532 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3320 notebook** — DSA/Easy: 833 · DSA/Medium: 1552 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1532 bài
+## DSA — Medium — 1552 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,26 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 3618 | [Split Array by Prime Indices](https://leetcode.com/problems/split-array-by-prime-indices/) | [3618_split_array_by_prime_indices.ipynb](DSA/Medium/3618_split_array_by_prime_indices.ipynb) |
+| 3619 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | [3619_count_islands_with_total_value_divisible_by_k.ipynb](DSA/Medium/3619_count_islands_with_total_value_divisible_by_k.ipynb) |
+| 3623 | [Count Number of Trapezoids I](https://leetcode.com/problems/count-number-of-trapezoids-i/) | [3623_count_number_of_trapezoids_i.ipynb](DSA/Medium/3623_count_number_of_trapezoids_i.ipynb) |
+| 3627 | [Maximum Median Sum of Subsequences of Size 3](https://leetcode.com/problems/maximum-median-sum-of-subsequences-of-size-3/) | [3627_maximum_median_sum_of_subsequences_of_size_3.ipynb](DSA/Medium/3627_maximum_median_sum_of_subsequences_of_size_3.ipynb) |
+| 3628 | [Maximum Number of Subsequences After One Inserting](https://leetcode.com/problems/maximum-number-of-subsequences-after-one-inserting/) | [3628_maximum_number_of_subsequences_after_one_inserting.ipynb](DSA/Medium/3628_maximum_number_of_subsequences_after_one_inserting.ipynb) |
+| 3629 | [Minimum Jumps to Reach End via Prime Teleportation](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | [3629_minimum_jumps_to_reach_end_via_prime_teleportation.ipynb](DSA/Medium/3629_minimum_jumps_to_reach_end_via_prime_teleportation.ipynb) |
+| 3631 | [Sort Threats by Severity and Exploitability](https://leetcode.com/problems/sort-threats-by-severity-and-exploitability/) | [3631_sort_threats_by_severity_and_exploitability.ipynb](DSA/Medium/3631_sort_threats_by_severity_and_exploitability.ipynb) |
+| 3634 | [Minimum Removals to Balance Array](https://leetcode.com/problems/minimum-removals-to-balance-array/) | [3634_minimum_removals_to_balance_array.ipynb](DSA/Medium/3634_minimum_removals_to_balance_array.ipynb) |
+| 3635 | [Earliest Finish Time for Land and Water Rides II](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii/) | [3635_earliest_finish_time_for_land_and_water_rides_ii.ipynb](DSA/Medium/3635_earliest_finish_time_for_land_and_water_rides_ii.ipynb) |
+| 3638 | [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) | [3638_maximum_balanced_shipments.ipynb](DSA/Medium/3638_maximum_balanced_shipments.ipynb) |
+| 3639 | [Minimum Time to Activate String](https://leetcode.com/problems/minimum-time-to-activate-string/) | [3639_minimum_time_to_activate_string.ipynb](DSA/Medium/3639_minimum_time_to_activate_string.ipynb) |
+| 3641 | [Longest Semi-Repeating Subarray](https://leetcode.com/problems/longest-semi-repeating-subarray/) | [3641_longest_semi_repeating_subarray.ipynb](DSA/Medium/3641_longest_semi_repeating_subarray.ipynb) |
+| 3644 | [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | [3644_maximum_k_to_sort_a_permutation.ipynb](DSA/Medium/3644_maximum_k_to_sort_a_permutation.ipynb) |
+| 3645 | [Maximum Total from Optimal Activation Order](https://leetcode.com/problems/maximum-total-from-optimal-activation-order/) | [3645_maximum_total_from_optimal_activation_order.ipynb](DSA/Medium/3645_maximum_total_from_optimal_activation_order.ipynb) |
+| 3647 | [Maximum Weight in Two Bags](https://leetcode.com/problems/maximum-weight-in-two-bags/) | [3647_maximum_weight_in_two_bags.ipynb](DSA/Medium/3647_maximum_weight_in_two_bags.ipynb) |
+| 3648 | [Minimum Sensors to Cover Grid](https://leetcode.com/problems/minimum-sensors-to-cover-grid/) | [3648_minimum_sensors_to_cover_grid.ipynb](DSA/Medium/3648_minimum_sensors_to_cover_grid.ipynb) |
+| 3649 | [Number of Perfect Pairs](https://leetcode.com/problems/number-of-perfect-pairs/) | [3649_number_of_perfect_pairs.ipynb](DSA/Medium/3649_number_of_perfect_pairs.ipynb) |
+| 3650 | [Minimum Cost Path with Edge Reversals](https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/) | [3650_minimum_cost_path_with_edge_reversals.ipynb](DSA/Medium/3650_minimum_cost_path_with_edge_reversals.ipynb) |
+| 3652 | [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) | [3652_best_time_to_buy_and_sell_stock_using_strategy.ipynb](DSA/Medium/3652_best_time_to_buy_and_sell_stock_using_strategy.ipynb) |
+| 3653 | [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) | [3653_xor_after_range_multiplication_queries_i.ipynb](DSA/Medium/3653_xor_after_range_multiplication_queries_i.ipynb) |
 | 3773 | [Maximum Number of Equal Length Runs](https://leetcode.com/problems/maximum-number-of-equal-length-runs/) | [3773_maximum_number_of_equal_length_runs.ipynb](DSA/Medium/3773_maximum_number_of_equal_length_runs.ipynb) |
 | 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | [3775_reverse_words_with_same_vowel_count.ipynb](DSA/Medium/3775_reverse_words_with_same_vowel_count.ipynb) |
 | 3776 | [Minimum Moves to Balance Circular Array](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/) | [3776_minimum_moves_to_balance_circular_array.ipynb](DSA/Medium/3776_minimum_moves_to_balance_circular_array.ipynb) |
