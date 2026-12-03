@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3147 notebook** — DSA/Easy: 833 · DSA/Medium: 1412 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3167 notebook** — DSA/Easy: 833 · DSA/Medium: 1432 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1412 bài
+## DSA — Medium — 1432 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,26 @@ Shell/                            bài Shell (Bash)
 | 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | [3871_count_commas_in_range_ii.ipynb](DSA/Medium/3871_count_commas_in_range_ii.ipynb) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | [3872_longest_arithmetic_sequence_after_changing_at_most_one_element.ipynb](DSA/Medium/3872_longest_arithmetic_sequence_after_changing_at_most_one_element.ipynb) |
 | 3874 | [Valid Subarrays With Exactly One Peak](https://leetcode.com/problems/valid-subarrays-with-exactly-one-peak/) | [3874_valid_subarrays_with_exactly_one_peak.ipynb](DSA/Medium/3874_valid_subarrays_with_exactly_one_peak.ipynb) |
+| 3876 | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | [3876_construct_uniform_parity_array_ii.ipynb](DSA/Medium/3876_construct_uniform_parity_array_ii.ipynb) |
+| 3877 | [Minimum Removals to Achieve Target XOR](https://leetcode.com/problems/minimum-removals-to-achieve-target-xor/) | [3877_minimum_removals_to_achieve_target_xor.ipynb](DSA/Medium/3877_minimum_removals_to_achieve_target_xor.ipynb) |
+| 3879 | [Maximum Distinct Path Sum in a Binary Tree](https://leetcode.com/problems/maximum-distinct-path-sum-in-a-binary-tree/) | [3879_maximum_distinct_path_sum_in_a_binary_tree.ipynb](DSA/Medium/3879_maximum_distinct_path_sum_in_a_binary_tree.ipynb) |
+| 3881 | [Direction Assignments with Exactly K Visible People](https://leetcode.com/problems/direction-assignments-with-exactly-k-visible-people/) | [3881_direction_assignments_with_exactly_k_visible_people.ipynb](DSA/Medium/3881_direction_assignments_with_exactly_k_visible_people.ipynb) |
+| 3882 | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | [3882_minimum_xor_path_in_a_grid.ipynb](DSA/Medium/3882_minimum_xor_path_in_a_grid.ipynb) |
+| 3885 | [Design Event Manager](https://leetcode.com/problems/design-event-manager/) | [3885_design_event_manager.ipynb](DSA/Medium/3885_design_event_manager.ipynb) |
+| 3889 | [Mirror Frequency Distance](https://leetcode.com/problems/mirror-frequency-distance/) | [3889_mirror_frequency_distance.ipynb](DSA/Medium/3889_mirror_frequency_distance.ipynb) |
+| 3890 | [Integers With Multiple Sum of Two Cubes](https://leetcode.com/problems/integers-with-multiple-sum-of-two-cubes/) | [3890_integers_with_multiple_sum_of_two_cubes.ipynb](DSA/Medium/3890_integers_with_multiple_sum_of_two_cubes.ipynb) |
+| 3891 | [Minimum Increase to Maximize Special Indices](https://leetcode.com/problems/minimum-increase-to-maximize-special-indices/) | [3891_minimum_increase_to_maximize_special_indices.ipynb](DSA/Medium/3891_minimum_increase_to_maximize_special_indices.ipynb) |
+| 3893 | [Maximum Team Size with Overlapping Intervals](https://leetcode.com/problems/maximum-team-size-with-overlapping-intervals/) | [3893_maximum_team_size_with_overlapping_intervals.ipynb](DSA/Medium/3893_maximum_team_size_with_overlapping_intervals.ipynb) |
+| 3895 | [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances/) | [3895_count_digit_appearances.ipynb](DSA/Medium/3895_count_digit_appearances.ipynb) |
+| 3896 | [Minimum Operations to Transform Array into Alternating Prime](https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/) | [3896_minimum_operations_to_transform_array_into_alternating_prime.ipynb](DSA/Medium/3896_minimum_operations_to_transform_array_into_alternating_prime.ipynb) |
+| 3899 | [Angles of a Triangle](https://leetcode.com/problems/angles-of-a-triangle/) | [3899_angles_of_a_triangle.ipynb](DSA/Medium/3899_angles_of_a_triangle.ipynb) |
+| 3900 | [Longest Balanced Substring After One Swap](https://leetcode.com/problems/longest-balanced-substring-after-one-swap/) | [3900_longest_balanced_substring_after_one_swap.ipynb](DSA/Medium/3900_longest_balanced_substring_after_one_swap.ipynb) |
+| 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) | [3904_smallest_stable_index_ii.ipynb](DSA/Medium/3904_smallest_stable_index_ii.ipynb) |
+| 3905 | [Multi Source Flood Fill](https://leetcode.com/problems/multi-source-flood-fill/) | [3905_multi_source_flood_fill.ipynb](DSA/Medium/3905_multi_source_flood_fill.ipynb) |
+| 3907 | [Count Smaller Elements With Opposite Parity](https://leetcode.com/problems/count-smaller-elements-with-opposite-parity/) | [3907_count_smaller_elements_with_opposite_parity.ipynb](DSA/Medium/3907_count_smaller_elements_with_opposite_parity.ipynb) |
+| 3909 | [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts/) | [3909_compare_sums_of_bitonic_parts.ipynb](DSA/Medium/3909_compare_sums_of_bitonic_parts.ipynb) |
+| 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency/) | [3913_sort_vowels_by_frequency.ipynb](DSA/Medium/3913_sort_vowels_by_frequency.ipynb) |
+| 3914 | [Minimum Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/) | [3914_minimum_operations_to_make_array_non_decreasing.ipynb](DSA/Medium/3914_minimum_operations_to_make_array_non_decreasing.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
