@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 97
+- Cập nhật: 03/12/2026, sau Đợt 96
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1692/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
+- Medium: 1712/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 3012, 3015, 3016, 3020, 3021, 3023, 3025, 3026, …
 - Hard: 920/920 — ID Hard tiếp theo (từ đầu): , … · (từ cuối đếm lên): , …
-- Tổng DSA: 3445/3711 (92,8%) — số bài DSA còn lại: 266 (Medium 266, Hard 0)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3460 notebook
+- Tổng DSA: 3465/3711 (93,4%) — số bài DSA còn lại: 246 (Medium 246, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3480 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1498,3 +1498,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
     def maxProfit(self, prices: List[int], profits: List[int]) -> int:`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2863: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc nếu có Premium; 2892: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc nếu có Premium; 2898: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc nếu có Premium; 2907: Premium: đề viết theo hiểu biết/doocs, đối chiếu đề gốc.
 - Số đếm sau đợt: DSA 3.445 (Easy 833 · Medium 1692 · Hard 920), SQL 13, Shell 2 → README 3.460 = số file; Excel 3.445 "Đã có notebook" ở sheet DSA (3.460 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 266 bài Medium, 0 bài Hard chưa có.
+
+### Đợt 96 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857, 2860, 2861
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2832 (`class Solution: def maximumLengthOfRanges(self, nums: List[int]) -> List[int]`), 2838 (`class Solution: def maximumCoins(self, heroes: List[int], monsters: List[int], coins: List[int]) -> List[int]`), 2847 (`class Solution: def smallestNumber(self, n: int) -> str`), 2852 (`class Solution: def sumRemoteness(self, grid: List[List[int]]) -> int`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2852: Premium; ví dụ doocs đã kiểm bằng brute force, đối chiếu đề gốc.
+- Số đếm sau đợt: DSA 3.465 (Easy 833 · Medium 1712 · Hard 920), SQL 13, Shell 2 → README 3.480 = số file; Excel 3.465 "Đã có notebook" ở sheet DSA (3.480 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 3012, 3015, 3016, 3020, 3021, 3023, 3025, 3026, 3029, 3030, 3034, 3035, 3039, 3040, 3043, 3044, 3047, 3048. Còn 246 bài Medium, 0 bài Hard chưa có.

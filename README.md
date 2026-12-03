@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3460 notebook** — DSA/Easy: 833 · DSA/Medium: 1692 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3480 notebook** — DSA/Easy: 833 · DSA/Medium: 1712 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1692 bài
+## DSA — Medium — 1712 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,26 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 2825 | [Make String a Subsequence Using Cyclic Increments](https://leetcode.com/problems/make-string-a-subsequence-using-cyclic-increments/) | [2825_make_string_a_subsequence_using_cyclic_increments.ipynb](DSA/Medium/2825_make_string_a_subsequence_using_cyclic_increments.ipynb) |
+| 2826 | [Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups/) | [2826_sorting_three_groups.ipynb](DSA/Medium/2826_sorting_three_groups.ipynb) |
+| 2829 | [Determine the Minimum Sum of a k-avoiding Array](https://leetcode.com/problems/determine-the-minimum-sum-of-a-k-avoiding-array/) | [2829_determine_the_minimum_sum_of_a_k_avoiding_array.ipynb](DSA/Medium/2829_determine_the_minimum_sum_of_a_k_avoiding_array.ipynb) |
+| 2830 | [Maximize the Profit as the Salesman](https://leetcode.com/problems/maximize-the-profit-as-the-salesman/) | [2830_maximize_the_profit_as_the_salesman.ipynb](DSA/Medium/2830_maximize_the_profit_as_the_salesman.ipynb) |
+| 2831 | [Find the Longest Equal Subarray](https://leetcode.com/problems/find-the-longest-equal-subarray/) | [2831_find_the_longest_equal_subarray.ipynb](DSA/Medium/2831_find_the_longest_equal_subarray.ipynb) |
+| 2832 | [Maximal Range That Each Element Is Maximum in It](https://leetcode.com/problems/maximal-range-that-each-element-is-maximum-in-it/) | [2832_maximal_range_that_each_element_is_maximum_in_it.ipynb](DSA/Medium/2832_maximal_range_that_each_element_is_maximum_in_it.ipynb) |
+| 2834 | [Find the Minimum Possible Sum of a Beautiful Array](https://leetcode.com/problems/find-the-minimum-possible-sum-of-a-beautiful-array/) | [2834_find_the_minimum_possible_sum_of_a_beautiful_array.ipynb](DSA/Medium/2834_find_the_minimum_possible_sum_of_a_beautiful_array.ipynb) |
+| 2838 | [Maximum Coins Heroes Can Collect](https://leetcode.com/problems/maximum-coins-heroes-can-collect/) | [2838_maximum_coins_heroes_can_collect.ipynb](DSA/Medium/2838_maximum_coins_heroes_can_collect.ipynb) |
+| 2840 | [Check if Strings Can be Made Equal With Operations II](https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-ii/) | [2840_check_if_strings_can_be_made_equal_with_operations_ii.ipynb](DSA/Medium/2840_check_if_strings_can_be_made_equal_with_operations_ii.ipynb) |
+| 2841 | [Maximum Sum of Almost Unique Subarray](https://leetcode.com/problems/maximum-sum-of-almost-unique-subarray/) | [2841_maximum_sum_of_almost_unique_subarray.ipynb](DSA/Medium/2841_maximum_sum_of_almost_unique_subarray.ipynb) |
+| 2844 | [Minimum Operations to Make a Special Number](https://leetcode.com/problems/minimum-operations-to-make-a-special-number/) | [2844_minimum_operations_to_make_a_special_number.ipynb](DSA/Medium/2844_minimum_operations_to_make_a_special_number.ipynb) |
+| 2845 | [Count of Interesting Subarrays](https://leetcode.com/problems/count-of-interesting-subarrays/) | [2845_count_of_interesting_subarrays.ipynb](DSA/Medium/2845_count_of_interesting_subarrays.ipynb) |
+| 2847 | [Smallest Number With Given Digit Product](https://leetcode.com/problems/smallest-number-with-given-digit-product/) | [2847_smallest_number_with_given_digit_product.ipynb](DSA/Medium/2847_smallest_number_with_given_digit_product.ipynb) |
+| 2849 | [Determine if a Cell Is Reachable at a Given Time](https://leetcode.com/problems/determine-if-a-cell-is-reachable-at-a-given-time/) | [2849_determine_if_a_cell_is_reachable_at_a_given_time.ipynb](DSA/Medium/2849_determine_if_a_cell_is_reachable_at_a_given_time.ipynb) |
+| 2850 | [Minimum Moves to Spread Stones Over Grid](https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid/) | [2850_minimum_moves_to_spread_stones_over_grid.ipynb](DSA/Medium/2850_minimum_moves_to_spread_stones_over_grid.ipynb) |
+| 2852 | [Sum of Remoteness of All Cells](https://leetcode.com/problems/sum-of-remoteness-of-all-cells/) | [2852_sum_of_remoteness_of_all_cells.ipynb](DSA/Medium/2852_sum_of_remoteness_of_all_cells.ipynb) |
+| 2856 | [Minimum Array Length After Pair Removals](https://leetcode.com/problems/minimum-array-length-after-pair-removals/) | [2856_minimum_array_length_after_pair_removals.ipynb](DSA/Medium/2856_minimum_array_length_after_pair_removals.ipynb) |
+| 2857 | [Count Pairs of Points With Distance k](https://leetcode.com/problems/count-pairs-of-points-with-distance-k/) | [2857_count_pairs_of_points_with_distance_k.ipynb](DSA/Medium/2857_count_pairs_of_points_with_distance_k.ipynb) |
+| 2860 | [Happy Students](https://leetcode.com/problems/happy-students/) | [2860_happy_students.ipynb](DSA/Medium/2860_happy_students.ipynb) |
+| 2861 | [Maximum Number of Alloys](https://leetcode.com/problems/maximum-number-of-alloys/) | [2861_maximum_number_of_alloys.ipynb](DSA/Medium/2861_maximum_number_of_alloys.ipynb) |
 | 2863 | [Maximum Length of Semi-Decreasing Subarrays](https://leetcode.com/problems/maximum-length-of-semi-decreasing-subarrays/) | [2863_maximum_length_of_semi_decreasing_subarrays.ipynb](DSA/Medium/2863_maximum_length_of_semi_decreasing_subarrays.ipynb) |
 | 2865 | [Beautiful Towers I](https://leetcode.com/problems/beautiful-towers-i/) | [2865_beautiful_towers_i.ipynb](DSA/Medium/2865_beautiful_towers_i.ipynb) |
 | 2866 | [Beautiful Towers II](https://leetcode.com/problems/beautiful-towers-ii/) | [2866_beautiful_towers_ii.ipynb](DSA/Medium/2866_beautiful_towers_ii.ipynb) |
