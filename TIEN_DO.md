@@ -1238,3 +1238,13 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
  Bỏ qua 1411 (Hard): doocs chưa có đề của bài này.
 - Số đếm sau đợt: DSA 3.024 (Easy 833 · Medium 1344 · Hard 847), SQL 13, Shell 2 → README 3.039 = số file; Excel 3.024 "Đã có notebook" ở sheet DSA (3.039 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1411, 1444, 1449, 1453, 1458, 1463, 1467, 1473, 1478, 1483, 1489, 1494, 1499, 1505, 1510, 1515, 1516, 1520, 1521, 1526. Còn 73 bài Hard chưa có.
+
+### Đợt Hard tăng 8 (nhóm Hard, tính từ đầu danh sách, ID tăng dần) — 03/12/2026
+
+- Đã xong (Hard): 1444, 1449, 1453, 1458, 1463, 1467, 1473, 1478, 1483, 1489
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đợt hard_tang_8 gồm 10 bài (1444, 1449, 1453, 1458, 1463, 1467, 1473, 1478, 1483, 1489), không có bài Premium và không lệch độ khó. Chữ ký hàm lấy từ đề gốc. Các ví dụ tự dựng (cần đối chiếu lại với đề gốc nếu muốn): 1449 (vài bộ cost/target nhỏ), 1473 (ca house đã sơn sẵn), 1478 (ca mean/median), 1489 (tam giác 1-1-2, cây, chu trình cùng trọng số). 1453 dùng sai số eps cho số thực; 1467 trả xác suất float nên so sánh bằng sai số; 1489 cho phép trả danh sách theo thứ tự bất kỳ nên notebook chuẩn hoá bằng sort trước khi so sánh. 1483 là bài thiết kế lớp (TreeAncestor) nên có bộ mô phỏng run_ops để chạy chuỗi thao tác. Các phản ví dụ ở mục 13 đều là kết quả chạy thật (có try/except khi cần); một số giá trị tay ban đầu sai đã được sửa theo output thực tế (1449, 1467, 1473, 1478). Cả 10 notebook chạy sạch dưới 60 giây, đủ 20 mục, 60 cell trở lên, trên 28.000 ký tự.
+ Bỏ qua 1411 (Hard): doocs chưa có đề.
+- Số đếm sau đợt: DSA 3.034 (Easy 833 · Medium 1344 · Hard 857), SQL 13, Shell 2 → README 3.049 = số file; Excel 3.034 "Đã có notebook" ở sheet DSA (3.049 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1411, 1494, 1499, 1505, 1510, 1515, 1516, 1520, 1521, 1526, 1531, 1537, 1542, 1547, 1548, 1553, 1563, 1568, 1569, 1575. Còn 63 bài Hard chưa có.

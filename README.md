@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3039 notebook** — DSA/Easy: 833 · DSA/Medium: 1344 · DSA/Hard: 847 · SQL: 13 · Shell: 2
+**Tổng: 3049 notebook** — DSA/Easy: 833 · DSA/Medium: 1344 · DSA/Hard: 857 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2204,7 +2204,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 847 bài
+## DSA — Hard — 857 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2488,6 +2488,16 @@ Shell/                            bài Shell (Bash)
 | 1425 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | [1425_constrained_subsequence_sum.ipynb](DSA/Hard/1425_constrained_subsequence_sum.ipynb) |
 | 1434 | [Number of Ways to Wear Different Hats to Each Other](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/) | [1434_number_of_ways_to_wear_different_hats_to_each_other.ipynb](DSA/Hard/1434_number_of_ways_to_wear_different_hats_to_each_other.ipynb) |
 | 1439 | [Find the Kth Smallest Sum of a Matrix With Sorted Rows](https://leetcode.com/problems/find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows/) | [1439_find_the_kth_smallest_sum_of_a_matrix_with_sorted_rows.ipynb](DSA/Hard/1439_find_the_kth_smallest_sum_of_a_matrix_with_sorted_rows.ipynb) |
+| 1444 | [Number of Ways of Cutting a Pizza](https://leetcode.com/problems/number-of-ways-of-cutting-a-pizza/) | [1444_number_of_ways_of_cutting_a_pizza.ipynb](DSA/Hard/1444_number_of_ways_of_cutting_a_pizza.ipynb) |
+| 1449 | [Form Largest Integer With Digits That Add up to Target](https://leetcode.com/problems/form-largest-integer-with-digits-that-add-up-to-target/) | [1449_form_largest_integer_with_digits_that_add_up_to_target.ipynb](DSA/Hard/1449_form_largest_integer_with_digits_that_add_up_to_target.ipynb) |
+| 1453 | [Maximum Number of Darts Inside of a Circular Dartboard](https://leetcode.com/problems/maximum-number-of-darts-inside-of-a-circular-dartboard/) | [1453_maximum_number_of_darts_inside_of_a_circular_dartboard.ipynb](DSA/Hard/1453_maximum_number_of_darts_inside_of_a_circular_dartboard.ipynb) |
+| 1458 | [Max Dot Product of Two Subsequences](https://leetcode.com/problems/max-dot-product-of-two-subsequences/) | [1458_max_dot_product_of_two_subsequences.ipynb](DSA/Hard/1458_max_dot_product_of_two_subsequences.ipynb) |
+| 1463 | [Cherry Pickup II](https://leetcode.com/problems/cherry-pickup-ii/) | [1463_cherry_pickup_ii.ipynb](DSA/Hard/1463_cherry_pickup_ii.ipynb) |
+| 1467 | [Probability of a Two Boxes Having The Same Number of Distinct Balls](https://leetcode.com/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/) | [1467_probability_of_a_two_boxes_having_the_same_number_of_distinct_balls.ipynb](DSA/Hard/1467_probability_of_a_two_boxes_having_the_same_number_of_distinct_balls.ipynb) |
+| 1473 | [Paint House III](https://leetcode.com/problems/paint-house-iii/) | [1473_paint_house_iii.ipynb](DSA/Hard/1473_paint_house_iii.ipynb) |
+| 1478 | [Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/) | [1478_allocate_mailboxes.ipynb](DSA/Hard/1478_allocate_mailboxes.ipynb) |
+| 1483 | [Kth Ancestor of a Tree Node](https://leetcode.com/problems/kth-ancestor-of-a-tree-node/) | [1483_kth_ancestor_of_a_tree_node.ipynb](DSA/Hard/1483_kth_ancestor_of_a_tree_node.ipynb) |
+| 1489 | [Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | [1489_find_critical_and_pseudo_critical_edges_in_minimum_spanning_tree.ipynb](DSA/Hard/1489_find_critical_and_pseudo_critical_edges_in_minimum_spanning_tree.ipynb) |
 | 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | [1782_count_pairs_of_nodes.ipynb](DSA/Hard/1782_count_pairs_of_nodes.ipynb) |
 | 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | [1787_make_the_xor_of_all_segments_equal_to_zero.ipynb](DSA/Hard/1787_make_the_xor_of_all_segments_equal_to_zero.ipynb) |
 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | [1788_maximize_the_beauty_of_the_garden.ipynb](DSA/Hard/1788_maximize_the_beauty_of_the_garden.ipynb) |
