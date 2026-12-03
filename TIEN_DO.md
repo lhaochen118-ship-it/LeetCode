@@ -1277,3 +1277,13 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
  Bỏ qua 1411 (Hard): doocs chưa có đề.
 - Số đếm sau đợt: DSA 3.064 (Easy 833 · Medium 1354 · Hard 877), SQL 13, Shell 2 → README 3.079 = số file; Excel 3.064 "Đã có notebook" ở sheet DSA (3.079 tính cả "Ngoai DSA").
 - ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1411, 1585, 1591, 1595, 1601, 1606, 1610, 1611, 1617, 1622, 1627, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675. Còn 43 bài Hard chưa có.
+
+### Đợt Hard tăng 11 (nhóm Hard, tính từ đầu danh sách, ID tăng dần) — 03/12/2026
+
+- Đã xong (Hard): 1585, 1591, 1595, 1601, 1606, 1610, 1611, 1617, 1622, 1627
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép: các ID chưa có file ở bất kỳ thư mục nào, chưa có trong Excel/TIEN_DO)
+- Ghi chú: Đợt hard_tang_11 gồm 10 bài (1585, 1591, 1595, 1601, 1606, 1610, 1611, 1617, 1622, 1627), tất cả đều chạy sạch và qua check_nb. Các phản ví dụ ở mục 13 đều được tìm bằng tìm kiếm ngẫu nhiên hoặc tính tay rồi assert, không chép từ lời giải. Có vài điểm đáng lưu ý: ở 1606, cả ba ví dụ của đề đều vô tình khớp với cách "gán server rảnh có id nhỏ nhất" và với cách nhả server bằng `end < arrival`, nên notebook phải dựng test riêng để lộ lỗi. Ở 1610 so sánh góc bằng số thực cần epsilon; có test cụ thể (loc [6,3], points [[2,1],[5,5],[3,2]], angle 90) làm bản không epsilon trả sai, kèm oracle số nguyên cho các góc bội của 45 độ. Ở 1611 đáp án là phép đổi ngược mã Gray, kiểm chứng bằng BFS toàn đồ thị đến 15 bit. Ở 1617 ngoài bitmask còn có lời giải đa thức đếm theo tâm và DP gộp (đường kính, chiều cao), đối chiếu với công thức đóng của đường đi và cây sao. Ở 1622 có bộ mô phỏng kịch bản theo định dạng đề, lớp biến thể cho phép nhân 0 (epoch) và bảng nghịch đảo O(1). Ở 1627 phản ví dụ RecursionError dùng find đệ quy không nén kết hợp union không cân bằng.
+ Bỏ qua 1411 (Hard): doocs chưa có đề.
+- Số đếm sau đợt: DSA 3.074 (Easy 833 · Medium 1354 · Hard 887), SQL 13, Shell 2 → README 3.089 = số file; Excel 3.074 "Đã có notebook" ở sheet DSA (3.089 tính cả "Ngoai DSA").
+- ID Hard tiếp theo (từ đầu, ID tăng dần, tra Excel, chưa có): 1411, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675, 1681, 1687, 1691, 1692, 1697, 1703, 1707, 1713, 1714, 1719. Còn 33 bài Hard chưa có.

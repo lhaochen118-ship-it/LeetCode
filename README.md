@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3079 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 877 · SQL: 13 · Shell: 2
+**Tổng: 3089 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2214,7 +2214,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 877 bài
+## DSA — Hard — 887 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2528,6 +2528,16 @@ Shell/                            bài Shell (Bash)
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | [1569_number_of_ways_to_reorder_array_to_get_same_bst.ipynb](DSA/Hard/1569_number_of_ways_to_reorder_array_to_get_same_bst.ipynb) |
 | 1575 | [Count All Possible Routes](https://leetcode.com/problems/count-all-possible-routes/) | [1575_count_all_possible_routes.ipynb](DSA/Hard/1575_count_all_possible_routes.ipynb) |
 | 1579 | [Remove Max Number of Edges to Keep Graph Fully Traversable](https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/) | [1579_remove_max_number_of_edges_to_keep_graph_fully_traversable.ipynb](DSA/Hard/1579_remove_max_number_of_edges_to_keep_graph_fully_traversable.ipynb) |
+| 1585 | [Check If String Is Transformable With Substring Sort Operations](https://leetcode.com/problems/check-if-string-is-transformable-with-substring-sort-operations/) | [1585_check_if_string_is_transformable_with_substring_sort_operations.ipynb](DSA/Hard/1585_check_if_string_is_transformable_with_substring_sort_operations.ipynb) |
+| 1591 | [Strange Printer II](https://leetcode.com/problems/strange-printer-ii/) | [1591_strange_printer_ii.ipynb](DSA/Hard/1591_strange_printer_ii.ipynb) |
+| 1595 | [Minimum Cost to Connect Two Groups of Points](https://leetcode.com/problems/minimum-cost-to-connect-two-groups-of-points/) | [1595_minimum_cost_to_connect_two_groups_of_points.ipynb](DSA/Hard/1595_minimum_cost_to_connect_two_groups_of_points.ipynb) |
+| 1601 | [Maximum Number of Achievable Transfer Requests](https://leetcode.com/problems/maximum-number-of-achievable-transfer-requests/) | [1601_maximum_number_of_achievable_transfer_requests.ipynb](DSA/Hard/1601_maximum_number_of_achievable_transfer_requests.ipynb) |
+| 1606 | [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | [1606_find_servers_that_handled_most_number_of_requests.ipynb](DSA/Hard/1606_find_servers_that_handled_most_number_of_requests.ipynb) |
+| 1610 | [Maximum Number of Visible Points](https://leetcode.com/problems/maximum-number-of-visible-points/) | [1610_maximum_number_of_visible_points.ipynb](DSA/Hard/1610_maximum_number_of_visible_points.ipynb) |
+| 1611 | [Minimum One Bit Operations to Make Integers Zero](https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/) | [1611_minimum_one_bit_operations_to_make_integers_zero.ipynb](DSA/Hard/1611_minimum_one_bit_operations_to_make_integers_zero.ipynb) |
+| 1617 | [Count Subtrees With Max Distance Between Cities](https://leetcode.com/problems/count-subtrees-with-max-distance-between-cities/) | [1617_count_subtrees_with_max_distance_between_cities.ipynb](DSA/Hard/1617_count_subtrees_with_max_distance_between_cities.ipynb) |
+| 1622 | [Fancy Sequence](https://leetcode.com/problems/fancy-sequence/) | [1622_fancy_sequence.ipynb](DSA/Hard/1622_fancy_sequence.ipynb) |
+| 1627 | [Graph Connectivity With Threshold](https://leetcode.com/problems/graph-connectivity-with-threshold/) | [1627_graph_connectivity_with_threshold.ipynb](DSA/Hard/1627_graph_connectivity_with_threshold.ipynb) |
 | 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | [1782_count_pairs_of_nodes.ipynb](DSA/Hard/1782_count_pairs_of_nodes.ipynb) |
 | 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | [1787_make_the_xor_of_all_segments_equal_to_zero.ipynb](DSA/Hard/1787_make_the_xor_of_all_segments_equal_to_zero.ipynb) |
 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | [1788_maximize_the_beauty_of_the_garden.ipynb](DSA/Hard/1788_maximize_the_beauty_of_the_garden.ipynb) |
