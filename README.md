@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3237 notebook** — DSA/Easy: 833 · DSA/Medium: 1502 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3270 notebook** — DSA/Easy: 833 · DSA/Medium: 1502 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2362,7 +2362,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 887 bài
+## DSA — Hard — 920 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2641,6 +2641,7 @@ Shell/                            bài Shell (Bash)
 | 1397 | [Find All Good Strings](https://leetcode.com/problems/find-all-good-strings/) | [1397_find_all_good_strings.ipynb](DSA/Hard/1397_find_all_good_strings.ipynb) |
 | 1402 | [Reducing Dishes](https://leetcode.com/problems/reducing-dishes/) | [1402_reducing_dishes.ipynb](DSA/Hard/1402_reducing_dishes.ipynb) |
 | 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | [1406_stone_game_iii.ipynb](DSA/Hard/1406_stone_game_iii.ipynb) |
+| 1411 | [Number of Ways to Paint N × 3 Grid](https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/) | [1411_number_of_ways_to_paint_n_3_grid.ipynb](DSA/Hard/1411_number_of_ways_to_paint_n_3_grid.ipynb) |
 | 1416 | [Restore The Array](https://leetcode.com/problems/restore-the-array/) | [1416_restore_the_array.ipynb](DSA/Hard/1416_restore_the_array.ipynb) |
 | 1420 | [Build Array Where You Can Find The Maximum Exactly K Comparisons](https://leetcode.com/problems/build-array-where-you-can-find-the-maximum-exactly-k-comparisons/) | [1420_build_array_where_you_can_find_the_maximum_exactly_k_comparisons.ipynb](DSA/Hard/1420_build_array_where_you_can_find_the_maximum_exactly_k_comparisons.ipynb) |
 | 1425 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | [1425_constrained_subsequence_sum.ipynb](DSA/Hard/1425_constrained_subsequence_sum.ipynb) |
@@ -2686,6 +2687,38 @@ Shell/                            bài Shell (Bash)
 | 1617 | [Count Subtrees With Max Distance Between Cities](https://leetcode.com/problems/count-subtrees-with-max-distance-between-cities/) | [1617_count_subtrees_with_max_distance_between_cities.ipynb](DSA/Hard/1617_count_subtrees_with_max_distance_between_cities.ipynb) |
 | 1622 | [Fancy Sequence](https://leetcode.com/problems/fancy-sequence/) | [1622_fancy_sequence.ipynb](DSA/Hard/1622_fancy_sequence.ipynb) |
 | 1627 | [Graph Connectivity With Threshold](https://leetcode.com/problems/graph-connectivity-with-threshold/) | [1627_graph_connectivity_with_threshold.ipynb](DSA/Hard/1627_graph_connectivity_with_threshold.ipynb) |
+| 1632 | [Rank Transform of a Matrix](https://leetcode.com/problems/rank-transform-of-a-matrix/) | [1632_rank_transform_of_a_matrix.ipynb](DSA/Hard/1632_rank_transform_of_a_matrix.ipynb) |
+| 1639 | [Number of Ways to Form a Target String Given a Dictionary](https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary/) | [1639_number_of_ways_to_form_a_target_string_given_a_dictionary.ipynb](DSA/Hard/1639_number_of_ways_to_form_a_target_string_given_a_dictionary.ipynb) |
+| 1643 | [Kth Smallest Instructions](https://leetcode.com/problems/kth-smallest-instructions/) | [1643_kth_smallest_instructions.ipynb](DSA/Hard/1643_kth_smallest_instructions.ipynb) |
+| 1649 | [Create Sorted Array through Instructions](https://leetcode.com/problems/create-sorted-array-through-instructions/) | [1649_create_sorted_array_through_instructions.ipynb](DSA/Hard/1649_create_sorted_array_through_instructions.ipynb) |
+| 1655 | [Distribute Repeating Integers](https://leetcode.com/problems/distribute-repeating-integers/) | [1655_distribute_repeating_integers.ipynb](DSA/Hard/1655_distribute_repeating_integers.ipynb) |
+| 1659 | [Maximize Grid Happiness](https://leetcode.com/problems/maximize-grid-happiness/) | [1659_maximize_grid_happiness.ipynb](DSA/Hard/1659_maximize_grid_happiness.ipynb) |
+| 1665 | [Minimum Initial Energy to Finish Tasks](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/) | [1665_minimum_initial_energy_to_finish_tasks.ipynb](DSA/Hard/1665_minimum_initial_energy_to_finish_tasks.ipynb) |
+| 1671 | [Minimum Number of Removals to Make Mountain Array](https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/) | [1671_minimum_number_of_removals_to_make_mountain_array.ipynb](DSA/Hard/1671_minimum_number_of_removals_to_make_mountain_array.ipynb) |
+| 1675 | [Minimize Deviation in Array](https://leetcode.com/problems/minimize-deviation-in-array/) | [1675_minimize_deviation_in_array.ipynb](DSA/Hard/1675_minimize_deviation_in_array.ipynb) |
+| 1681 | [Minimum Incompatibility](https://leetcode.com/problems/minimum-incompatibility/) | [1681_minimum_incompatibility.ipynb](DSA/Hard/1681_minimum_incompatibility.ipynb) |
+| 1687 | [Delivering Boxes from Storage to Ports](https://leetcode.com/problems/delivering-boxes-from-storage-to-ports/) | [1687_delivering_boxes_from_storage_to_ports.ipynb](DSA/Hard/1687_delivering_boxes_from_storage_to_ports.ipynb) |
+| 1691 | [Maximum Height by Stacking Cuboids](https://leetcode.com/problems/maximum-height-by-stacking-cuboids/) | [1691_maximum_height_by_stacking_cuboids.ipynb](DSA/Hard/1691_maximum_height_by_stacking_cuboids.ipynb) |
+| 1692 | [Count Ways to Distribute Candies](https://leetcode.com/problems/count-ways-to-distribute-candies/) | [1692_count_ways_to_distribute_candies.ipynb](DSA/Hard/1692_count_ways_to_distribute_candies.ipynb) |
+| 1697 | [Checking Existence of Edge Length Limited Paths](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths/) | [1697_checking_existence_of_edge_length_limited_paths.ipynb](DSA/Hard/1697_checking_existence_of_edge_length_limited_paths.ipynb) |
+| 1703 | [Minimum Adjacent Swaps for K Consecutive Ones](https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/) | [1703_minimum_adjacent_swaps_for_k_consecutive_ones.ipynb](DSA/Hard/1703_minimum_adjacent_swaps_for_k_consecutive_ones.ipynb) |
+| 1707 | [Maximum XOR With an Element From Array](https://leetcode.com/problems/maximum-xor-with-an-element-from-array/) | [1707_maximum_xor_with_an_element_from_array.ipynb](DSA/Hard/1707_maximum_xor_with_an_element_from_array.ipynb) |
+| 1713 | [Minimum Operations to Make a Subsequence](https://leetcode.com/problems/minimum-operations-to-make-a-subsequence/) | [1713_minimum_operations_to_make_a_subsequence.ipynb](DSA/Hard/1713_minimum_operations_to_make_a_subsequence.ipynb) |
+| 1714 | [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | [1714_sum_of_special_evenly_spaced_elements_in_array.ipynb](DSA/Hard/1714_sum_of_special_evenly_spaced_elements_in_array.ipynb) |
+| 1719 | [Number Of Ways To Reconstruct A Tree](https://leetcode.com/problems/number-of-ways-to-reconstruct-a-tree/) | [1719_number_of_ways_to_reconstruct_a_tree.ipynb](DSA/Hard/1719_number_of_ways_to_reconstruct_a_tree.ipynb) |
+| 1723 | [Find Minimum Time to Finish All Jobs](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs/) | [1723_find_minimum_time_to_finish_all_jobs.ipynb](DSA/Hard/1723_find_minimum_time_to_finish_all_jobs.ipynb) |
+| 1724 | [Checking Existence of Edge Length Limited Paths II](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths-ii/) | [1724_checking_existence_of_edge_length_limited_paths_ii.ipynb](DSA/Hard/1724_checking_existence_of_edge_length_limited_paths_ii.ipynb) |
+| 1728 | [Cat and Mouse II](https://leetcode.com/problems/cat-and-mouse-ii/) | [1728_cat_and_mouse_ii.ipynb](DSA/Hard/1728_cat_and_mouse_ii.ipynb) |
+| 1735 | [Count Ways to Make Array With Product](https://leetcode.com/problems/count-ways-to-make-array-with-product/) | [1735_count_ways_to_make_array_with_product.ipynb](DSA/Hard/1735_count_ways_to_make_array_with_product.ipynb) |
+| 1739 | [Building Boxes](https://leetcode.com/problems/building-boxes/) | [1739_building_boxes.ipynb](DSA/Hard/1739_building_boxes.ipynb) |
+| 1745 | [Palindrome Partitioning IV](https://leetcode.com/problems/palindrome-partitioning-iv/) | [1745_palindrome_partitioning_iv.ipynb](DSA/Hard/1745_palindrome_partitioning_iv.ipynb) |
+| 1751 | [Maximum Number of Events That Can Be Attended II](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii/) | [1751_maximum_number_of_events_that_can_be_attended_ii.ipynb](DSA/Hard/1751_maximum_number_of_events_that_can_be_attended_ii.ipynb) |
+| 1755 | [Closest Subsequence Sum](https://leetcode.com/problems/closest-subsequence-sum/) | [1755_closest_subsequence_sum.ipynb](DSA/Hard/1755_closest_subsequence_sum.ipynb) |
+| 1761 | [Minimum Degree of a Connected Trio in a Graph](https://leetcode.com/problems/minimum-degree-of-a-connected-trio-in-a-graph/) | [1761_minimum_degree_of_a_connected_trio_in_a_graph.ipynb](DSA/Hard/1761_minimum_degree_of_a_connected_trio_in_a_graph.ipynb) |
+| 1766 | [Tree of Coprimes](https://leetcode.com/problems/tree-of-coprimes/) | [1766_tree_of_coprimes.ipynb](DSA/Hard/1766_tree_of_coprimes.ipynb) |
+| 1770 | [Maximum Score from Performing Multiplication Operations](https://leetcode.com/problems/maximum-score-from-performing-multiplication-operations/) | [1770_maximum_score_from_performing_multiplication_operations.ipynb](DSA/Hard/1770_maximum_score_from_performing_multiplication_operations.ipynb) |
+| 1771 | [Maximize Palindrome Length From Subsequences](https://leetcode.com/problems/maximize-palindrome-length-from-subsequences/) | [1771_maximize_palindrome_length_from_subsequences.ipynb](DSA/Hard/1771_maximize_palindrome_length_from_subsequences.ipynb) |
+| 1776 | [Car Fleet II](https://leetcode.com/problems/car-fleet-ii/) | [1776_car_fleet_ii.ipynb](DSA/Hard/1776_car_fleet_ii.ipynb) |
 | 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | [1782_count_pairs_of_nodes.ipynb](DSA/Hard/1782_count_pairs_of_nodes.ipynb) |
 | 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | [1787_make_the_xor_of_all_segments_equal_to_zero.ipynb](DSA/Hard/1787_make_the_xor_of_all_segments_equal_to_zero.ipynb) |
 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | [1788_maximize_the_beauty_of_the_garden.ipynb](DSA/Hard/1788_maximize_the_beauty_of_the_garden.ipynb) |

@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 94
+- Cập nhật: 03/12/2026, sau Đợt Hard giảm 1
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1452/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
-- Hard: 887/920 — ID Hard tiếp theo (từ đầu): 1411, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675, … · (từ cuối đếm lên): 1776, 1771, 1770, 1766, 1761, 1755, 1751, 1745, 1739, 1735, …
-- Tổng DSA: 3172/3711 (85,5%) — số bài DSA còn lại: 539 (Medium 506, Hard 33)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3187 notebook
+- Medium: 1502/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
+- Hard: 920/920 — ID Hard tiếp theo: không còn — đã xong toàn bộ Hard
+- Tổng DSA: 3255/3711 (87,7%) — số bài DSA còn lại: 456 (Medium 456, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3270 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1395,3 +1395,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Chạy song song với các đợt Medium cuối 7/8 (mỗi đợt một agent). Toàn bộ là bài mới 2026, đề chỉ dựa vào doocs nên cần đối chiếu đề gốc và chữ ký hàm. Bài Premium (đối chiếu lại nếu có tài khoản Premium): 3837 (`delayedCount(self, nums, k)`), 3831 (`levelMedian(self, root, level)`; TreeNode/build_tree/to_list tự dựng). Chữ ký theo doocs: 3840 `rob(nums, colors)`, 3839 `prefixConnected(words, k)`, 3835 `countSubarrays(nums, k)`, 3834 `mergeAdjacent(nums)`, 3829 lớp `RideSharingSystem` (`addRider`, `addDriver`, `matchDriverWithRider`, `cancelRider`; bộ chạy chuỗi lệnh tự dựng, 5 cài đặt khớp brute force kể cả 200.000 lệnh), 3828 `finalElement(nums)` (minimax vét cạn mọi mảng độ dài ≤6, giá trị 1..4), 3825 `longestSubsequence(nums)`, 3824 `minimumK(nums)` (đáp án có thể > max(nums), ví dụ [1]*100 cho 10). Ví dụ phụ đều tự dựng, kiểm vét cạn (đối chiếu lại đề gốc): 3831 các BST `[6,3,8,1,4,7,9]`, `[8,4,12,2,6,10,14,1,3]`, `[10,5,15,2,7,12,20]`; 3825 `[3,5,6]`→2. 10 file: 52–62 cell, 26.086–34.577 ký tự, đủ mục 1–20, không lỗi/stderr.
 - Số đếm sau đợt: DSA 3.222 (Easy 833 · Medium 1502 · Hard 887), SQL 13, Shell 2 → README 3.237 = số file; Excel 3.222 "Đã có notebook" ở sheet DSA (3.237 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3822, 3820, 3819, 3818, 3817, 3815, 3814, 3811, 3810, 3809, 3807, 3805, 3804, 3800, 3799, 3796, 3795, 3792, 3790, 3789. Còn 456 bài Medium, 33 bài Hard chưa có.
+
+### Đợt Hard giảm 1 (Hard, từ cuối danh sách lên, 4 agent song song) — 03/12/2026
+
+- Đã xong (Hard): 1411, 1632, 1639, 1643, 1649, 1655, 1659, 1665, 1671, 1675, 1681, 1687, 1691, 1692, 1697, 1703, 1707, 1713, 1714, 1719, 1723, 1724, 1728, 1735, 1739, 1745, 1751, 1755, 1761, 1766, 1770, 1771, 1776
+- Lỗi: không có
+- Bỏ qua: không có
+- Ghi chú: Đợt Hard giảm 1 làm toàn bộ 33 bài Hard còn lại theo ID giảm dần, 4 agent song song (A: 1776–1735, B: 1728–1692, C: 1691–1643, D: 1639, 1632, 1411); tất cả qua check_nb, chạy sạch dưới 60 giây (lâu nhất 1723 ≈ 22 giây). Đề lấy từ doocs (README_EN.md). 1411 trước đây ghi "doocs chưa có đề" là nhầm: tên thư mục doocs chứa ký tự "×" bị git quote khi thiếu `-c core.quotepath=off`; nay đã làm. Bài Premium (đề theo doocs, cần đối chiếu nếu có tài khoản Premium): 1724 (`DistanceLimitedPathsExist.__init__(self, n, edgeList)` / `query(self, p, q, limit)`), 1714 (`solve(self, nums, queries)` — tên phương thức theo doocs, cần đối chiếu nhất), 1692 (`waysToDistribute(self, n, k)`). Ví dụ tự dựng/điểm cần đối chiếu: 1411 n=7 → 106494 (khớp quay lui; có thể là ví dụ của bản đề cũ); 1728 ví dụ 4, 5 thêm theo trí nhớ về đề gốc (đã kiểm bằng brute), lời giải bỏ qua giới hạn 1000 lượt vì thực nghiệm hội tụ ≤ 24 lớp; 1739 chứng minh mục 10 là phác thảo dựa trên vét cạn 4×4, ca tự tính n=15 → 9, n=21 → 11; 1735 ca [3,12] → 18, [3,8192] → 105; 1643 (2,3), k=8 → VHHVH và (3,2), k=7 → VHVVH; 1691 và 1665 nên xem lại phần chứng minh/lập luận đổi chỗ; 1681, 1655 nên kiểm ví dụ tự làm (duyệt submask, nhãn ca đo hiệu năng). 1766 và 1751: lời giải doocs đệ quy sẽ vượt recursion limit nên code nộp dùng bản lặp. Một số "lỗi hay gặp" dự định ban đầu hoá ra vẫn đúng (1687 deque theo f, 1671 LIS tiền tố/hậu tố, 1649 cập nhật trước khi truy vấn) nên được thay bằng lỗi có phản ví dụ thật hoặc ghi rõ là vẫn đúng. Độ dài: 1692 (24.349 ký tự), 1735 (27.275), 1643 (27.228) dưới mức nhắm 28.000 nhưng trên tối thiểu 18.000. Không lệch độ khó, không thấy ví dụ doocs nào sai.
+- Số đếm sau đợt: DSA 3.255 (Easy 833 · Medium 1502 · Hard 920), SQL 13, Shell 2 → README 3.270 = số file; Excel 3.255 "Đã có notebook" ở sheet DSA (3.270 tính cả "Ngoai DSA").
+- ID tiếp theo: Hard — không còn — đã xong toàn bộ Hard; Medium (tra Excel, chưa có) — 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 456 bài Medium, 0 bài Hard chưa có.
