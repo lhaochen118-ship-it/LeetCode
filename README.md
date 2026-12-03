@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3540 notebook** — DSA/Easy: 833 · DSA/Medium: 1772 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3560 notebook** — DSA/Easy: 833 · DSA/Medium: 1792 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1772 bài
+## DSA — Medium — 1792 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2312,6 +2312,26 @@ Shell/                            bài Shell (Bash)
 | 3048 | [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) | [3048_earliest_second_to_mark_indices_i.ipynb](DSA/Medium/3048_earliest_second_to_mark_indices_i.ipynb) |
 | 3063 | [Linked List Frequency](https://leetcode.com/problems/linked-list-frequency/) | [3063_linked_list_frequency.ipynb](DSA/Medium/3063_linked_list_frequency.ipynb) |
 | 3064 | [Guess the Number Using Bitwise Questions I](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-i/) | [3064_guess_the_number_using_bitwise_questions_i.ipynb](DSA/Medium/3064_guess_the_number_using_bitwise_questions_i.ipynb) |
+| 3344 | [Maximum Sized Array](https://leetcode.com/problems/maximum-sized-array/) | [3344_maximum_sized_array.ipynb](DSA/Medium/3344_maximum_sized_array.ipynb) |
+| 3346 | [Maximum Frequency of an Element After Performing Operations I](https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i/) | [3346_maximum_frequency_of_an_element_after_performing_operations_i.ipynb](DSA/Medium/3346_maximum_frequency_of_an_element_after_performing_operations_i.ipynb) |
+| 3350 | [Adjacent Increasing Subarrays Detection II](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii/) | [3350_adjacent_increasing_subarrays_detection_ii.ipynb](DSA/Medium/3350_adjacent_increasing_subarrays_detection_ii.ipynb) |
+| 3355 | [Zero Array Transformation I](https://leetcode.com/problems/zero-array-transformation-i/) | [3355_zero_array_transformation_i.ipynb](DSA/Medium/3355_zero_array_transformation_i.ipynb) |
+| 3356 | [Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii/) | [3356_zero_array_transformation_ii.ipynb](DSA/Medium/3356_zero_array_transformation_ii.ipynb) |
+| 3361 | [Shift Distance Between Two Strings](https://leetcode.com/problems/shift-distance-between-two-strings/) | [3361_shift_distance_between_two_strings.ipynb](DSA/Medium/3361_shift_distance_between_two_strings.ipynb) |
+| 3362 | [Zero Array Transformation III](https://leetcode.com/problems/zero-array-transformation-iii/) | [3362_zero_array_transformation_iii.ipynb](DSA/Medium/3362_zero_array_transformation_iii.ipynb) |
+| 3365 | [Rearrange K Substrings to Form Target String](https://leetcode.com/problems/rearrange-k-substrings-to-form-target-string/) | [3365_rearrange_k_substrings_to_form_target_string.ipynb](DSA/Medium/3365_rearrange_k_substrings_to_form_target_string.ipynb) |
+| 3366 | [Minimum Array Sum](https://leetcode.com/problems/minimum-array-sum/) | [3366_minimum_array_sum.ipynb](DSA/Medium/3366_minimum_array_sum.ipynb) |
+| 3371 | [Identify the Largest Outlier in an Array](https://leetcode.com/problems/identify-the-largest-outlier-in-an-array/) | [3371_identify_the_largest_outlier_in_an_array.ipynb](DSA/Medium/3371_identify_the_largest_outlier_in_an_array.ipynb) |
+| 3372 | [Maximize the Number of Target Nodes After Connecting Trees I](https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i/) | [3372_maximize_the_number_of_target_nodes_after_connecting_trees_i.ipynb](DSA/Medium/3372_maximize_the_number_of_target_nodes_after_connecting_trees_i.ipynb) |
+| 3376 | [Minimum Time to Break Locks I](https://leetcode.com/problems/minimum-time-to-break-locks-i/) | [3376_minimum_time_to_break_locks_i.ipynb](DSA/Medium/3376_minimum_time_to_break_locks_i.ipynb) |
+| 3377 | [Digit Operations to Make Two Integers Equal](https://leetcode.com/problems/digit-operations-to-make-two-integers-equal/) | [3377_digit_operations_to_make_two_integers_equal.ipynb](DSA/Medium/3377_digit_operations_to_make_two_integers_equal.ipynb) |
+| 3380 | [Maximum Area Rectangle With Point Constraints I](https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-i/) | [3380_maximum_area_rectangle_with_point_constraints_i.ipynb](DSA/Medium/3380_maximum_area_rectangle_with_point_constraints_i.ipynb) |
+| 3381 | [Maximum Subarray Sum With Length Divisible by K](https://leetcode.com/problems/maximum-subarray-sum-with-length-divisible-by-k/) | [3381_maximum_subarray_sum_with_length_divisible_by_k.ipynb](DSA/Medium/3381_maximum_subarray_sum_with_length_divisible_by_k.ipynb) |
+| 3387 | [Maximize Amount After Two Days of Conversions](https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions/) | [3387_maximize_amount_after_two_days_of_conversions.ipynb](DSA/Medium/3387_maximize_amount_after_two_days_of_conversions.ipynb) |
+| 3388 | [Count Beautiful Splits in an Array](https://leetcode.com/problems/count-beautiful-splits-in-an-array/) | [3388_count_beautiful_splits_in_an_array.ipynb](DSA/Medium/3388_count_beautiful_splits_in_an_array.ipynb) |
+| 3391 | [Design a 3D Binary Matrix with Efficient Layer Tracking](https://leetcode.com/problems/design-a-3d-binary-matrix-with-efficient-layer-tracking/) | [3391_design_a_3d_binary_matrix_with_efficient_layer_tracking.ipynb](DSA/Medium/3391_design_a_3d_binary_matrix_with_efficient_layer_tracking.ipynb) |
+| 3393 | [Count Paths With the Given XOR Value](https://leetcode.com/problems/count-paths-with-the-given-xor-value/) | [3393_count_paths_with_the_given_xor_value.ipynb](DSA/Medium/3393_count_paths_with_the_given_xor_value.ipynb) |
+| 3394 | [Check if Grid can be Cut into Sections](https://leetcode.com/problems/check-if-grid-can-be-cut-into-sections/) | [3394_check_if_grid_can_be_cut_into_sections.ipynb](DSA/Medium/3394_check_if_grid_can_be_cut_into_sections.ipynb) |
 | 3397 | [Maximum Number of Distinct Elements After Operations](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/) | [3397_maximum_number_of_distinct_elements_after_operations.ipynb](DSA/Medium/3397_maximum_number_of_distinct_elements_after_operations.ipynb) |
 | 3400 | [Maximum Number of Matching Indices After Right Shifts](https://leetcode.com/problems/maximum-number-of-matching-indices-after-right-shifts/) | [3400_maximum_number_of_matching_indices_after_right_shifts.ipynb](DSA/Medium/3400_maximum_number_of_matching_indices_after_right_shifts.ipynb) |
 | 3403 | [Find the Lexicographically Largest String From the Box I](https://leetcode.com/problems/find-the-lexicographically-largest-string-from-the-box-i/) | [3403_find_the_lexicographically_largest_string_from_the_box_i.ipynb](DSA/Medium/3403_find_the_lexicographically_largest_string_from_the_box_i.ipynb) |
