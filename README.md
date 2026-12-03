@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3420 notebook** — DSA/Easy: 833 · DSA/Medium: 1652 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3440 notebook** — DSA/Easy: 833 · DSA/Medium: 1672 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1652 bài
+## DSA — Medium — 1672 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2232,6 +2232,26 @@ Shell/                            bài Shell (Bash)
 | 2955 | [Number of Same-End Substrings](https://leetcode.com/problems/number-of-same-end-substrings/) | [2955_number_of_same_end_substrings.ipynb](DSA/Medium/2955_number_of_same_end_substrings.ipynb) |
 | 2957 | [Remove Adjacent Almost-Equal Characters](https://leetcode.com/problems/remove-adjacent-almost-equal-characters/) | [2957_remove_adjacent_almost_equal_characters.ipynb](DSA/Medium/2957_remove_adjacent_almost_equal_characters.ipynb) |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/) | [2958_length_of_longest_subarray_with_at_most_k_frequency.ipynb](DSA/Medium/2958_length_of_longest_subarray_with_at_most_k_frequency.ipynb) |
+| 2961 | [Double Modular Exponentiation](https://leetcode.com/problems/double-modular-exponentiation/) | [2961_double_modular_exponentiation.ipynb](DSA/Medium/2961_double_modular_exponentiation.ipynb) |
+| 2962 | [Count Subarrays Where Max Element Appears at Least K Times](https://leetcode.com/problems/count-subarrays-where-max-element-appears-at-least-k-times/) | [2962_count_subarrays_where_max_element_appears_at_least_k_times.ipynb](DSA/Medium/2962_count_subarrays_where_max_element_appears_at_least_k_times.ipynb) |
+| 2964 | [Number of Divisible Triplet Sums](https://leetcode.com/problems/number-of-divisible-triplet-sums/) | [2964_number_of_divisible_triplet_sums.ipynb](DSA/Medium/2964_number_of_divisible_triplet_sums.ipynb) |
+| 2966 | [Divide Array Into Arrays With Max Difference](https://leetcode.com/problems/divide-array-into-arrays-with-max-difference/) | [2966_divide_array_into_arrays_with_max_difference.ipynb](DSA/Medium/2966_divide_array_into_arrays_with_max_difference.ipynb) |
+| 2967 | [Minimum Cost to Make Array Equalindromic](https://leetcode.com/problems/minimum-cost-to-make-array-equalindromic/) | [2967_minimum_cost_to_make_array_equalindromic.ipynb](DSA/Medium/2967_minimum_cost_to_make_array_equalindromic.ipynb) |
+| 2971 | [Find Polygon With the Largest Perimeter](https://leetcode.com/problems/find-polygon-with-the-largest-perimeter/) | [2971_find_polygon_with_the_largest_perimeter.ipynb](DSA/Medium/2971_find_polygon_with_the_largest_perimeter.ipynb) |
+| 2975 | [Maximum Square Area by Removing Fences From a Field](https://leetcode.com/problems/maximum-square-area-by-removing-fences-from-a-field/) | [2975_maximum_square_area_by_removing_fences_from_a_field.ipynb](DSA/Medium/2975_maximum_square_area_by_removing_fences_from_a_field.ipynb) |
+| 2976 | [Minimum Cost to Convert String I](https://leetcode.com/problems/minimum-cost-to-convert-string-i/) | [2976_minimum_cost_to_convert_string_i.ipynb](DSA/Medium/2976_minimum_cost_to_convert_string_i.ipynb) |
+| 2979 | [Most Expensive Item That Can Not Be Bought](https://leetcode.com/problems/most-expensive-item-that-can-not-be-bought/) | [2979_most_expensive_item_that_can_not_be_bought.ipynb](DSA/Medium/2979_most_expensive_item_that_can_not_be_bought.ipynb) |
+| 2981 | [Find Longest Special Substring That Occurs Thrice I](https://leetcode.com/problems/find-longest-special-substring-that-occurs-thrice-i/) | [2981_find_longest_special_substring_that_occurs_thrice_i.ipynb](DSA/Medium/2981_find_longest_special_substring_that_occurs_thrice_i.ipynb) |
+| 2982 | [Find Longest Special Substring That Occurs Thrice II](https://leetcode.com/problems/find-longest-special-substring-that-occurs-thrice-ii/) | [2982_find_longest_special_substring_that_occurs_thrice_ii.ipynb](DSA/Medium/2982_find_longest_special_substring_that_occurs_thrice_ii.ipynb) |
+| 2992 | [Number of Self-Divisible Permutations](https://leetcode.com/problems/number-of-self-divisible-permutations/) | [2992_number_of_self_divisible_permutations.ipynb](DSA/Medium/2992_number_of_self_divisible_permutations.ipynb) |
+| 2997 | [Minimum Number of Operations to Make Array XOR Equal to K](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/) | [2997_minimum_number_of_operations_to_make_array_xor_equal_to_k.ipynb](DSA/Medium/2997_minimum_number_of_operations_to_make_array_xor_equal_to_k.ipynb) |
+| 2998 | [Minimum Number of Operations to Make X and Y Equal](https://leetcode.com/problems/minimum-number-of-operations-to-make-x-and-y-equal/) | [2998_minimum_number_of_operations_to_make_x_and_y_equal.ipynb](DSA/Medium/2998_minimum_number_of_operations_to_make_x_and_y_equal.ipynb) |
+| 3001 | [Minimum Moves to Capture The Queen](https://leetcode.com/problems/minimum-moves-to-capture-the-queen/) | [3001_minimum_moves_to_capture_the_queen.ipynb](DSA/Medium/3001_minimum_moves_to_capture_the_queen.ipynb) |
+| 3002 | [Maximum Size of a Set After Removals](https://leetcode.com/problems/maximum-size-of-a-set-after-removals/) | [3002_maximum_size_of_a_set_after_removals.ipynb](DSA/Medium/3002_maximum_size_of_a_set_after_removals.ipynb) |
+| 3004 | [Maximum Subtree of the Same Color](https://leetcode.com/problems/maximum-subtree-of-the-same-color/) | [3004_maximum_subtree_of_the_same_color.ipynb](DSA/Medium/3004_maximum_subtree_of_the_same_color.ipynb) |
+| 3006 | [Find Beautiful Indices in the Given Array I](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/) | [3006_find_beautiful_indices_in_the_given_array_i.ipynb](DSA/Medium/3006_find_beautiful_indices_in_the_given_array_i.ipynb) |
+| 3007 | [Maximum Number That Sum of the Prices Is Less Than or Equal to K](https://leetcode.com/problems/maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k/) | [3007_maximum_number_that_sum_of_the_prices_is_less_than_or_equal_to_k.ipynb](DSA/Medium/3007_maximum_number_that_sum_of_the_prices_is_less_than_or_equal_to_k.ipynb) |
+| 3011 | [Find if Array Can Be Sorted](https://leetcode.com/problems/find-if-array-can-be-sorted/) | [3011_find_if_array_can_be_sorted.ipynb](DSA/Medium/3011_find_if_array_can_be_sorted.ipynb) |
 | 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [3583_count_special_triplets.ipynb](DSA/Medium/3583_count_special_triplets.ipynb) |
 | 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb](DSA/Medium/3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb) |
 | 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [3587_minimum_adjacent_swaps_to_alternate_parity.ipynb](DSA/Medium/3587_minimum_adjacent_swaps_to_alternate_parity.ipynb) |

@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt 98
+- Cập nhật: 03/12/2026, sau Đợt 99
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1652/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
+- Medium: 1672/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
 - Hard: 920/920 — ID Hard tiếp theo (từ đầu): , … · (từ cuối đếm lên): , …
-- Tổng DSA: 3405/3711 (91,8%) — số bài DSA còn lại: 306 (Medium 306, Hard 0)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3420 notebook
+- Tổng DSA: 3425/3711 (92,3%) — số bài DSA còn lại: 286 (Medium 286, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3440 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1476,3 +1476,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2936 (`class Solution(object): def countBlocks(self, nums: Optional['BigArray']) -> int`), 2950 (`countDivisibleSubstrings(self, word: str)`), 2955 (`sameEndSubstringCount(self, s: str, queries: List[List[int]]) -> List[int]`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2918: Ví dụ 3-5 trong notebook tự dựng ([0],[0]; [5],[5]; [5],[4]), đã kiểm bằng vét cạn; đối chiếu lại đề gốc; 2924: Ví dụ n=1, n=2 không cạnh tự dựng, đối chiếu lại đề gốc; 2925: Ví dụ cây hai nút [[0,1]],[3,4] tự dựng, đã kiểm vét cạn; 2929: Ví dụ (1,1)->3, (6,2)->1, (7,2)->0 tự dựng, đã kiểm vét cạn; 2930: Ví dụ n=1,2,3,5 (5->1460) tự dựng, đã kiểm vét cạn có trọng số; 2933: Ví dụ ([x,0815],[x,0830],[x,0915]) -> [] tự dựng, kiểm bằng vét cạn; 2934: Ví dụ n=1 ([5],[3]) tự dựng, đã kiểm vét cạn; 2936: Premium: đề viết theo doocs/hiểu biết, cần đối chiếu đề gốc; BigArray là bản giả lập tự dựng; ví dụ [4] tự dựng; ràng buộc 10^15 theo doocs; 2939: Ví dụ (0,0,0)->0, (5,3,0)->15, (0,0,3)->49 tự dựng, kiểm vét cạn; 2943: Ví dụ 4-5 ((5,5,[2..6],[2..6])->36; (9,9,[2,4,6,8],[3,5,7])->4) tự dựng, kiểm vét cạn; 2944: Ví dụ [5],[2,100] tự dựng, kiểm vét cạn; code nộp ghi đè lên prices (sửa đầu vào); 2947: Ví dụ ('a',1),('ab',1),('ab',2),('abab',4)->1 tự dựng, kiểm vét cạn; code nộp là bản bảng băm O(n) (doocs dùng O(n^2)); 2948: Ví dụ ([4],1) và ([3,3,3],1) tự dựng, kiểm BFS thật; 2950: Premium: đề theo doocs, đối chiếu đề gốc. Ví dụ tự dựng (a, z, ay, aaaa, zzzzz, az) đã đối chiếu vét cạn; đối chiếu lại đề gốc.; 2952: Ví dụ ([1],1),([1],5),([5],5),([1,2,3],6),([1,1,1,1],4) tự dựng, đối chiếu vét cạn; đối chiếu lại đề gốc.; 2955: Premium: đề theo doocs, đối chiếu đề gốc. Ví dụ aa, aaaa, ab tự dựng, đối chiếu vét cạn; đối chiếu lại đề gốc.; 2957: Ví dụ ab, aa, abc, abcd, az, aaa, aaaa tự dựng, đối chiếu DP 26 chữ; đối chiếu lại đề gốc.; 2958: Ví dụ [1],[1,1] (k=1,2), [1,2,3] k=1, [1,1,2,2,1] k=2 tự dựng, đối chiếu vét cạn; đối chiếu lại đề gốc..
 - Số đếm sau đợt: DSA 3.405 (Easy 833 · Medium 1652 · Hard 920), SQL 13, Shell 2 → README 3.420 = số file; Excel 3.405 "Đã có notebook" ở sheet DSA (3.420 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 306 bài Medium, 0 bài Hard chưa có.
+
+### Đợt 99 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2961, 2962, 2964, 2966, 2967, 2971, 2975, 2976, 2979, 2981, 2982, 2992, 2997, 2998, 3001, 3002, 3004, 3006, 3007, 3011
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2964 (`class Solution: def divisibleTripletCount(self, nums: List[int], d: int) -> int`), 2979 (`class Solution: def mostExpensiveItem(self, primeOne: int, primeTwo: int) -> int`), 2992 (`class Solution: def selfDivisiblePermutationCount(self, n: int) -> int  (dùng int.bit_count, Python>=3.10)`), 3004 (`maximumSubtreeSize(self, edges: List[List[int]], colors: List[int]) -> int`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2964: Premium: đề viết theo doocs/hiểu biết, đối chiếu đề gốc nếu có Premium; 2966: đáp án nhiều dạng: kiểm bằng hàm hợp lệ; 2979: Premium: đề viết theo doocs/hiểu biết, đối chiếu đề gốc nếu có Premium; 2992: Premium: đề viết theo doocs/hiểu biết, đối chiếu đề gốc nếu có Premium; 3004: Premium: de viet theo doocs; 3007: LeetCode Hard, luu thu muc Medium; 3011: dung int.bit_count, Python>=3.10.
+- Số đếm sau đợt: DSA 3.425 (Easy 833 · Medium 1672 · Hard 920), SQL 13, Shell 2 → README 3.440 = số file; Excel 3.425 "Đã có notebook" ở sheet DSA (3.440 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 286 bài Medium, 0 bài Hard chưa có.
