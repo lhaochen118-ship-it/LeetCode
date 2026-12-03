@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3500 notebook** — DSA/Easy: 833 · DSA/Medium: 1732 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3520 notebook** — DSA/Easy: 833 · DSA/Medium: 1752 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1732 bài
+## DSA — Medium — 1752 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2312,6 +2312,26 @@ Shell/                            bài Shell (Bash)
 | 3048 | [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) | [3048_earliest_second_to_mark_indices_i.ipynb](DSA/Medium/3048_earliest_second_to_mark_indices_i.ipynb) |
 | 3063 | [Linked List Frequency](https://leetcode.com/problems/linked-list-frequency/) | [3063_linked_list_frequency.ipynb](DSA/Medium/3063_linked_list_frequency.ipynb) |
 | 3064 | [Guess the Number Using Bitwise Questions I](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-i/) | [3064_guess_the_number_using_bitwise_questions_i.ipynb](DSA/Medium/3064_guess_the_number_using_bitwise_questions_i.ipynb) |
+| 3493 | [Properties Graph](https://leetcode.com/problems/properties-graph/) | [3493_properties_graph.ipynb](DSA/Medium/3493_properties_graph.ipynb) |
+| 3494 | [Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | [3494_find_the_minimum_amount_of_time_to_brew_potions.ipynb](DSA/Medium/3494_find_the_minimum_amount_of_time_to_brew_potions.ipynb) |
+| 3496 | [Maximize Score After Pair Deletions](https://leetcode.com/problems/maximize-score-after-pair-deletions/) | [3496_maximize_score_after_pair_deletions.ipynb](DSA/Medium/3496_maximize_score_after_pair_deletions.ipynb) |
+| 3499 | [Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | [3499_maximize_active_section_with_trade_i.ipynb](DSA/Medium/3499_maximize_active_section_with_trade_i.ipynb) |
+| 3503 | [Longest Palindrome After Substring Concatenation I](https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-i/) | [3503_longest_palindrome_after_substring_concatenation_i.ipynb](DSA/Medium/3503_longest_palindrome_after_substring_concatenation_i.ipynb) |
+| 3508 | [Implement Router](https://leetcode.com/problems/implement-router/) | [3508_implement_router.ipynb](DSA/Medium/3508_implement_router.ipynb) |
+| 3511 | [Make a Positive Array](https://leetcode.com/problems/make-a-positive-array/) | [3511_make_a_positive_array.ipynb](DSA/Medium/3511_make_a_positive_array.ipynb) |
+| 3513 | [Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) | [3513_number_of_unique_xor_triplets_i.ipynb](DSA/Medium/3513_number_of_unique_xor_triplets_i.ipynb) |
+| 3514 | [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) | [3514_number_of_unique_xor_triplets_ii.ipynb](DSA/Medium/3514_number_of_unique_xor_triplets_ii.ipynb) |
+| 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | [3517_smallest_palindromic_rearrangement_i.ipynb](DSA/Medium/3517_smallest_palindromic_rearrangement_i.ipynb) |
+| 3520 | [Minimum Threshold for Inversion Pairs Count](https://leetcode.com/problems/minimum-threshold-for-inversion-pairs-count/) | [3520_minimum_threshold_for_inversion_pairs_count.ipynb](DSA/Medium/3520_minimum_threshold_for_inversion_pairs_count.ipynb) |
+| 3522 | [Calculate Score After Performing Instructions](https://leetcode.com/problems/calculate-score-after-performing-instructions/) | [3522_calculate_score_after_performing_instructions.ipynb](DSA/Medium/3522_calculate_score_after_performing_instructions.ipynb) |
+| 3523 | [Make Array Non-decreasing](https://leetcode.com/problems/make-array-non-decreasing/) | [3523_make_array_non_decreasing.ipynb](DSA/Medium/3523_make_array_non_decreasing.ipynb) |
+| 3524 | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | [3524_find_x_value_of_array_i.ipynb](DSA/Medium/3524_find_x_value_of_array_i.ipynb) |
+| 3527 | [Find the Most Common Response](https://leetcode.com/problems/find-the-most-common-response/) | [3527_find_the_most_common_response.ipynb](DSA/Medium/3527_find_the_most_common_response.ipynb) |
+| 3528 | [Unit Conversion I](https://leetcode.com/problems/unit-conversion-i/) | [3528_unit_conversion_i.ipynb](DSA/Medium/3528_unit_conversion_i.ipynb) |
+| 3529 | [Count Cells in Overlapping Horizontal and Vertical Substrings](https://leetcode.com/problems/count-cells-in-overlapping-horizontal-and-vertical-substrings/) | [3529_count_cells_in_overlapping_horizontal_and_vertical_substrings.ipynb](DSA/Medium/3529_count_cells_in_overlapping_horizontal_and_vertical_substrings.ipynb) |
+| 3531 | [Count Covered Buildings](https://leetcode.com/problems/count-covered-buildings/) | [3531_count_covered_buildings.ipynb](DSA/Medium/3531_count_covered_buildings.ipynb) |
+| 3532 | [Path Existence Queries in a Graph I](https://leetcode.com/problems/path-existence-queries-in-a-graph-i/) | [3532_path_existence_queries_in_a_graph_i.ipynb](DSA/Medium/3532_path_existence_queries_in_a_graph_i.ipynb) |
+| 3535 | [Unit Conversion II](https://leetcode.com/problems/unit-conversion-ii/) | [3535_unit_conversion_ii.ipynb](DSA/Medium/3535_unit_conversion_ii.ipynb) |
 | 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [3583_count_special_triplets.ipynb](DSA/Medium/3583_count_special_triplets.ipynb) |
 | 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb](DSA/Medium/3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb) |
 | 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [3587_minimum_adjacent_swaps_to_alternate_parity.ipynb](DSA/Medium/3587_minimum_adjacent_swaps_to_alternate_parity.ipynb) |
