@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3560 notebook** — DSA/Easy: 833 · DSA/Medium: 1792 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3579 notebook** — DSA/Easy: 833 · DSA/Medium: 1811 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1792 bài
+## DSA — Medium — 1811 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2352,6 +2352,25 @@ Shell/                            bài Shell (Bash)
 | 3437 | [Permutations III](https://leetcode.com/problems/permutations-iii/) | [3437_permutations_iii.ipynb](DSA/Medium/3437_permutations_iii.ipynb) |
 | 3439 | [Reschedule Meetings for Maximum Free Time I](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-i/) | [3439_reschedule_meetings_for_maximum_free_time_i.ipynb](DSA/Medium/3439_reschedule_meetings_for_maximum_free_time_i.ipynb) |
 | 3440 | [Reschedule Meetings for Maximum Free Time II](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/) | [3440_reschedule_meetings_for_maximum_free_time_ii.ipynb](DSA/Medium/3440_reschedule_meetings_for_maximum_free_time_ii.ipynb) |
+| 3443 | [Maximum Manhattan Distance After K Changes](https://leetcode.com/problems/maximum-manhattan-distance-after-k-changes/) | [3443_maximum_manhattan_distance_after_k_changes.ipynb](DSA/Medium/3443_maximum_manhattan_distance_after_k_changes.ipynb) |
+| 3446 | [Sort Matrix by Diagonals](https://leetcode.com/problems/sort-matrix-by-diagonals/) | [3446_sort_matrix_by_diagonals.ipynb](DSA/Medium/3446_sort_matrix_by_diagonals.ipynb) |
+| 3447 | [Assign Elements to Groups with Constraints](https://leetcode.com/problems/assign-elements-to-groups-with-constraints/) | [3447_assign_elements_to_groups_with_constraints.ipynb](DSA/Medium/3447_assign_elements_to_groups_with_constraints.ipynb) |
+| 3453 | [Separate Squares I](https://leetcode.com/problems/separate-squares-i/) | [3453_separate_squares_i.ipynb](DSA/Medium/3453_separate_squares_i.ipynb) |
+| 3458 | [Select K Disjoint Special Substrings](https://leetcode.com/problems/select-k-disjoint-special-substrings/) | [3458_select_k_disjoint_special_substrings.ipynb](DSA/Medium/3458_select_k_disjoint_special_substrings.ipynb) |
+| 3460 | [Longest Common Prefix After at Most One Removal](https://leetcode.com/problems/longest-common-prefix-after-at-most-one-removal/) | [3460_longest_common_prefix_after_at_most_one_removal.ipynb](DSA/Medium/3460_longest_common_prefix_after_at_most_one_removal.ipynb) |
+| 3462 | [Maximum Sum With at Most K Elements](https://leetcode.com/problems/maximum-sum-with-at-most-k-elements/) | [3462_maximum_sum_with_at_most_k_elements.ipynb](DSA/Medium/3462_maximum_sum_with_at_most_k_elements.ipynb) |
+| 3466 | [Maximum Coin Collection](https://leetcode.com/problems/maximum-coin-collection/) | [3466_maximum_coin_collection.ipynb](DSA/Medium/3466_maximum_coin_collection.ipynb) |
+| 3468 | [Find the Number of Copy Arrays](https://leetcode.com/problems/find-the-number-of-copy-arrays/) | [3468_find_the_number_of_copy_arrays.ipynb](DSA/Medium/3468_find_the_number_of_copy_arrays.ipynb) |
+| 3469 | [Find Minimum Cost to Remove Array Elements](https://leetcode.com/problems/find-minimum-cost-to-remove-array-elements/) | [3469_find_minimum_cost_to_remove_array_elements.ipynb](DSA/Medium/3469_find_minimum_cost_to_remove_array_elements.ipynb) |
+| 3472 | [Longest Palindromic Subsequence After at Most K Operations](https://leetcode.com/problems/longest-palindromic-subsequence-after-at-most-k-operations/) | [3472_longest_palindromic_subsequence_after_at_most_k_operations.ipynb](DSA/Medium/3472_longest_palindromic_subsequence_after_at_most_k_operations.ipynb) |
+| 3473 | [Sum of K Subarrays With Length at Least M](https://leetcode.com/problems/sum-of-k-subarrays-with-length-at-least-m/) | [3473_sum_of_k_subarrays_with_length_at_least_m.ipynb](DSA/Medium/3473_sum_of_k_subarrays_with_length_at_least_m.ipynb) |
+| 3476 | [Maximize Profit from Task Assignment](https://leetcode.com/problems/maximize-profit-from-task-assignment/) | [3476_maximize_profit_from_task_assignment.ipynb](DSA/Medium/3476_maximize_profit_from_task_assignment.ipynb) |
+| 3478 | [Choose K Elements With Maximum Sum](https://leetcode.com/problems/choose-k-elements-with-maximum-sum/) | [3478_choose_k_elements_with_maximum_sum.ipynb](DSA/Medium/3478_choose_k_elements_with_maximum_sum.ipynb) |
+| 3479 | [Fruits Into Baskets III](https://leetcode.com/problems/fruits-into-baskets-iii/) | [3479_fruits_into_baskets_iii.ipynb](DSA/Medium/3479_fruits_into_baskets_iii.ipynb) |
+| 3481 | [Apply Substitutions](https://leetcode.com/problems/apply-substitutions/) | [3481_apply_substitutions.ipynb](DSA/Medium/3481_apply_substitutions.ipynb) |
+| 3484 | [Design Spreadsheet](https://leetcode.com/problems/design-spreadsheet/) | [3484_design_spreadsheet.ipynb](DSA/Medium/3484_design_spreadsheet.ipynb) |
+| 3488 | [Closest Equal Element Queries](https://leetcode.com/problems/closest-equal-element-queries/) | [3488_closest_equal_element_queries.ipynb](DSA/Medium/3488_closest_equal_element_queries.ipynb) |
+| 3489 | [Zero Array Transformation IV](https://leetcode.com/problems/zero-array-transformation-iv/) | [3489_zero_array_transformation_iv.ipynb](DSA/Medium/3489_zero_array_transformation_iv.ipynb) |
 | 3493 | [Properties Graph](https://leetcode.com/problems/properties-graph/) | [3493_properties_graph.ipynb](DSA/Medium/3493_properties_graph.ipynb) |
 | 3494 | [Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | [3494_find_the_minimum_amount_of_time_to_brew_potions.ipynb](DSA/Medium/3494_find_the_minimum_amount_of_time_to_brew_potions.ipynb) |
 | 3496 | [Maximize Score After Pair Deletions](https://leetcode.com/problems/maximize-score-after-pair-deletions/) | [3496_maximize_score_after_pair_deletions.ipynb](DSA/Medium/3496_maximize_score_after_pair_deletions.ipynb) |
