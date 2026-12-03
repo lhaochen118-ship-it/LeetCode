@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3520 notebook** — DSA/Easy: 833 · DSA/Medium: 1752 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3540 notebook** — DSA/Easy: 833 · DSA/Medium: 1772 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1752 bài
+## DSA — Medium — 1772 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2312,6 +2312,26 @@ Shell/                            bài Shell (Bash)
 | 3048 | [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) | [3048_earliest_second_to_mark_indices_i.ipynb](DSA/Medium/3048_earliest_second_to_mark_indices_i.ipynb) |
 | 3063 | [Linked List Frequency](https://leetcode.com/problems/linked-list-frequency/) | [3063_linked_list_frequency.ipynb](DSA/Medium/3063_linked_list_frequency.ipynb) |
 | 3064 | [Guess the Number Using Bitwise Questions I](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-i/) | [3064_guess_the_number_using_bitwise_questions_i.ipynb](DSA/Medium/3064_guess_the_number_using_bitwise_questions_i.ipynb) |
+| 3397 | [Maximum Number of Distinct Elements After Operations](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/) | [3397_maximum_number_of_distinct_elements_after_operations.ipynb](DSA/Medium/3397_maximum_number_of_distinct_elements_after_operations.ipynb) |
+| 3400 | [Maximum Number of Matching Indices After Right Shifts](https://leetcode.com/problems/maximum-number-of-matching-indices-after-right-shifts/) | [3400_maximum_number_of_matching_indices_after_right_shifts.ipynb](DSA/Medium/3400_maximum_number_of_matching_indices_after_right_shifts.ipynb) |
+| 3403 | [Find the Lexicographically Largest String From the Box I](https://leetcode.com/problems/find-the-lexicographically-largest-string-from-the-box-i/) | [3403_find_the_lexicographically_largest_string_from_the_box_i.ipynb](DSA/Medium/3403_find_the_lexicographically_largest_string_from_the_box_i.ipynb) |
+| 3404 | [Count Special Subsequences](https://leetcode.com/problems/count-special-subsequences/) | [3404_count_special_subsequences.ipynb](DSA/Medium/3404_count_special_subsequences.ipynb) |
+| 3408 | [Design Task Manager](https://leetcode.com/problems/design-task-manager/) | [3408_design_task_manager.ipynb](DSA/Medium/3408_design_task_manager.ipynb) |
+| 3409 | [Longest Subsequence With Decreasing Adjacent Difference](https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference/) | [3409_longest_subsequence_with_decreasing_adjacent_difference.ipynb](DSA/Medium/3409_longest_subsequence_with_decreasing_adjacent_difference.ipynb) |
+| 3412 | [Find Mirror Score of a String](https://leetcode.com/problems/find-mirror-score-of-a-string/) | [3412_find_mirror_score_of_a_string.ipynb](DSA/Medium/3412_find_mirror_score_of_a_string.ipynb) |
+| 3413 | [Maximum Coins From K Consecutive Bags](https://leetcode.com/problems/maximum-coins-from-k-consecutive-bags/) | [3413_maximum_coins_from_k_consecutive_bags.ipynb](DSA/Medium/3413_maximum_coins_from_k_consecutive_bags.ipynb) |
+| 3418 | [Maximum Amount of Money Robot Can Earn](https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn/) | [3418_maximum_amount_of_money_robot_can_earn.ipynb](DSA/Medium/3418_maximum_amount_of_money_robot_can_earn.ipynb) |
+| 3419 | [Minimize the Maximum Edge Weight of Graph](https://leetcode.com/problems/minimize-the-maximum-edge-weight-of-graph/) | [3419_minimize_the_maximum_edge_weight_of_graph.ipynb](DSA/Medium/3419_minimize_the_maximum_edge_weight_of_graph.ipynb) |
+| 3422 | [Minimum Operations to Make Subarray Elements Equal](https://leetcode.com/problems/minimum-operations-to-make-subarray-elements-equal/) | [3422_minimum_operations_to_make_subarray_elements_equal.ipynb](DSA/Medium/3422_minimum_operations_to_make_subarray_elements_equal.ipynb) |
+| 3424 | [Minimum Cost to Make Arrays Identical](https://leetcode.com/problems/minimum-cost-to-make-arrays-identical/) | [3424_minimum_cost_to_make_arrays_identical.ipynb](DSA/Medium/3424_minimum_cost_to_make_arrays_identical.ipynb) |
+| 3428 | [Maximum and Minimum Sums of at Most Size K Subsequences](https://leetcode.com/problems/maximum-and-minimum-sums-of-at-most-size-k-subsequences/) | [3428_maximum_and_minimum_sums_of_at_most_size_k_subsequences.ipynb](DSA/Medium/3428_maximum_and_minimum_sums_of_at_most_size_k_subsequences.ipynb) |
+| 3429 | [Paint House IV](https://leetcode.com/problems/paint-house-iv/) | [3429_paint_house_iv.ipynb](DSA/Medium/3429_paint_house_iv.ipynb) |
+| 3431 | [Minimum Unlocked Indices to Sort Nums](https://leetcode.com/problems/minimum-unlocked-indices-to-sort-nums/) | [3431_minimum_unlocked_indices_to_sort_nums.ipynb](DSA/Medium/3431_minimum_unlocked_indices_to_sort_nums.ipynb) |
+| 3433 | [Count Mentions Per User](https://leetcode.com/problems/count-mentions-per-user/) | [3433_count_mentions_per_user.ipynb](DSA/Medium/3433_count_mentions_per_user.ipynb) |
+| 3434 | [Maximum Frequency After Subarray Operation](https://leetcode.com/problems/maximum-frequency-after-subarray-operation/) | [3434_maximum_frequency_after_subarray_operation.ipynb](DSA/Medium/3434_maximum_frequency_after_subarray_operation.ipynb) |
+| 3437 | [Permutations III](https://leetcode.com/problems/permutations-iii/) | [3437_permutations_iii.ipynb](DSA/Medium/3437_permutations_iii.ipynb) |
+| 3439 | [Reschedule Meetings for Maximum Free Time I](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-i/) | [3439_reschedule_meetings_for_maximum_free_time_i.ipynb](DSA/Medium/3439_reschedule_meetings_for_maximum_free_time_i.ipynb) |
+| 3440 | [Reschedule Meetings for Maximum Free Time II](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/) | [3440_reschedule_meetings_for_maximum_free_time_ii.ipynb](DSA/Medium/3440_reschedule_meetings_for_maximum_free_time_ii.ipynb) |
 | 3493 | [Properties Graph](https://leetcode.com/problems/properties-graph/) | [3493_properties_graph.ipynb](DSA/Medium/3493_properties_graph.ipynb) |
 | 3494 | [Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | [3494_find_the_minimum_amount_of_time_to_brew_potions.ipynb](DSA/Medium/3494_find_the_minimum_amount_of_time_to_brew_potions.ipynb) |
 | 3496 | [Maximize Score After Pair Deletions](https://leetcode.com/problems/maximize-score-after-pair-deletions/) | [3496_maximize_score_after_pair_deletions.ipynb](DSA/Medium/3496_maximize_score_after_pair_deletions.ipynb) |
