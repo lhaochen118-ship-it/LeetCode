@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3226 notebook** — DSA/Easy: 833 · DSA/Medium: 1491 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3227 notebook** — DSA/Easy: 833 · DSA/Medium: 1492 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1491 bài
+## DSA — Medium — 1492 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2253,6 +2253,7 @@ Shell/                            bài Shell (Bash)
 | 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency/) | [3913_sort_vowels_by_frequency.ipynb](DSA/Medium/3913_sort_vowels_by_frequency.ipynb) |
 | 3914 | [Minimum Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/) | [3914_minimum_operations_to_make_array_non_decreasing.ipynb](DSA/Medium/3914_minimum_operations_to_make_array_non_decreasing.ipynb) |
 | 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse/) | [3918_sum_of_primes_between_number_and_its_reverse.ipynb](DSA/Medium/3918_sum_of_primes_between_number_and_its_reverse.ipynb) |
+| 3919 | [Minimum Cost to Move Between Indices](https://leetcode.com/problems/minimum-cost-to-move-between-indices/) | [3919_minimum_cost_to_move_between_indices.ipynb](DSA/Medium/3919_minimum_cost_to_move_between_indices.ipynb) |
 | 3922 | [Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/) | [3922_minimum_flips_to_make_binary_string_coherent.ipynb](DSA/Medium/3922_minimum_flips_to_make_binary_string_coherent.ipynb) |
 | 3923 | [Minimum Generations to Target Point](https://leetcode.com/problems/minimum-generations-to-target-point/) | [3923_minimum_generations_to_target_point.ipynb](DSA/Medium/3923_minimum_generations_to_target_point.ipynb) |
 | 3926 | [Count Valid Word Occurrences](https://leetcode.com/problems/count-valid-word-occurrences/) | [3926_count_valid_word_occurrences.ipynb](DSA/Medium/3926_count_valid_word_occurrences.ipynb) |
