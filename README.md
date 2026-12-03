@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3320 notebook** — DSA/Easy: 833 · DSA/Medium: 1552 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3340 notebook** — DSA/Easy: 833 · DSA/Medium: 1572 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1552 bài
+## DSA — Medium — 1572 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2232,6 +2232,26 @@ Shell/                            bài Shell (Bash)
 | 3650 | [Minimum Cost Path with Edge Reversals](https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/) | [3650_minimum_cost_path_with_edge_reversals.ipynb](DSA/Medium/3650_minimum_cost_path_with_edge_reversals.ipynb) |
 | 3652 | [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) | [3652_best_time_to_buy_and_sell_stock_using_strategy.ipynb](DSA/Medium/3652_best_time_to_buy_and_sell_stock_using_strategy.ipynb) |
 | 3653 | [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) | [3653_xor_after_range_multiplication_queries_i.ipynb](DSA/Medium/3653_xor_after_range_multiplication_queries_i.ipynb) |
+| 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | [3702_longest_subsequence_with_non_zero_bitwise_xor.ipynb](DSA/Medium/3702_longest_subsequence_with_non_zero_bitwise_xor.ipynb) |
+| 3703 | [Remove K-Balanced Substrings](https://leetcode.com/problems/remove-k-balanced-substrings/) | [3703_remove_k_balanced_substrings.ipynb](DSA/Medium/3703_remove_k_balanced_substrings.ipynb) |
+| 3706 | [Maximum Distance Between Unequal Words in Array II](https://leetcode.com/problems/maximum-distance-between-unequal-words-in-array-ii/) | [3706_maximum_distance_between_unequal_words_in_array_ii.ipynb](DSA/Medium/3706_maximum_distance_between_unequal_words_in_array_ii.ipynb) |
+| 3708 | [Longest Fibonacci Subarray](https://leetcode.com/problems/longest-fibonacci-subarray/) | [3708_longest_fibonacci_subarray.ipynb](DSA/Medium/3708_longest_fibonacci_subarray.ipynb) |
+| 3709 | [Design Exam Scores Tracker](https://leetcode.com/problems/design-exam-scores-tracker/) | [3709_design_exam_scores_tracker.ipynb](DSA/Medium/3709_design_exam_scores_tracker.ipynb) |
+| 3711 | [Maximum Transactions Without Negative Balance](https://leetcode.com/problems/maximum-transactions-without-negative-balance/) | [3711_maximum_transactions_without_negative_balance.ipynb](DSA/Medium/3711_maximum_transactions_without_negative_balance.ipynb) |
+| 3713 | [Longest Balanced Substring I](https://leetcode.com/problems/longest-balanced-substring-i/) | [3713_longest_balanced_substring_i.ipynb](DSA/Medium/3713_longest_balanced_substring_i.ipynb) |
+| 3714 | [Longest Balanced Substring II](https://leetcode.com/problems/longest-balanced-substring-ii/) | [3714_longest_balanced_substring_ii.ipynb](DSA/Medium/3714_longest_balanced_substring_ii.ipynb) |
+| 3717 | [Minimum Operations to Make the Array Beautiful](https://leetcode.com/problems/minimum-operations-to-make-the-array-beautiful/) | [3717_minimum_operations_to_make_the_array_beautiful.ipynb](DSA/Medium/3717_minimum_operations_to_make_the_array_beautiful.ipynb) |
+| 3719 | [Longest Balanced Subarray I](https://leetcode.com/problems/longest-balanced-subarray-i/) | [3719_longest_balanced_subarray_i.ipynb](DSA/Medium/3719_longest_balanced_subarray_i.ipynb) |
+| 3720 | [Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | [3720_lexicographically_smallest_permutation_greater_than_target.ipynb](DSA/Medium/3720_lexicographically_smallest_permutation_greater_than_target.ipynb) |
+| 3722 | [Lexicographically Smallest String After Reverse](https://leetcode.com/problems/lexicographically-smallest-string-after-reverse/) | [3722_lexicographically_smallest_string_after_reverse.ipynb](DSA/Medium/3722_lexicographically_smallest_string_after_reverse.ipynb) |
+| 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | [3723_maximize_sum_of_squares_of_digits.ipynb](DSA/Medium/3723_maximize_sum_of_squares_of_digits.ipynb) |
+| 3724 | [Minimum Operations to Transform Array](https://leetcode.com/problems/minimum-operations-to-transform-array/) | [3724_minimum_operations_to_transform_array.ipynb](DSA/Medium/3724_minimum_operations_to_transform_array.ipynb) |
+| 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | [3727_maximum_alternating_sum_of_squares.ipynb](DSA/Medium/3727_maximum_alternating_sum_of_squares.ipynb) |
+| 3728 | [Stable Subarrays With Equal Boundary and Interior Sum](https://leetcode.com/problems/stable-subarrays-with-equal-boundary-and-interior-sum/) | [3728_stable_subarrays_with_equal_boundary_and_interior_sum.ipynb](DSA/Medium/3728_stable_subarrays_with_equal_boundary_and_interior_sum.ipynb) |
+| 3730 | [Maximum Calories Burnt from Jumps](https://leetcode.com/problems/maximum-calories-burnt-from-jumps/) | [3730_maximum_calories_burnt_from_jumps.ipynb](DSA/Medium/3730_maximum_calories_burnt_from_jumps.ipynb) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [3732_maximum_product_of_three_elements_after_one_replacement.ipynb](DSA/Medium/3732_maximum_product_of_three_elements_after_one_replacement.ipynb) |
+| 3733 | [Minimum Time to Complete All Deliveries](https://leetcode.com/problems/minimum-time-to-complete-all-deliveries/) | [3733_minimum_time_to_complete_all_deliveries.ipynb](DSA/Medium/3733_minimum_time_to_complete_all_deliveries.ipynb) |
+| 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i/) | [3737_count_subarrays_with_majority_element_i.ipynb](DSA/Medium/3737_count_subarrays_with_majority_element_i.ipynb) |
 | 3773 | [Maximum Number of Equal Length Runs](https://leetcode.com/problems/maximum-number-of-equal-length-runs/) | [3773_maximum_number_of_equal_length_runs.ipynb](DSA/Medium/3773_maximum_number_of_equal_length_runs.ipynb) |
 | 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | [3775_reverse_words_with_same_vowel_count.ipynb](DSA/Medium/3775_reverse_words_with_same_vowel_count.ipynb) |
 | 3776 | [Minimum Moves to Balance Circular Array](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/) | [3776_minimum_moves_to_balance_circular_array.ipynb](DSA/Medium/3776_minimum_moves_to_balance_circular_array.ipynb) |
