@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3059 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 857 · SQL: 13 · Shell: 2
+**Tổng: 3069 notebook** — DSA/Easy: 833 · DSA/Medium: 1354 · DSA/Hard: 867 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -2214,7 +2214,7 @@ Shell/                            bài Shell (Bash)
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [4112_maximize_score_after_zeroing_subtrees.ipynb](DSA/Medium/4112_maximize_score_after_zeroing_subtrees.ipynb) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [4113_game_of_divisible_sums.ipynb](DSA/Medium/4113_game_of_divisible_sums.ipynb) |
 
-## DSA — Hard — 857 bài
+## DSA — Hard — 867 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2508,6 +2508,16 @@ Shell/                            bài Shell (Bash)
 | 1478 | [Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/) | [1478_allocate_mailboxes.ipynb](DSA/Hard/1478_allocate_mailboxes.ipynb) |
 | 1483 | [Kth Ancestor of a Tree Node](https://leetcode.com/problems/kth-ancestor-of-a-tree-node/) | [1483_kth_ancestor_of_a_tree_node.ipynb](DSA/Hard/1483_kth_ancestor_of_a_tree_node.ipynb) |
 | 1489 | [Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | [1489_find_critical_and_pseudo_critical_edges_in_minimum_spanning_tree.ipynb](DSA/Hard/1489_find_critical_and_pseudo_critical_edges_in_minimum_spanning_tree.ipynb) |
+| 1494 | [Parallel Courses II](https://leetcode.com/problems/parallel-courses-ii/) | [1494_parallel_courses_ii.ipynb](DSA/Hard/1494_parallel_courses_ii.ipynb) |
+| 1499 | [Max Value of Equation](https://leetcode.com/problems/max-value-of-equation/) | [1499_max_value_of_equation.ipynb](DSA/Hard/1499_max_value_of_equation.ipynb) |
+| 1505 | [Minimum Possible Integer After at Most K Adjacent Swaps On Digits](https://leetcode.com/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/) | [1505_minimum_possible_integer_after_at_most_k_adjacent_swaps_on_digits.ipynb](DSA/Hard/1505_minimum_possible_integer_after_at_most_k_adjacent_swaps_on_digits.ipynb) |
+| 1510 | [Stone Game IV](https://leetcode.com/problems/stone-game-iv/) | [1510_stone_game_iv.ipynb](DSA/Hard/1510_stone_game_iv.ipynb) |
+| 1515 | [Best Position for a Service Centre](https://leetcode.com/problems/best-position-for-a-service-centre/) | [1515_best_position_for_a_service_centre.ipynb](DSA/Hard/1515_best_position_for_a_service_centre.ipynb) |
+| 1516 | [Move Sub-Tree of N-Ary Tree](https://leetcode.com/problems/move-sub-tree-of-n-ary-tree/) | [1516_move_sub_tree_of_n_ary_tree.ipynb](DSA/Hard/1516_move_sub_tree_of_n_ary_tree.ipynb) |
+| 1520 | [Maximum Number of Non-Overlapping Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) | [1520_maximum_number_of_non_overlapping_substrings.ipynb](DSA/Hard/1520_maximum_number_of_non_overlapping_substrings.ipynb) |
+| 1521 | [Find a Value of a Mysterious Function Closest to Target](https://leetcode.com/problems/find-a-value-of-a-mysterious-function-closest-to-target/) | [1521_find_a_value_of_a_mysterious_function_closest_to_target.ipynb](DSA/Hard/1521_find_a_value_of_a_mysterious_function_closest_to_target.ipynb) |
+| 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | [1526_minimum_number_of_increments_on_subarrays_to_form_a_target_array.ipynb](DSA/Hard/1526_minimum_number_of_increments_on_subarrays_to_form_a_target_array.ipynb) |
+| 1531 | [String Compression II](https://leetcode.com/problems/string-compression-ii/) | [1531_string_compression_ii.ipynb](DSA/Hard/1531_string_compression_ii.ipynb) |
 | 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | [1782_count_pairs_of_nodes.ipynb](DSA/Hard/1782_count_pairs_of_nodes.ipynb) |
 | 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | [1787_make_the_xor_of_all_segments_equal_to_zero.ipynb](DSA/Hard/1787_make_the_xor_of_all_segments_equal_to_zero.ipynb) |
 | 1788 | [Maximize the Beauty of the Garden](https://leetcode.com/problems/maximize-the-beauty-of-the-garden/) | [1788_maximize_the_beauty_of_the_garden.ipynb](DSA/Hard/1788_maximize_the_beauty_of_the_garden.ipynb) |
