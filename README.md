@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3187 notebook** — DSA/Easy: 833 · DSA/Medium: 1452 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3207 notebook** — DSA/Easy: 833 · DSA/Medium: 1472 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1452 bài
+## DSA — Medium — 1472 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2252,6 +2252,26 @@ Shell/                            bài Shell (Bash)
 | 3909 | [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts/) | [3909_compare_sums_of_bitonic_parts.ipynb](DSA/Medium/3909_compare_sums_of_bitonic_parts.ipynb) |
 | 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency/) | [3913_sort_vowels_by_frequency.ipynb](DSA/Medium/3913_sort_vowels_by_frequency.ipynb) |
 | 3914 | [Minimum Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/) | [3914_minimum_operations_to_make_array_non_decreasing.ipynb](DSA/Medium/3914_minimum_operations_to_make_array_non_decreasing.ipynb) |
+| 3961 | [Maximize Sum of Device Ratings](https://leetcode.com/problems/maximize-sum-of-device-ratings/) | [3961_maximize_sum_of_device_ratings.ipynb](DSA/Medium/3961_maximize_sum_of_device_ratings.ipynb) |
+| 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [3964_minimum_lights_to_illuminate_a_road.ipynb](DSA/Medium/3964_minimum_lights_to_illuminate_a_road.ipynb) |
+| 3965 | [Finish Time of Tasks I](https://leetcode.com/problems/finish-time-of-tasks-i/) | [3965_finish_time_of_tasks_i.ipynb](DSA/Medium/3965_finish_time_of_tasks_i.ipynb) |
+| 3968 | [Maximum Manhattan Distance After All Moves](https://leetcode.com/problems/maximum-manhattan-distance-after-all-moves/) | [3968_maximum_manhattan_distance_after_all_moves.ipynb](DSA/Medium/3968_maximum_manhattan_distance_after_all_moves.ipynb) |
+| 3969 | [Valid Subarrays With Matching Sum Digits I](https://leetcode.com/problems/valid-subarrays-with-matching-sum-digits-i/) | [3969_valid_subarrays_with_matching_sum_digits_i.ipynb](DSA/Medium/3969_valid_subarrays_with_matching_sum_digits_i.ipynb) |
+| 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | [3970_shortest_path_with_at_most_k_consecutive_identical_characters.ipynb](DSA/Medium/3970_shortest_path_with_at_most_k_consecutive_identical_characters.ipynb) |
+| 3974 | [Maximum Total Sum of K Selected Elements](https://leetcode.com/problems/maximum-total-sum-of-k-selected-elements/) | [3974_maximum_total_sum_of_k_selected_elements.ipynb](DSA/Medium/3974_maximum_total_sum_of_k_selected_elements.ipynb) |
+| 3975 | [Filter Occupied Intervals](https://leetcode.com/problems/filter-occupied-intervals/) | [3975_filter_occupied_intervals.ipynb](DSA/Medium/3975_filter_occupied_intervals.ipynb) |
+| 3976 | [Maximum Subarray Sum After Multiplier](https://leetcode.com/problems/maximum-subarray-sum-after-multiplier/) | [3976_maximum_subarray_sum_after_multiplier.ipynb](DSA/Medium/3976_maximum_subarray_sum_after_multiplier.ipynb) |
+| 3979 | [Maximum Valid Pair Sum](https://leetcode.com/problems/maximum-valid-pair-sum/) | [3979_maximum_valid_pair_sum.ipynb](DSA/Medium/3979_maximum_valid_pair_sum.ipynb) |
+| 3980 | [Minimum Operations to Transform Binary String](https://leetcode.com/problems/minimum-operations-to-transform-binary-string/) | [3980_minimum_operations_to_transform_binary_string.ipynb](DSA/Medium/3980_minimum_operations_to_transform_binary_string.ipynb) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | [3983_subsequence_after_one_replacement.ipynb](DSA/Medium/3983_subsequence_after_one_replacement.ipynb) |
+| 3984 | [Divisible Game](https://leetcode.com/problems/divisible-game/) | [3984_divisible_game.ipynb](DSA/Medium/3984_divisible_game.ipynb) |
+| 3987 | [Minimum Total Cost to Process All Elements](https://leetcode.com/problems/minimum-total-cost-to-process-all-elements/) | [3987_minimum_total_cost_to_process_all_elements.ipynb](DSA/Medium/3987_minimum_total_cost_to_process_all_elements.ipynb) |
+| 3988 | [Create Grid With Exactly K Paths I](https://leetcode.com/problems/create-grid-with-exactly-k-paths-i/) | [3988_create_grid_with_exactly_k_paths_i.ipynb](DSA/Medium/3988_create_grid_with_exactly_k_paths_i.ipynb) |
+| 3991 | [Sort Array Using Prefix Reversals](https://leetcode.com/problems/sort-array-using-prefix-reversals/) | [3991_sort_array_using_prefix_reversals.ipynb](DSA/Medium/3991_sort_array_using_prefix_reversals.ipynb) |
+| 3993 | [Maximum Value of an Alternating Sequence](https://leetcode.com/problems/maximum-value-of-an-alternating-sequence/) | [3993_maximum_value_of_an_alternating_sequence.ipynb](DSA/Medium/3993_maximum_value_of_an_alternating_sequence.ipynb) |
+| 3994 | [Minimum Adjacent Swaps to Partition Array](https://leetcode.com/problems/minimum-adjacent-swaps-to-partition-array/) | [3994_minimum_adjacent_swaps_to_partition_array.ipynb](DSA/Medium/3994_minimum_adjacent_swaps_to_partition_array.ipynb) |
+| 3997 | [Count Dominant Nodes in a Binary Tree](https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree/) | [3997_count_dominant_nodes_in_a_binary_tree.ipynb](DSA/Medium/3997_count_dominant_nodes_in_a_binary_tree.ipynb) |
+| 3998 | [Transform Binary String Using Subsequence Sort](https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/) | [3998_transform_binary_string_using_subsequence_sort.ipynb](DSA/Medium/3998_transform_binary_string_using_subsequence_sort.ipynb) |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [4001_aggregate_two_time_series.ipynb](DSA/Medium/4001_aggregate_two_time_series.ipynb) |
 | 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [4002_count_valid_sequences.ipynb](DSA/Medium/4002_count_valid_sequences.ipynb) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [4008_minimum_initial_strength_to_defeat_all_monsters.ipynb](DSA/Medium/4008_minimum_initial_strength_to_defeat_all_monsters.ipynb) |
