@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3622 notebook** — DSA/Easy: 833 · DSA/Medium: 1854 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3651 notebook** — DSA/Easy: 833 · DSA/Medium: 1883 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1854 bài
+## DSA — Medium — 1883 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2312,6 +2312,35 @@ Shell/                            bài Shell (Bash)
 | 3048 | [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) | [3048_earliest_second_to_mark_indices_i.ipynb](DSA/Medium/3048_earliest_second_to_mark_indices_i.ipynb) |
 | 3063 | [Linked List Frequency](https://leetcode.com/problems/linked-list-frequency/) | [3063_linked_list_frequency.ipynb](DSA/Medium/3063_linked_list_frequency.ipynb) |
 | 3064 | [Guess the Number Using Bitwise Questions I](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-i/) | [3064_guess_the_number_using_bitwise_questions_i.ipynb](DSA/Medium/3064_guess_the_number_using_bitwise_questions_i.ipynb) |
+| 3176 | [Find the Maximum Length of a Good Subsequence I](https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i/) | [3176_find_the_maximum_length_of_a_good_subsequence_i.ipynb](DSA/Medium/3176_find_the_maximum_length_of_a_good_subsequence_i.ipynb) |
+| 3179 | [Find the N-th Value After K Seconds](https://leetcode.com/problems/find-the-n-th-value-after-k-seconds/) | [3179_find_the_n_th_value_after_k_seconds.ipynb](DSA/Medium/3179_find_the_n_th_value_after_k_seconds.ipynb) |
+| 3180 | [Maximum Total Reward Using Operations I](https://leetcode.com/problems/maximum-total-reward-using-operations-i/) | [3180_maximum_total_reward_using_operations_i.ipynb](DSA/Medium/3180_maximum_total_reward_using_operations_i.ipynb) |
+| 3183 | [The Number of Ways to Make the Sum](https://leetcode.com/problems/the-number-of-ways-to-make-the-sum/) | [3183_the_number_of_ways_to_make_the_sum.ipynb](DSA/Medium/3183_the_number_of_ways_to_make_the_sum.ipynb) |
+| 3185 | [Count Pairs That Form a Complete Day II](https://leetcode.com/problems/count-pairs-that-form-a-complete-day-ii/) | [3185_count_pairs_that_form_a_complete_day_ii.ipynb](DSA/Medium/3185_count_pairs_that_form_a_complete_day_ii.ipynb) |
+| 3186 | [Maximum Total Damage With Spell Casting](https://leetcode.com/problems/maximum-total-damage-with-spell-casting/) | [3186_maximum_total_damage_with_spell_casting.ipynb](DSA/Medium/3186_maximum_total_damage_with_spell_casting.ipynb) |
+| 3189 | [Minimum Moves to Get a Peaceful Board](https://leetcode.com/problems/minimum-moves-to-get-a-peaceful-board/) | [3189_minimum_moves_to_get_a_peaceful_board.ipynb](DSA/Medium/3189_minimum_moves_to_get_a_peaceful_board.ipynb) |
+| 3191 | [Minimum Operations to Make Binary Array Elements Equal to One I](https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | [3191_minimum_operations_to_make_binary_array_elements_equal_to_one_i.ipynb](DSA/Medium/3191_minimum_operations_to_make_binary_array_elements_equal_to_one_i.ipynb) |
+| 3192 | [Minimum Operations to Make Binary Array Elements Equal to One II](https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-ii/) | [3192_minimum_operations_to_make_binary_array_elements_equal_to_one_ii.ipynb](DSA/Medium/3192_minimum_operations_to_make_binary_array_elements_equal_to_one_ii.ipynb) |
+| 3195 | [Find the Minimum Area to Cover All Ones I](https://leetcode.com/problems/find-the-minimum-area-to-cover-all-ones-i/) | [3195_find_the_minimum_area_to_cover_all_ones_i.ipynb](DSA/Medium/3195_find_the_minimum_area_to_cover_all_ones_i.ipynb) |
+| 3196 | [Maximize Total Cost of Alternating Subarrays](https://leetcode.com/problems/maximize-total-cost-of-alternating-subarrays/) | [3196_maximize_total_cost_of_alternating_subarrays.ipynb](DSA/Medium/3196_maximize_total_cost_of_alternating_subarrays.ipynb) |
+| 3201 | [Find the Maximum Length of Valid Subsequence I](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-i/) | [3201_find_the_maximum_length_of_valid_subsequence_i.ipynb](DSA/Medium/3201_find_the_maximum_length_of_valid_subsequence_i.ipynb) |
+| 3202 | [Find the Maximum Length of Valid Subsequence II](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-ii/) | [3202_find_the_maximum_length_of_valid_subsequence_ii.ipynb](DSA/Medium/3202_find_the_maximum_length_of_valid_subsequence_ii.ipynb) |
+| 3205 | [Maximum Array Hopping Score I](https://leetcode.com/problems/maximum-array-hopping-score-i/) | [3205_maximum_array_hopping_score_i.ipynb](DSA/Medium/3205_maximum_array_hopping_score_i.ipynb) |
+| 3207 | [Maximum Points After Enemy Battles](https://leetcode.com/problems/maximum-points-after-enemy-battles/) | [3207_maximum_points_after_enemy_battles.ipynb](DSA/Medium/3207_maximum_points_after_enemy_battles.ipynb) |
+| 3208 | [Alternating Groups II](https://leetcode.com/problems/alternating-groups-ii/) | [3208_alternating_groups_ii.ipynb](DSA/Medium/3208_alternating_groups_ii.ipynb) |
+| 3211 | [Generate Binary Strings Without Adjacent Zeros](https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/) | [3211_generate_binary_strings_without_adjacent_zeros.ipynb](DSA/Medium/3211_generate_binary_strings_without_adjacent_zeros.ipynb) |
+| 3212 | [Count Submatrices With Equal Frequency of X and Y](https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/) | [3212_count_submatrices_with_equal_frequency_of_x_and_y.ipynb](DSA/Medium/3212_count_submatrices_with_equal_frequency_of_x_and_y.ipynb) |
+| 3215 | [Count Triplets with Even XOR Set Bits II](https://leetcode.com/problems/count-triplets-with-even-xor-set-bits-ii/) | [3215_count_triplets_with_even_xor_set_bits_ii.ipynb](DSA/Medium/3215_count_triplets_with_even_xor_set_bits_ii.ipynb) |
+| 3217 | [Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) | [3217_delete_nodes_from_linked_list_present_in_array.ipynb](DSA/Medium/3217_delete_nodes_from_linked_list_present_in_array.ipynb) |
+| 3218 | [Minimum Cost for Cutting Cake I](https://leetcode.com/problems/minimum-cost-for-cutting-cake-i/) | [3218_minimum_cost_for_cutting_cake_i.ipynb](DSA/Medium/3218_minimum_cost_for_cutting_cake_i.ipynb) |
+| 3221 | [Maximum Array Hopping Score II](https://leetcode.com/problems/maximum-array-hopping-score-ii/) | [3221_maximum_array_hopping_score_ii.ipynb](DSA/Medium/3221_maximum_array_hopping_score_ii.ipynb) |
+| 3223 | [Minimum Length of String After Operations](https://leetcode.com/problems/minimum-length-of-string-after-operations/) | [3223_minimum_length_of_string_after_operations.ipynb](DSA/Medium/3223_minimum_length_of_string_after_operations.ipynb) |
+| 3224 | [Minimum Array Changes to Make Differences Equal](https://leetcode.com/problems/minimum-array-changes-to-make-differences-equal/) | [3224_minimum_array_changes_to_make_differences_equal.ipynb](DSA/Medium/3224_minimum_array_changes_to_make_differences_equal.ipynb) |
+| 3227 | [Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/) | [3227_vowels_game_in_a_string.ipynb](DSA/Medium/3227_vowels_game_in_a_string.ipynb) |
+| 3228 | [Maximum Number of Operations to Move Ones to the End](https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end/) | [3228_maximum_number_of_operations_to_move_ones_to_the_end.ipynb](DSA/Medium/3228_maximum_number_of_operations_to_move_ones_to_the_end.ipynb) |
+| 3233 | [Find the Count of Numbers Which Are Not Special](https://leetcode.com/problems/find-the-count-of-numbers-which-are-not-special/) | [3233_find_the_count_of_numbers_which_are_not_special.ipynb](DSA/Medium/3233_find_the_count_of_numbers_which_are_not_special.ipynb) |
+| 3234 | [Count the Number of Substrings With Dominant Ones](https://leetcode.com/problems/count-the-number-of-substrings-with-dominant-ones/) | [3234_count_the_number_of_substrings_with_dominant_ones.ipynb](DSA/Medium/3234_count_the_number_of_substrings_with_dominant_ones.ipynb) |
+| 3237 | [Alt and Tab Simulation](https://leetcode.com/problems/alt-and-tab-simulation/) | [3237_alt_and_tab_simulation.ipynb](DSA/Medium/3237_alt_and_tab_simulation.ipynb) |
 | 3296 | [Minimum Number of Seconds to Make Mountain Height Zero](https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/) | [3296_minimum_number_of_seconds_to_make_mountain_height_zero.ipynb](DSA/Medium/3296_minimum_number_of_seconds_to_make_mountain_height_zero.ipynb) |
 | 3297 | [Count Substrings That Can Be Rearranged to Contain a String I](https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | [3297_count_substrings_that_can_be_rearranged_to_contain_a_string_i.ipynb](DSA/Medium/3297_count_substrings_that_can_be_rearranged_to_contain_a_string_i.ipynb) |
 | 3301 | [Maximize the Total Height of Unique Towers](https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/) | [3301_maximize_the_total_height_of_unique_towers.ipynb](DSA/Medium/3301_maximize_the_total_height_of_unique_towers.ipynb) |
