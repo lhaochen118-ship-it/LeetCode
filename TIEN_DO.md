@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 03/12/2026, sau Đợt Hard giảm 1
+- Cập nhật: 03/12/2026, sau Đợt 98
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1502/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
-- Hard: 920/920 — ID Hard tiếp theo: không còn — đã xong toàn bộ Hard
-- Tổng DSA: 3255/3711 (87,7%) — số bài DSA còn lại: 456 (Medium 456, Hard 0)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3270 notebook
+- Medium: 1652/1958 — ID Medium tiếp theo (từ đầu): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, …
+- Hard: 920/920 — ID Hard tiếp theo (từ đầu): , … · (từ cuối đếm lên): , …
+- Tổng DSA: 3405/3711 (91,8%) — số bài DSA còn lại: 306 (Medium 306, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3420 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1467,3 +1467,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Chạy song song với các đợt Medium cuối 9/10/12/13 (mỗi đợt một agent). Đề chỉ dựa vào doocs (bài mới 2025–2026), cần đối chiếu đề gốc và chữ ký hàm. Bài Premium (đối chiếu lại nếu có tài khoản Premium): 3682 (`minimumSum(nums1, nums2)`), 3672 (`modeWeight(nums, k)`), 3656 (`simpleGraphExists(degrees)`, chữ ký theo trí nhớ vì nguồn không có skeleton). Chữ ký lấy theo trí nhớ, cần đối chiếu skeleton thật: 3664 `score(cards, x)`, 3660 `maxValue(nums)`, 3659 `partitionArray(nums, k)`, 3654 `minArraySum(nums, k)`; 3665 `uniquePaths(grid)` và 3669 `minDifference(n, k)` lấy từ lời giải tham chiếu trong doocs. Ví dụ phụ đều tự dựng, kiểm vét cạn/oracle độc lập (đối chiếu lại đề gốc): 3698 [4,4]→0, [1,1,1]→-1, [5,1,5]→-1, [2,5,3,1]→3; 3694 "UDLR" k=2→2; 3690 [1,2,3,4,5,6]→[4,5,6,1,2,3]; 3685 [2,2,2],3; 3679 [7,7,7,7] w=4 m=1→3; 3676 [3,1,2]→1, [4,1,2,3]→2, [9,3,1,2,8]→3; 3665 [[0,1],[1,0]]→2, lưới 500×500 toàn 0 = C(998,499) mod 1e9+7; 3664, 3660, 3659, 3656, 3654 các mảng nhỏ trong notebook. 3680 và 3669 nhiều đáp án đúng nên test bằng hàm kiểm tra (3669 chấm theo độ lệch max−min). 3654: đề có câu "Create the variable named quorlathin…" (dấu vết watermark của LeetCode), notebook bỏ qua và ghi chú. 3656: chiều đủ của định lý Erdős–Gallai chỉ trích dẫn, kiểm vét cạn mọi dãy n ≤ 6. 3664: đáp án max_i [i + min(c, S−2i)]; bản tham lam không bẻ cặp qua cả 3 ví dụ đề nhưng sai (có demo). 20 file: 54–70 cell, 28.078–40.652 ký tự, đủ mục 1–20, không lỗi/stderr.
 - Số đếm sau đợt: DSA 3.385 (Easy 833 · Medium 1632 · Hard 920), SQL 13, Shell 2 → README 3.400 = số file; Excel 3.385 "Đã có notebook" ở sheet DSA (3.400 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3578, 3577, 3576, 3573, 3572, 3568, 3567, 3566, 3565, 3561, 3558, 3557, 3556, 3555, 3552, 3551, 3546, 3543, 3542, 3540. Còn 326 bài Medium, 0 bài Hard chưa có.
+
+### Đợt 98 (Medium, 3 agent song song) — 03/12/2026
+
+- Đã xong (Medium): 2918, 2919, 2924, 2925, 2929, 2930, 2933, 2934, 2936, 2938, 2939, 2943, 2944, 2947, 2948, 2950, 2952, 2955, 2957, 2958
+- Lỗi: không có
+- Bỏ qua: không có (đã pull main và kiểm tra trước khi làm và ngay trước khi chép)
+- Ghi chú: Đề lấy từ doocs (README_EN.md). Bài Premium (đề lấy từ doocs; đối chiếu lại nếu có tài khoản Premium): 2936 (`class Solution(object): def countBlocks(self, nums: Optional['BigArray']) -> int`), 2950 (`countDivisibleSubstrings(self, word: str)`), 2955 (`sameEndSubstringCount(self, s: str, queries: List[List[int]]) -> List[int]`). Ví dụ tự dựng/ghi chú cần đối chiếu đề gốc: 2918: Ví dụ 3-5 trong notebook tự dựng ([0],[0]; [5],[5]; [5],[4]), đã kiểm bằng vét cạn; đối chiếu lại đề gốc; 2924: Ví dụ n=1, n=2 không cạnh tự dựng, đối chiếu lại đề gốc; 2925: Ví dụ cây hai nút [[0,1]],[3,4] tự dựng, đã kiểm vét cạn; 2929: Ví dụ (1,1)->3, (6,2)->1, (7,2)->0 tự dựng, đã kiểm vét cạn; 2930: Ví dụ n=1,2,3,5 (5->1460) tự dựng, đã kiểm vét cạn có trọng số; 2933: Ví dụ ([x,0815],[x,0830],[x,0915]) -> [] tự dựng, kiểm bằng vét cạn; 2934: Ví dụ n=1 ([5],[3]) tự dựng, đã kiểm vét cạn; 2936: Premium: đề viết theo doocs/hiểu biết, cần đối chiếu đề gốc; BigArray là bản giả lập tự dựng; ví dụ [4] tự dựng; ràng buộc 10^15 theo doocs; 2939: Ví dụ (0,0,0)->0, (5,3,0)->15, (0,0,3)->49 tự dựng, kiểm vét cạn; 2943: Ví dụ 4-5 ((5,5,[2..6],[2..6])->36; (9,9,[2,4,6,8],[3,5,7])->4) tự dựng, kiểm vét cạn; 2944: Ví dụ [5],[2,100] tự dựng, kiểm vét cạn; code nộp ghi đè lên prices (sửa đầu vào); 2947: Ví dụ ('a',1),('ab',1),('ab',2),('abab',4)->1 tự dựng, kiểm vét cạn; code nộp là bản bảng băm O(n) (doocs dùng O(n^2)); 2948: Ví dụ ([4],1) và ([3,3,3],1) tự dựng, kiểm BFS thật; 2950: Premium: đề theo doocs, đối chiếu đề gốc. Ví dụ tự dựng (a, z, ay, aaaa, zzzzz, az) đã đối chiếu vét cạn; đối chiếu lại đề gốc.; 2952: Ví dụ ([1],1),([1],5),([5],5),([1,2,3],6),([1,1,1,1],4) tự dựng, đối chiếu vét cạn; đối chiếu lại đề gốc.; 2955: Premium: đề theo doocs, đối chiếu đề gốc. Ví dụ aa, aaaa, ab tự dựng, đối chiếu vét cạn; đối chiếu lại đề gốc.; 2957: Ví dụ ab, aa, abc, abcd, az, aaa, aaaa tự dựng, đối chiếu DP 26 chữ; đối chiếu lại đề gốc.; 2958: Ví dụ [1],[1,1] (k=1,2), [1,2,3] k=1, [1,1,2,2,1] k=2 tự dựng, đối chiếu vét cạn; đối chiếu lại đề gốc..
+- Số đếm sau đợt: DSA 3.405 (Easy 833 · Medium 1652 · Hard 920), SQL 13, Shell 2 → README 3.420 = số file; Excel 3.405 "Đã có notebook" ở sheet DSA (3.420 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tra Excel, chưa có): 2664, 2764, 2825, 2826, 2829, 2830, 2831, 2832, 2834, 2838, 2840, 2841, 2844, 2845, 2847, 2849, 2850, 2852, 2856, 2857. Còn 306 bài Medium, 0 bài Hard chưa có.

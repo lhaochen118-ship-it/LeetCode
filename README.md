@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3400 notebook** — DSA/Easy: 833 · DSA/Medium: 1632 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3420 notebook** — DSA/Easy: 833 · DSA/Medium: 1652 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1632 bài
+## DSA — Medium — 1652 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,26 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 2918 | [Minimum Equal Sum of Two Arrays After Replacing Zeros](https://leetcode.com/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros/) | [2918_minimum_equal_sum_of_two_arrays_after_replacing_zeros.ipynb](DSA/Medium/2918_minimum_equal_sum_of_two_arrays_after_replacing_zeros.ipynb) |
+| 2919 | [Minimum Increment Operations to Make Array Beautiful](https://leetcode.com/problems/minimum-increment-operations-to-make-array-beautiful/) | [2919_minimum_increment_operations_to_make_array_beautiful.ipynb](DSA/Medium/2919_minimum_increment_operations_to_make_array_beautiful.ipynb) |
+| 2924 | [Find Champion II](https://leetcode.com/problems/find-champion-ii/) | [2924_find_champion_ii.ipynb](DSA/Medium/2924_find_champion_ii.ipynb) |
+| 2925 | [Maximum Score After Applying Operations on a Tree](https://leetcode.com/problems/maximum-score-after-applying-operations-on-a-tree/) | [2925_maximum_score_after_applying_operations_on_a_tree.ipynb](DSA/Medium/2925_maximum_score_after_applying_operations_on_a_tree.ipynb) |
+| 2929 | [Distribute Candies Among Children II](https://leetcode.com/problems/distribute-candies-among-children-ii/) | [2929_distribute_candies_among_children_ii.ipynb](DSA/Medium/2929_distribute_candies_among_children_ii.ipynb) |
+| 2930 | [Number of Strings Which Can Be Rearranged to Contain Substring](https://leetcode.com/problems/number-of-strings-which-can-be-rearranged-to-contain-substring/) | [2930_number_of_strings_which_can_be_rearranged_to_contain_substring.ipynb](DSA/Medium/2930_number_of_strings_which_can_be_rearranged_to_contain_substring.ipynb) |
+| 2933 | [High-Access Employees](https://leetcode.com/problems/high-access-employees/) | [2933_high_access_employees.ipynb](DSA/Medium/2933_high_access_employees.ipynb) |
+| 2934 | [Minimum Operations to Maximize Last Elements in Arrays](https://leetcode.com/problems/minimum-operations-to-maximize-last-elements-in-arrays/) | [2934_minimum_operations_to_maximize_last_elements_in_arrays.ipynb](DSA/Medium/2934_minimum_operations_to_maximize_last_elements_in_arrays.ipynb) |
+| 2936 | [Number of Equal Numbers Blocks](https://leetcode.com/problems/number-of-equal-numbers-blocks/) | [2936_number_of_equal_numbers_blocks.ipynb](DSA/Medium/2936_number_of_equal_numbers_blocks.ipynb) |
+| 2938 | [Separate Black and White Balls](https://leetcode.com/problems/separate-black-and-white-balls/) | [2938_separate_black_and_white_balls.ipynb](DSA/Medium/2938_separate_black_and_white_balls.ipynb) |
+| 2939 | [Maximum Xor Product](https://leetcode.com/problems/maximum-xor-product/) | [2939_maximum_xor_product.ipynb](DSA/Medium/2939_maximum_xor_product.ipynb) |
+| 2943 | [Maximize Area of Square Hole in Grid](https://leetcode.com/problems/maximize-area-of-square-hole-in-grid/) | [2943_maximize_area_of_square_hole_in_grid.ipynb](DSA/Medium/2943_maximize_area_of_square_hole_in_grid.ipynb) |
+| 2944 | [Minimum Number of Coins for Fruits](https://leetcode.com/problems/minimum-number-of-coins-for-fruits/) | [2944_minimum_number_of_coins_for_fruits.ipynb](DSA/Medium/2944_minimum_number_of_coins_for_fruits.ipynb) |
+| 2947 | [Count Beautiful Substrings I](https://leetcode.com/problems/count-beautiful-substrings-i/) | [2947_count_beautiful_substrings_i.ipynb](DSA/Medium/2947_count_beautiful_substrings_i.ipynb) |
+| 2948 | [Make Lexicographically Smallest Array by Swapping Elements](https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/) | [2948_make_lexicographically_smallest_array_by_swapping_elements.ipynb](DSA/Medium/2948_make_lexicographically_smallest_array_by_swapping_elements.ipynb) |
+| 2950 | [Number of Divisible Substrings](https://leetcode.com/problems/number-of-divisible-substrings/) | [2950_number_of_divisible_substrings.ipynb](DSA/Medium/2950_number_of_divisible_substrings.ipynb) |
+| 2952 | [Minimum Number of Coins to be Added](https://leetcode.com/problems/minimum-number-of-coins-to-be-added/) | [2952_minimum_number_of_coins_to_be_added.ipynb](DSA/Medium/2952_minimum_number_of_coins_to_be_added.ipynb) |
+| 2955 | [Number of Same-End Substrings](https://leetcode.com/problems/number-of-same-end-substrings/) | [2955_number_of_same_end_substrings.ipynb](DSA/Medium/2955_number_of_same_end_substrings.ipynb) |
+| 2957 | [Remove Adjacent Almost-Equal Characters](https://leetcode.com/problems/remove-adjacent-almost-equal-characters/) | [2957_remove_adjacent_almost_equal_characters.ipynb](DSA/Medium/2957_remove_adjacent_almost_equal_characters.ipynb) |
+| 2958 | [Length of Longest Subarray With at Most K Frequency](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/) | [2958_length_of_longest_subarray_with_at_most_k_frequency.ipynb](DSA/Medium/2958_length_of_longest_subarray_with_at_most_k_frequency.ipynb) |
 | 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [3583_count_special_triplets.ipynb](DSA/Medium/3583_count_special_triplets.ipynb) |
 | 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb](DSA/Medium/3584_maximum_product_of_first_and_last_elements_of_a_subsequence.ipynb) |
 | 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [3587_minimum_adjacent_swaps_to_alternate_parity.ipynb](DSA/Medium/3587_minimum_adjacent_swaps_to_alternate_parity.ipynb) |
