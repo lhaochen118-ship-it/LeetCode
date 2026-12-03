@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3579 notebook** — DSA/Easy: 833 · DSA/Medium: 1811 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3580 notebook** — DSA/Easy: 833 · DSA/Medium: 1812 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1811 bài
+## DSA — Medium — 1812 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2356,6 +2356,7 @@ Shell/                            bài Shell (Bash)
 | 3446 | [Sort Matrix by Diagonals](https://leetcode.com/problems/sort-matrix-by-diagonals/) | [3446_sort_matrix_by_diagonals.ipynb](DSA/Medium/3446_sort_matrix_by_diagonals.ipynb) |
 | 3447 | [Assign Elements to Groups with Constraints](https://leetcode.com/problems/assign-elements-to-groups-with-constraints/) | [3447_assign_elements_to_groups_with_constraints.ipynb](DSA/Medium/3447_assign_elements_to_groups_with_constraints.ipynb) |
 | 3453 | [Separate Squares I](https://leetcode.com/problems/separate-squares-i/) | [3453_separate_squares_i.ipynb](DSA/Medium/3453_separate_squares_i.ipynb) |
+| 3457 | [Eat Pizzas!](https://leetcode.com/problems/eat-pizzas/) | [3457_eat_pizzas.ipynb](DSA/Medium/3457_eat_pizzas.ipynb) |
 | 3458 | [Select K Disjoint Special Substrings](https://leetcode.com/problems/select-k-disjoint-special-substrings/) | [3458_select_k_disjoint_special_substrings.ipynb](DSA/Medium/3458_select_k_disjoint_special_substrings.ipynb) |
 | 3460 | [Longest Common Prefix After at Most One Removal](https://leetcode.com/problems/longest-common-prefix-after-at-most-one-removal/) | [3460_longest_common_prefix_after_at_most_one_removal.ipynb](DSA/Medium/3460_longest_common_prefix_after_at_most_one_removal.ipynb) |
 | 3462 | [Maximum Sum With at Most K Elements](https://leetcode.com/problems/maximum-sum-with-at-most-k-elements/) | [3462_maximum_sum_with_at_most_k_elements.ipynb](DSA/Medium/3462_maximum_sum_with_at_most_k_elements.ipynb) |

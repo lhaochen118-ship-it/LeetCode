@@ -1555,3 +1555,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Chạy song song với đợt Medium cuối 14 (mỗi đợt một agent). Đề chỉ dựa vào doocs, cần đối chiếu đề gốc và chữ ký hàm. Bài Premium (đối chiếu lại nếu có tài khoản Premium): 3481, 3476, 3466 (`maxCoins(lane1, lane2)`), 3460 (`longestCommonPrefix(s, t)`). Chữ ký lấy từ trí nhớ vì đề không có skeleton (cần đối chiếu): 3489 `minZeroArray(nums, queries)`, 3473 `maxSum(nums, k, m)`, 3469 `minCost(nums)`, 3468 `countArrays(original, bounds)`, 3458 `maxSubstringLength(s, k)`. Ví dụ phụ đều tự dựng, brute-verify (đối chiếu lại đề gốc): 3489 `[3]/[[0,0,2],[0,0,1]]`→2 và vài ví dụ khác; 3481 `[["A","%B%%B%"],["B","x"]]`→"xx_x"; 3466 ví dụ 3–5; 3453 `[[0,0,2],[0,5,1]]`→1.25 (so sánh dung sai 1e-5, oracle Fraction); 3443 `"EEEE", k=2`→4. Mỗi notebook có ≥7 lỗi mẫu khác brute bằng find_diff seed cố định. 20 bài (19 file đợt này): 57–61 cell, 28.017–34.128 ký tự, đủ mục 1–20, không lỗi/stderr.
 - Số đếm sau đợt: DSA 3.564 (Easy 833 · Medium 1811 · Hard 920), SQL 13, Shell 2 → README 3.579 = số file; Excel 3.564 "Đã có notebook" ở sheet DSA (3.579 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3578, 3577, 3576, 3573, 3572, 3568, 3567, 3566, 3565, 3561, 3558, 3557, 3556, 3555, 3552, 3551, 3546, 3543, 3542, 3540. Còn 147 bài Medium, 0 bài Hard chưa có.
+
+### Đợt Medium cuối 16 (bổ sung 3457) (nhóm Medium, tính từ cuối danh sách đếm lên; khối 3457–3457) — 03/12/2026
+
+- Đã xong (Medium): 3457
+- Lỗi: không có
+- Bỏ qua: không có
+- Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự. Bổ sung bài 3457 (Eat Pizzas!) của Đợt Medium cuối 16: lần đầu bị hoãn vì notebook chạy ~76 s (brute bitmask n=16); đã rút ngắn vét cạn (n=8 giá trị 1..3, mục 19 so ba cách nhanh thay brute n=16), nay chạy ~14 s, 59 cell, 30.738 ký tự, check_nb đạt. Chữ ký theo skeleton trong doocs; ví dụ phụ `[1..12]`→32, `[1,1,1,1]`→1, `[5,5,5,5,1,1,1,1]`→10 tự dựng, kiểm vét cạn (đối chiếu lại đề gốc).
+- Số đếm sau đợt: DSA 3.565 (Easy 833 · Medium 1812 · Hard 920), SQL 13, Shell 2 → README 3.580 = số file; Excel 3.565 "Đã có notebook" ở sheet DSA (3.580 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3578, 3577, 3576, 3573, 3572, 3568, 3567, 3566, 3565, 3561, 3558, 3557, 3556, 3555, 3552, 3551, 3546, 3543, 3542, 3540. Còn 146 bài Medium, 0 bài Hard chưa có.
