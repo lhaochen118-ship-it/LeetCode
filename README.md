@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3227 notebook** — DSA/Easy: 833 · DSA/Medium: 1492 · DSA/Hard: 887 · SQL: 13 · Shell: 2
+**Tổng: 3237 notebook** — DSA/Easy: 833 · DSA/Medium: 1502 · DSA/Hard: 887 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1492 bài
+## DSA — Medium — 1502 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2212,6 +2212,16 @@ Shell/                            bài Shell (Bash)
 | 2812 | [Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | [2812_find_the_safest_path_in_a_grid.ipynb](DSA/Medium/2812_find_the_safest_path_in_a_grid.ipynb) |
 | 2816 | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | [2816_double_a_number_represented_as_a_linked_list.ipynb](DSA/Medium/2816_double_a_number_represented_as_a_linked_list.ipynb) |
 | 2817 | [Minimum Absolute Difference Between Elements With Constraint](https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint/) | [2817_minimum_absolute_difference_between_elements_with_constraint.ipynb](DSA/Medium/2817_minimum_absolute_difference_between_elements_with_constraint.ipynb) |
+| 3824 | [Minimum K to Reduce Array Within Limit](https://leetcode.com/problems/minimum-k-to-reduce-array-within-limit/) | [3824_minimum_k_to_reduce_array_within_limit.ipynb](DSA/Medium/3824_minimum_k_to_reduce_array_within_limit.ipynb) |
+| 3825 | [Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND](https://leetcode.com/problems/longest-strictly-increasing-subsequence-with-non-zero-bitwise-and/) | [3825_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and.ipynb](DSA/Medium/3825_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and.ipynb) |
+| 3828 | [Final Element After Subarray Deletions](https://leetcode.com/problems/final-element-after-subarray-deletions/) | [3828_final_element_after_subarray_deletions.ipynb](DSA/Medium/3828_final_element_after_subarray_deletions.ipynb) |
+| 3829 | [Design Ride Sharing System](https://leetcode.com/problems/design-ride-sharing-system/) | [3829_design_ride_sharing_system.ipynb](DSA/Medium/3829_design_ride_sharing_system.ipynb) |
+| 3831 | [Median of a Binary Search Tree Level](https://leetcode.com/problems/median-of-a-binary-search-tree-level/) | [3831_median_of_a_binary_search_tree_level.ipynb](DSA/Medium/3831_median_of_a_binary_search_tree_level.ipynb) |
+| 3834 | [Merge Adjacent Equal Elements](https://leetcode.com/problems/merge-adjacent-equal-elements/) | [3834_merge_adjacent_equal_elements.ipynb](DSA/Medium/3834_merge_adjacent_equal_elements.ipynb) |
+| 3835 | [Count Subarrays With Cost Less Than or Equal to K](https://leetcode.com/problems/count-subarrays-with-cost-less-than-or-equal-to-k/) | [3835_count_subarrays_with_cost_less_than_or_equal_to_k.ipynb](DSA/Medium/3835_count_subarrays_with_cost_less_than_or_equal_to_k.ipynb) |
+| 3837 | [Delayed Count of Equal Elements](https://leetcode.com/problems/delayed-count-of-equal-elements/) | [3837_delayed_count_of_equal_elements.ipynb](DSA/Medium/3837_delayed_count_of_equal_elements.ipynb) |
+| 3839 | [Number of Prefix Connected Groups](https://leetcode.com/problems/number-of-prefix-connected-groups/) | [3839_number_of_prefix_connected_groups.ipynb](DSA/Medium/3839_number_of_prefix_connected_groups.ipynb) |
+| 3840 | [House Robber V](https://leetcode.com/problems/house-robber-v/) | [3840_house_robber_v.ipynb](DSA/Medium/3840_house_robber_v.ipynb) |
 | 3843 | [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency/) | [3843_first_element_with_unique_frequency.ipynb](DSA/Medium/3843_first_element_with_unique_frequency.ipynb) |
 | 3844 | [Longest Almost-Palindromic Substring](https://leetcode.com/problems/longest-almost-palindromic-substring/) | [3844_longest_almost_palindromic_substring.ipynb](DSA/Medium/3844_longest_almost_palindromic_substring.ipynb) |
 | 3846 | [Total Distance to Type a String Using One Finger](https://leetcode.com/problems/total-distance-to-type-a-string-using-one-finger/) | [3846_total_distance_to_type_a_string_using_one_finger.ipynb](DSA/Medium/3846_total_distance_to_type_a_string_using_one_finger.ipynb) |
