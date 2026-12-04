@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3675 notebook** — DSA/Easy: 833 · DSA/Medium: 1907 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3695 notebook** — DSA/Easy: 833 · DSA/Medium: 1927 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1907 bài
+## DSA — Medium — 1927 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2365,6 +2365,26 @@ Shell/                            bài Shell (Bash)
 | 3233 | [Find the Count of Numbers Which Are Not Special](https://leetcode.com/problems/find-the-count-of-numbers-which-are-not-special/) | [3233_find_the_count_of_numbers_which_are_not_special.ipynb](DSA/Medium/3233_find_the_count_of_numbers_which_are_not_special.ipynb) |
 | 3234 | [Count the Number of Substrings With Dominant Ones](https://leetcode.com/problems/count-the-number-of-substrings-with-dominant-ones/) | [3234_count_the_number_of_substrings_with_dominant_ones.ipynb](DSA/Medium/3234_count_the_number_of_substrings_with_dominant_ones.ipynb) |
 | 3237 | [Alt and Tab Simulation](https://leetcode.com/problems/alt-and-tab-simulation/) | [3237_alt_and_tab_simulation.ipynb](DSA/Medium/3237_alt_and_tab_simulation.ipynb) |
+| 3239 | [Minimum Number of Flips to Make Binary Grid Palindromic I](https://leetcode.com/problems/minimum-number-of-flips-to-make-binary-grid-palindromic-i/) | [3239_minimum_number_of_flips_to_make_binary_grid_palindromic_i.ipynb](DSA/Medium/3239_minimum_number_of_flips_to_make_binary_grid_palindromic_i.ipynb) |
+| 3240 | [Minimum Number of Flips to Make Binary Grid Palindromic II](https://leetcode.com/problems/minimum-number-of-flips-to-make-binary-grid-palindromic-ii/) | [3240_minimum_number_of_flips_to_make_binary_grid_palindromic_ii.ipynb](DSA/Medium/3240_minimum_number_of_flips_to_make_binary_grid_palindromic_ii.ipynb) |
+| 3243 | [Shortest Distance After Road Addition Queries I](https://leetcode.com/problems/shortest-distance-after-road-addition-queries-i/) | [3243_shortest_distance_after_road_addition_queries_i.ipynb](DSA/Medium/3243_shortest_distance_after_road_addition_queries_i.ipynb) |
+| 3247 | [Number of Subsequences with Odd Sum](https://leetcode.com/problems/number-of-subsequences-with-odd-sum/) | [3247_number_of_subsequences_with_odd_sum.ipynb](DSA/Medium/3247_number_of_subsequences_with_odd_sum.ipynb) |
+| 3249 | [Count the Number of Good Nodes](https://leetcode.com/problems/count-the-number-of-good-nodes/) | [3249_count_the_number_of_good_nodes.ipynb](DSA/Medium/3249_count_the_number_of_good_nodes.ipynb) |
+| 3253 | [Construct String with Minimum Cost (Easy)](https://leetcode.com/problems/construct-string-with-minimum-cost-easy/) | [3253_construct_string_with_minimum_cost_easy.ipynb](DSA/Medium/3253_construct_string_with_minimum_cost_easy.ipynb) |
+| 3254 | [Find the Power of K-Size Subarrays I](https://leetcode.com/problems/find-the-power-of-k-size-subarrays-i/) | [3254_find_the_power_of_k_size_subarrays_i.ipynb](DSA/Medium/3254_find_the_power_of_k_size_subarrays_i.ipynb) |
+| 3255 | [Find the Power of K-Size Subarrays II](https://leetcode.com/problems/find-the-power-of-k-size-subarrays-ii/) | [3255_find_the_power_of_k_size_subarrays_ii.ipynb](DSA/Medium/3255_find_the_power_of_k_size_subarrays_ii.ipynb) |
+| 3259 | [Maximum Energy Boost From Two Drinks](https://leetcode.com/problems/maximum-energy-boost-from-two-drinks/) | [3259_maximum_energy_boost_from_two_drinks.ipynb](DSA/Medium/3259_maximum_energy_boost_from_two_drinks.ipynb) |
+| 3265 | [Count Almost Equal Pairs I](https://leetcode.com/problems/count-almost-equal-pairs-i/) | [3265_count_almost_equal_pairs_i.ipynb](DSA/Medium/3265_count_almost_equal_pairs_i.ipynb) |
+| 3271 | [Hash Divided String](https://leetcode.com/problems/hash-divided-string/) | [3271_hash_divided_string.ipynb](DSA/Medium/3271_hash_divided_string.ipynb) |
+| 3275 | [K-th Nearest Obstacle Queries](https://leetcode.com/problems/k-th-nearest-obstacle-queries/) | [3275_k_th_nearest_obstacle_queries.ipynb](DSA/Medium/3275_k_th_nearest_obstacle_queries.ipynb) |
+| 3281 | [Maximize Score of Numbers in Ranges](https://leetcode.com/problems/maximize-score-of-numbers-in-ranges/) | [3281_maximize_score_of_numbers_in_ranges.ipynb](DSA/Medium/3281_maximize_score_of_numbers_in_ranges.ipynb) |
+| 3282 | [Reach End of Array With Max Score](https://leetcode.com/problems/reach-end-of-array-with-max-score/) | [3282_reach_end_of_array_with_max_score.ipynb](DSA/Medium/3282_reach_end_of_array_with_max_score.ipynb) |
+| 3284 | [Sum of Consecutive Subarrays](https://leetcode.com/problems/sum-of-consecutive-subarrays/) | [3284_sum_of_consecutive_subarrays.ipynb](DSA/Medium/3284_sum_of_consecutive_subarrays.ipynb) |
+| 3286 | [Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/) | [3286_find_a_safe_walk_through_a_grid.ipynb](DSA/Medium/3286_find_a_safe_walk_through_a_grid.ipynb) |
+| 3290 | [Maximum Multiplication Score](https://leetcode.com/problems/maximum-multiplication-score/) | [3290_maximum_multiplication_score.ipynb](DSA/Medium/3290_maximum_multiplication_score.ipynb) |
+| 3291 | [Minimum Number of Valid Strings to Form Target I](https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-i/) | [3291_minimum_number_of_valid_strings_to_form_target_i.ipynb](DSA/Medium/3291_minimum_number_of_valid_strings_to_form_target_i.ipynb) |
+| 3294 | [Convert Doubly Linked List to Array II](https://leetcode.com/problems/convert-doubly-linked-list-to-array-ii/) | [3294_convert_doubly_linked_list_to_array_ii.ipynb](DSA/Medium/3294_convert_doubly_linked_list_to_array_ii.ipynb) |
+| 3295 | [Report Spam Message](https://leetcode.com/problems/report-spam-message/) | [3295_report_spam_message.ipynb](DSA/Medium/3295_report_spam_message.ipynb) |
 | 3296 | [Minimum Number of Seconds to Make Mountain Height Zero](https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/) | [3296_minimum_number_of_seconds_to_make_mountain_height_zero.ipynb](DSA/Medium/3296_minimum_number_of_seconds_to_make_mountain_height_zero.ipynb) |
 | 3297 | [Count Substrings That Can Be Rearranged to Contain a String I](https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | [3297_count_substrings_that_can_be_rearranged_to_contain_a_string_i.ipynb](DSA/Medium/3297_count_substrings_that_can_be_rearranged_to_contain_a_string_i.ipynb) |
 | 3301 | [Maximize the Total Height of Unique Towers](https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/) | [3301_maximize_the_total_height_of_unique_towers.ipynb](DSA/Medium/3301_maximize_the_total_height_of_unique_towers.ipynb) |
