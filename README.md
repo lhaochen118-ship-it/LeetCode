@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3695 notebook** — DSA/Easy: 833 · DSA/Medium: 1927 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3715 notebook** — DSA/Easy: 833 · DSA/Medium: 1947 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1927 bài
+## DSA — Medium — 1947 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2312,6 +2312,21 @@ Shell/                            bài Shell (Bash)
 | 3048 | [Earliest Second to Mark Indices I](https://leetcode.com/problems/earliest-second-to-mark-indices-i/) | [3048_earliest_second_to_mark_indices_i.ipynb](DSA/Medium/3048_earliest_second_to_mark_indices_i.ipynb) |
 | 3063 | [Linked List Frequency](https://leetcode.com/problems/linked-list-frequency/) | [3063_linked_list_frequency.ipynb](DSA/Medium/3063_linked_list_frequency.ipynb) |
 | 3064 | [Guess the Number Using Bitwise Questions I](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-i/) | [3064_guess_the_number_using_bitwise_questions_i.ipynb](DSA/Medium/3064_guess_the_number_using_bitwise_questions_i.ipynb) |
+| 3066 | [Minimum Operations to Exceed Threshold Value II](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-ii/) | [3066_minimum_operations_to_exceed_threshold_value_ii.ipynb](DSA/Medium/3066_minimum_operations_to_exceed_threshold_value_ii.ipynb) |
+| 3067 | [Count Pairs of Connectable Servers in a Weighted Tree Network](https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network/) | [3067_count_pairs_of_connectable_servers_in_a_weighted_tree_network.ipynb](DSA/Medium/3067_count_pairs_of_connectable_servers_in_a_weighted_tree_network.ipynb) |
+| 3070 | [Count Submatrices with Top-Left Element and Sum Less Than k](https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k/) | [3070_count_submatrices_with_top_left_element_and_sum_less_than_k.ipynb](DSA/Medium/3070_count_submatrices_with_top_left_element_and_sum_less_than_k.ipynb) |
+| 3071 | [Minimum Operations to Write the Letter Y on a Grid](https://leetcode.com/problems/minimum-operations-to-write-the-letter-y-on-a-grid/) | [3071_minimum_operations_to_write_the_letter_y_on_a_grid.ipynb](DSA/Medium/3071_minimum_operations_to_write_the_letter_y_on_a_grid.ipynb) |
+| 3073 | [Maximum Increasing Triplet Value](https://leetcode.com/problems/maximum-increasing-triplet-value/) | [3073_maximum_increasing_triplet_value.ipynb](DSA/Medium/3073_maximum_increasing_triplet_value.ipynb) |
+| 3075 | [Maximize Happiness of Selected Children](https://leetcode.com/problems/maximize-happiness-of-selected-children/) | [3075_maximize_happiness_of_selected_children.ipynb](DSA/Medium/3075_maximize_happiness_of_selected_children.ipynb) |
+| 3076 | [Shortest Uncommon Substring in an Array](https://leetcode.com/problems/shortest-uncommon-substring-in-an-array/) | [3076_shortest_uncommon_substring_in_an_array.ipynb](DSA/Medium/3076_shortest_uncommon_substring_in_an_array.ipynb) |
+| 3078 | [Match Alphanumerical Pattern in Matrix I](https://leetcode.com/problems/match-alphanumerical-pattern-in-matrix-i/) | [3078_match_alphanumerical_pattern_in_matrix_i.ipynb](DSA/Medium/3078_match_alphanumerical_pattern_in_matrix_i.ipynb) |
+| 3080 | [Mark Elements on Array by Performing Queries](https://leetcode.com/problems/mark-elements-on-array-by-performing-queries/) | [3080_mark_elements_on_array_by_performing_queries.ipynb](DSA/Medium/3080_mark_elements_on_array_by_performing_queries.ipynb) |
+| 3081 | [Replace Question Marks in String to Minimize Its Value](https://leetcode.com/problems/replace-question-marks-in-string-to-minimize-its-value/) | [3081_replace_question_marks_in_string_to_minimize_its_value.ipynb](DSA/Medium/3081_replace_question_marks_in_string_to_minimize_its_value.ipynb) |
+| 3084 | [Count Substrings Starting and Ending with Given Character](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | [3084_count_substrings_starting_and_ending_with_given_character.ipynb](DSA/Medium/3084_count_substrings_starting_and_ending_with_given_character.ipynb) |
+| 3085 | [Minimum Deletions to Make String K-Special](https://leetcode.com/problems/minimum-deletions-to-make-string-k-special/) | [3085_minimum_deletions_to_make_string_k_special.ipynb](DSA/Medium/3085_minimum_deletions_to_make_string_k_special.ipynb) |
+| 3091 | [Apply Operations to Make Sum of Array Greater Than or Equal to k](https://leetcode.com/problems/apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k/) | [3091_apply_operations_to_make_sum_of_array_greater_than_or_equal_to_k.ipynb](DSA/Medium/3091_apply_operations_to_make_sum_of_array_greater_than_or_equal_to_k.ipynb) |
+| 3092 | [Most Frequent IDs](https://leetcode.com/problems/most-frequent-ids/) | [3092_most_frequent_ids.ipynb](DSA/Medium/3092_most_frequent_ids.ipynb) |
+| 3094 | [Guess the Number Using Bitwise Questions II](https://leetcode.com/problems/guess-the-number-using-bitwise-questions-ii/) | [3094_guess_the_number_using_bitwise_questions_ii.ipynb](DSA/Medium/3094_guess_the_number_using_bitwise_questions_ii.ipynb) |
 | 3096 | [Minimum Levels to Gain More Points](https://leetcode.com/problems/minimum-levels-to-gain-more-points/) | [3096_minimum_levels_to_gain_more_points.ipynb](DSA/Medium/3096_minimum_levels_to_gain_more_points.ipynb) |
 | 3097 | [Shortest Subarray With OR at Least K II](https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-ii/) | [3097_shortest_subarray_with_or_at_least_k_ii.ipynb](DSA/Medium/3097_shortest_subarray_with_or_at_least_k_ii.ipynb) |
 | 3100 | [Water Bottles II](https://leetcode.com/problems/water-bottles-ii/) | [3100_water_bottles_ii.ipynb](DSA/Medium/3100_water_bottles_ii.ipynb) |
@@ -2336,6 +2351,11 @@ Shell/                            bài Shell (Bash)
 | 3143 | [Maximum Points Inside the Square](https://leetcode.com/problems/maximum-points-inside-the-square/) | [3143_maximum_points_inside_the_square.ipynb](DSA/Medium/3143_maximum_points_inside_the_square.ipynb) |
 | 3144 | [Minimum Substring Partition of Equal Character Frequency](https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency/) | [3144_minimum_substring_partition_of_equal_character_frequency.ipynb](DSA/Medium/3144_minimum_substring_partition_of_equal_character_frequency.ipynb) |
 | 3147 | [Taking Maximum Energy From the Mystic Dungeon](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/) | [3147_taking_maximum_energy_from_the_mystic_dungeon.ipynb](DSA/Medium/3147_taking_maximum_energy_from_the_mystic_dungeon.ipynb) |
+| 3148 | [Maximum Difference Score in a Grid](https://leetcode.com/problems/maximum-difference-score-in-a-grid/) | [3148_maximum_difference_score_in_a_grid.ipynb](DSA/Medium/3148_maximum_difference_score_in_a_grid.ipynb) |
+| 3152 | [Special Array II](https://leetcode.com/problems/special-array-ii/) | [3152_special_array_ii.ipynb](DSA/Medium/3152_special_array_ii.ipynb) |
+| 3153 | [Sum of Digit Differences of All Pairs](https://leetcode.com/problems/sum-of-digit-differences-of-all-pairs/) | [3153_sum_of_digit_differences_of_all_pairs.ipynb](DSA/Medium/3153_sum_of_digit_differences_of_all_pairs.ipynb) |
+| 3155 | [Maximum Number of Upgradable Servers](https://leetcode.com/problems/maximum-number-of-upgradable-servers/) | [3155_maximum_number_of_upgradable_servers.ipynb](DSA/Medium/3155_maximum_number_of_upgradable_servers.ipynb) |
+| 3157 | [Find the Level of Tree with Minimum Sum](https://leetcode.com/problems/find-the-level-of-tree-with-minimum-sum/) | [3157_find_the_level_of_tree_with_minimum_sum.ipynb](DSA/Medium/3157_find_the_level_of_tree_with_minimum_sum.ipynb) |
 | 3176 | [Find the Maximum Length of a Good Subsequence I](https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i/) | [3176_find_the_maximum_length_of_a_good_subsequence_i.ipynb](DSA/Medium/3176_find_the_maximum_length_of_a_good_subsequence_i.ipynb) |
 | 3179 | [Find the N-th Value After K Seconds](https://leetcode.com/problems/find-the-n-th-value-after-k-seconds/) | [3179_find_the_n_th_value_after_k_seconds.ipynb](DSA/Medium/3179_find_the_n_th_value_after_k_seconds.ipynb) |
 | 3180 | [Maximum Total Reward Using Operations I](https://leetcode.com/problems/maximum-total-reward-using-operations-i/) | [3180_maximum_total_reward_using_operations_i.ipynb](DSA/Medium/3180_maximum_total_reward_using_operations_i.ipynb) |

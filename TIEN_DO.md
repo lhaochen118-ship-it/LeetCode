@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 04/12/2026, sau Đợt Medium cuối 19–20 (bổ sung, 20 bài)
+- Cập nhật: 05/12/2026, sau Đợt Medium cuối 23 (20 bài)
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1927/1958 — còn 31 bài: 28 bài làm được (3066, 3067, 3070, 3071, 3073, 3075, 3076, 3078, 3080, 3081, 3084, 3085, 3091, 3092, 3094, 3148, 3152, 3153, 3155, 3157, 3159, 3160, 3163, 3164, 3167, 3169, 3170, 3175) + 3 bài doocs không có đề (3572, 2764, 2664)
+- Medium: 1947/1958 — còn 11 bài: 8 bài làm được (3159, 3160, 3163, 3164, 3167, 3169, 3170, 3175) + 3 bài doocs không có đề (3572, 2764, 2664)
 - Hard: 920/920 — đã xong toàn bộ
-- Tổng DSA: 3680/3711 (99,2%) — số bài DSA còn lại: 31 (Medium 31, Hard 0)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3695 notebook
+- Tổng DSA: 3700/3711 (99,7%) — số bài DSA còn lại: 11 (Medium 11, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3715 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1615,3 +1615,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự, không commit; điều phối viên cập nhật Excel/README/TIEN_DO. Chữ ký hàm lấy từ code Python của doocs cho cả 20 bài. Bài Premium (đề viết theo hiểu biết, đối chiếu lại nếu có tài khoản Premium): 3294, 3284, 3253, 3247. 3253 "Construct String with Minimum Cost (Easy)" là Medium theo doocs, tên file giữ hậu tố `_easy`. 3254 (I) và 3255 (II) cùng đề, khác ràng buộc; 3239 (I) và 3240 (II) là hai đề khác nhau. 3243: thuật toán "mảng đỉnh kế tiếp" của bài II (3244) sai với truy vấn giao nhau (n=4, `[[1,3],[0,2]]` → `[2,2]`), notebook dùng BFS lại sau mỗi truy vấn. 3240: ô tâm bắt buộc 0, cặp ở hàng/cột giữa gộp chung khi xét chẵn lẻ. 3247: công thức 2^(n−1) nếu có số lẻ, toàn chẵn → 0. 3265: chỉ hoán đổi số lớn hơn vì số 0 đầu. 3281: tham lam sai, dùng nhị phân trên đáp án. 20 file: 64–70 cell, 28.633–40.780 ký tự, đủ mục 1–20, ≥6 lỗi mẫu có find_diff seed cố định, không lỗi/stderr, mỗi file chạy ≤ ~4,3 s.
 - Số đếm sau đợt: DSA 3.680 (Easy 833 · Medium 1927 · Hard 920), SQL 13, Shell 2 → README 3.695 = số file; Excel 3.680 "Đã có notebook" ở sheet DSA (3.695 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3066, 3067, 3070, 3071, 3073, 3075, 3076, 3078, 3080, 3081, 3084, 3085, 3091, 3092, 3094, 3148, 3152, 3153, 3155, 3157. Còn 31 bài Medium (gồm 3 bài doocs không có đề), 0 bài Hard chưa có.
+
+### Đợt Medium cuối 23 — 05/12/2026
+
+- Đã xong (Medium): 3066, 3067, 3070, 3071, 3073, 3075, 3076, 3078, 3080, 3081, 3084, 3085, 3091, 3092, 3094, 3148, 3152, 3153, 3155, 3157
+- Lỗi: không có
+- Bỏ qua: không có (20/20; không dùng ID dự phòng). 3572, 2764, 2664 vẫn để lại vì doocs không có đề.
+- Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự, không commit; điều phối viên cập nhật Excel/README/TIEN_DO. Bài Premium (đề viết theo hiểu biết, đối chiếu lại nếu có tài khoản Premium): 3073, 3078, 3094, 3155, 3157. Cần đối chiếu: 3094 là bài tương tác (`findNumber(self)`, Judge tự mô phỏng, giới hạn số lần gọi `commonBits` chưa rõ); 3078 theo ngữ nghĩa doocs (hai dict, cửa sổ), có biến thể chặt ở mục 15; 3157 ví dụ tự vẽ lại bằng bảng tầng vì doocs chỉ có ảnh. 3067: DFS lặp bằng stack. 3073: Fenwick thay `SortedList` (môi trường không có sortedcontainers). 3085: nộp `min(cost(v) for v in set(freqs))`. 3091: nộp công thức đóng `(x-1) + ((k+x-1)//x - 1)` với `isqrt`. 3153: dùng `len(str(nums[0]))` và sao chép mảng. 3157: tự định nghĩa `TreeNode`/`build_tree`. 20 file: 62–70 cell, 28.075–42.137 ký tự, đủ mục 1–20, mỗi file 6 lỗi mẫu có phản ví dụ nhỏ nhất, không lỗi/stderr, mỗi file chạy ≤ ~7,3 s.
+- Số đếm sau đợt: DSA 3.700 (Easy 833 · Medium 1947 · Hard 920), SQL 13, Shell 2 → README 3.715 = số file; Excel 3.700 "Đã có notebook" ở sheet DSA (3.715 tính cả "Ngoai DSA").
+- ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3159, 3160, 3163, 3164, 3167, 3169, 3170, 3175. Còn 11 bài Medium (gồm 3 bài doocs không có đề), 0 bài Hard chưa có.
