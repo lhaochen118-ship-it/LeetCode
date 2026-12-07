@@ -15,7 +15,7 @@ Shell/                            bài Shell (Bash)
 - Tiến độ theo dõi trong `LeetCode_DSA_Python_3711_Theo_Doi_Tao_Bai_Giang.xlsx`: sheet `Danh muc DSA` (3.711 bài DSA) và sheet `Ngoai DSA` (SQL/Shell).
 - Bài Premium: đề bài viết theo hiểu biết về bản LeetCode, nên đối chiếu lại nếu có tài khoản Premium.
 
-**Tổng: 3715 notebook** — DSA/Easy: 833 · DSA/Medium: 1947 · DSA/Hard: 920 · SQL: 13 · Shell: 2
+**Tổng: 3723 notebook** — DSA/Easy: 833 · DSA/Medium: 1955 · DSA/Hard: 920 · SQL: 13 · Shell: 2
 
 ## DSA — Easy — 833 bài
 
@@ -855,7 +855,7 @@ Shell/                            bài Shell (Bash)
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [4097_minimum_value_of_merged_integers.ipynb](DSA/Easy/4097_minimum_value_of_merged_integers.ipynb) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [4111_count_consistent_subarrays_i.ipynb](DSA/Easy/4111_count_consistent_subarrays_i.ipynb) |
 
-## DSA — Medium — 1947 bài
+## DSA — Medium — 1955 bài
 
 | ID | Bài | Notebook |
 |---:|-----|----------|
@@ -2356,6 +2356,14 @@ Shell/                            bài Shell (Bash)
 | 3153 | [Sum of Digit Differences of All Pairs](https://leetcode.com/problems/sum-of-digit-differences-of-all-pairs/) | [3153_sum_of_digit_differences_of_all_pairs.ipynb](DSA/Medium/3153_sum_of_digit_differences_of_all_pairs.ipynb) |
 | 3155 | [Maximum Number of Upgradable Servers](https://leetcode.com/problems/maximum-number-of-upgradable-servers/) | [3155_maximum_number_of_upgradable_servers.ipynb](DSA/Medium/3155_maximum_number_of_upgradable_servers.ipynb) |
 | 3157 | [Find the Level of Tree with Minimum Sum](https://leetcode.com/problems/find-the-level-of-tree-with-minimum-sum/) | [3157_find_the_level_of_tree_with_minimum_sum.ipynb](DSA/Medium/3157_find_the_level_of_tree_with_minimum_sum.ipynb) |
+| 3159 | [Find Occurrences of an Element in an Array](https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array/) | [3159_find_occurrences_of_an_element_in_an_array.ipynb](DSA/Medium/3159_find_occurrences_of_an_element_in_an_array.ipynb) |
+| 3160 | [Find the Number of Distinct Colors Among the Balls](https://leetcode.com/problems/find-the-number-of-distinct-colors-among-the-balls/) | [3160_find_the_number_of_distinct_colors_among_the_balls.ipynb](DSA/Medium/3160_find_the_number_of_distinct_colors_among_the_balls.ipynb) |
+| 3163 | [String Compression III](https://leetcode.com/problems/string-compression-iii/) | [3163_string_compression_iii.ipynb](DSA/Medium/3163_string_compression_iii.ipynb) |
+| 3164 | [Find the Number of Good Pairs II](https://leetcode.com/problems/find-the-number-of-good-pairs-ii/) | [3164_find_the_number_of_good_pairs_ii.ipynb](DSA/Medium/3164_find_the_number_of_good_pairs_ii.ipynb) |
+| 3167 | [Better Compression of String](https://leetcode.com/problems/better-compression-of-string/) | [3167_better_compression_of_string.ipynb](DSA/Medium/3167_better_compression_of_string.ipynb) |
+| 3169 | [Count Days Without Meetings](https://leetcode.com/problems/count-days-without-meetings/) | [3169_count_days_without_meetings.ipynb](DSA/Medium/3169_count_days_without_meetings.ipynb) |
+| 3170 | [Lexicographically Minimum String After Removing Stars](https://leetcode.com/problems/lexicographically-minimum-string-after-removing-stars/) | [3170_lexicographically_minimum_string_after_removing_stars.ipynb](DSA/Medium/3170_lexicographically_minimum_string_after_removing_stars.ipynb) |
+| 3175 | [Find The First Player to win K Games in a Row](https://leetcode.com/problems/find-the-first-player-to-win-k-games-in-a-row/) | [3175_find_the_first_player_to_win_k_games_in_a_row.ipynb](DSA/Medium/3175_find_the_first_player_to_win_k_games_in_a_row.ipynb) |
 | 3176 | [Find the Maximum Length of a Good Subsequence I](https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i/) | [3176_find_the_maximum_length_of_a_good_subsequence_i.ipynb](DSA/Medium/3176_find_the_maximum_length_of_a_good_subsequence_i.ipynb) |
 | 3179 | [Find the N-th Value After K Seconds](https://leetcode.com/problems/find-the-n-th-value-after-k-seconds/) | [3179_find_the_n_th_value_after_k_seconds.ipynb](DSA/Medium/3179_find_the_n_th_value_after_k_seconds.ipynb) |
 | 3180 | [Maximum Total Reward Using Operations I](https://leetcode.com/problems/maximum-total-reward-using-operations-i/) | [3180_maximum_total_reward_using_operations_i.ipynb](DSA/Medium/3180_maximum_total_reward_using_operations_i.ipynb) |

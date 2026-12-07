@@ -7,12 +7,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 ## Trạng thái hiện tại
 
 <!--STATUS-->
-- Cập nhật: 05/12/2026, sau Đợt Medium cuối 23 (20 bài)
+- Cập nhật: 07/12/2026, sau Đợt Medium cuối 24 (8 bài)
 - Easy: 833/833 — đã xong toàn bộ
-- Medium: 1947/1958 — còn 11 bài: 8 bài làm được (3159, 3160, 3163, 3164, 3167, 3169, 3170, 3175) + 3 bài doocs không có đề (3572, 2764, 2664)
+- Medium: 1955/1958 — còn 3 bài doocs không có đề (3572, 2764, 2664); mọi bài còn lại đã xong
 - Hard: 920/920 — đã xong toàn bộ
-- Tổng DSA: 3700/3711 (99,7%) — số bài DSA còn lại: 11 (Medium 11, Hard 0)
-- Ngoài DSA: SQL 13, Shell 2 — README: 3715 notebook
+- Tổng DSA: 3708/3711 (99,9%) — số bài DSA còn lại: 3 (Medium 3, Hard 0)
+- Ngoài DSA: SQL 13, Shell 2 — README: 3723 notebook
 - Đề bài lấy từ bản doocs công khai (README_EN.md của github.com/doocs/leetcode).
 <!--/STATUS-->
 
@@ -1624,3 +1624,12 @@ Bài ghi ở dòng `- Lỗi:` (lỗi sau 2 lần thử) được tạm bỏ qua 
 - Ghi chú: Đề lấy từ doocs (README_EN.md). 1 agent làm tuần tự, không commit; điều phối viên cập nhật Excel/README/TIEN_DO. Bài Premium (đề viết theo hiểu biết, đối chiếu lại nếu có tài khoản Premium): 3073, 3078, 3094, 3155, 3157. Cần đối chiếu: 3094 là bài tương tác (`findNumber(self)`, Judge tự mô phỏng, giới hạn số lần gọi `commonBits` chưa rõ); 3078 theo ngữ nghĩa doocs (hai dict, cửa sổ), có biến thể chặt ở mục 15; 3157 ví dụ tự vẽ lại bằng bảng tầng vì doocs chỉ có ảnh. 3067: DFS lặp bằng stack. 3073: Fenwick thay `SortedList` (môi trường không có sortedcontainers). 3085: nộp `min(cost(v) for v in set(freqs))`. 3091: nộp công thức đóng `(x-1) + ((k+x-1)//x - 1)` với `isqrt`. 3153: dùng `len(str(nums[0]))` và sao chép mảng. 3157: tự định nghĩa `TreeNode`/`build_tree`. 20 file: 62–70 cell, 28.075–42.137 ký tự, đủ mục 1–20, mỗi file 6 lỗi mẫu có phản ví dụ nhỏ nhất, không lỗi/stderr, mỗi file chạy ≤ ~7,3 s.
 - Số đếm sau đợt: DSA 3.700 (Easy 833 · Medium 1947 · Hard 920), SQL 13, Shell 2 → README 3.715 = số file; Excel 3.700 "Đã có notebook" ở sheet DSA (3.715 tính cả "Ngoai DSA").
 - ID Medium tiếp theo (tính từ cuối đếm lên, tra Excel, chưa có): 3159, 3160, 3163, 3164, 3167, 3169, 3170, 3175. Còn 11 bài Medium (gồm 3 bài doocs không có đề), 0 bài Hard chưa có.
+
+### Đợt Medium cuối 24 — 07/12/2026
+
+- Đã xong (Medium): 3159, 3160, 3163, 3164, 3167, 3169, 3170, 3175
+- Lỗi: không có
+- Bỏ qua: không có (8/8). 3572, 2764, 2664 vẫn để lại vì doocs không có đề.
+- Ghi chú: Đề lấy từ doocs (README_EN.md), chữ ký hàm theo code Python của doocs (đổi `list[int]` → `List[int]`). 1 agent làm tuần tự, không commit; điều phối viên cập nhật Excel/README/TIEN_DO. Bài Premium (đối chiếu lại nếu có tài khoản Premium): 3167. 3160: gộp hai lỗi tương đương ("chỉ thêm màu vào set", "Counter không xoá khoá 0") thành một. 3163: brute cắt chuỗi vẫn chạy được ở n = 2·10^5 (~0,5 s), notebook ghi đúng thực tế. 3164: sàng bội bằng `sum(arr[y::y])`. 3167: tổng tần suất tối đa ~10^8. 3170: brute thử mọi lựa chọn khi hoà, có lập luận trao đổi ở mục 10. 3175: lỗi cắt `k` thành `min(k, n-2)` qua cả hai ví dụ, chỉ test ngẫu nhiên bắt được. 8 file: 70–74 cell, 30.679–38.280 ký tự, đủ mục 1–20, 6 lỗi mẫu mỗi bài, không lỗi/stderr, mỗi file chạy ≤ 3,5 s.
+- Số đếm sau đợt: DSA 3.708 (Easy 833 · Medium 1955 · Hard 920), SQL 13, Shell 2 → README 3.723 = số file; Excel 3.708 "Đã có notebook" ở sheet DSA (3.723 tính cả "Ngoai DSA").
+- Còn lại: 3 bài Medium doocs không có đề (3572, 2764, 2664), 0 bài Hard.
